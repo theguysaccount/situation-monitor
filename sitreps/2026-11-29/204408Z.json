@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-11-29T20:44:08Z",
+ "by": "Claude",
+ "headline": "Q-Dir and DesktopOK compromised to push a Python RAT; malicious GGUF models found on Hugging Face; GeoServer and Drupal KEV fixes due 11-30",
+ "bullets": [
+  {
+   "text": "New: BleepingComputer reports the Q-Dir and DesktopOK Windows utilities were compromised to push a Python RAT. Treat recent downloads or updates of either tool as suspect until the vendor confirms clean builds.",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+  },
+  {
+   "text": "New: a Malspark write-up (via Hacker News) says GGUF LLM models with hidden malware on Hugging Face reached 2,400 victims. Separately, the GitHub Advisory Database lists 300 malicious packages in 7 days, including clusters of TTS and audio-themed PyPI packages and npm Baileys forks.",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+   "text": "New breaches: College Board confirmed a breach after unauthorized password changes. Also reported: Korea Post mobile service (at least 113,000 customers), a Hong Kong app (up to 500,000 construction workers), SmartPLAY (90K), Octopus (nearly 30K), and Boston Scientific via voice phishing.",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  {
+   "text": "New: DataBreaches.net reports a Booba ransomware attack on a water plant that exposed a monitoring blind spot. Most active leak sites in the last 7 days: n0n (67 claims), the gentlemen (42), pixelleaks (17), qilin (17), rhysida (15).",
+   "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/"
+  },
+  {
+   "text": "Still active: KEV due 11-30 for OSGeo GeoServer (CVE-2026-120705, XML injection, plus an incorrect authorization flaw) and Drupal core CVE-2026-136716. The Cacti zero-day giving remote code execution is reported as still unpatched with a public PoC.",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+  },
+  {
+   "text": "SITCON holds at 4 (GUARDED): 13 KEV additions in three working days, 8 critical reports in two; last 7 days scored 1.35x the 90-day average. Still developing: US Air Force Cloud One breach and the SAP source code incident (4 outlets each), plus the pCloud password manager hack.",
+   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+  }
+ ],
+ "actions": [
+  "Q-Dir and DesktopOK: find hosts that installed or updated either tool recently, check them for a Python RAT, and hold updates until the vendor confirms.",
+  "Model files: only load GGUF models from publishers you trust, scan downloads, and review hosts that pulled unvetted Hugging Face models.",
+  "Dependencies: check lockfiles against the GitHub Advisory malicious-package list, especially TTS/audio PyPI packages and npm Baileys forks.",
+  "GeoServer and Drupal: patch CVE-2026-120705 and CVE-2026-136716 by the 11-30 KEV due date and check exposed instances for compromise.",
+  "Cacti: no patch reported and a PoC is public. Limit who can reach the UI, review guest access, and watch for a vendor fix.",
+  "Overdue in KEV since 11-28: Mitel MiCollab, Juniper Session Smart CVE-2026-103406, Xen Orchestra CVE-2026-133469. LiteLLM CVE-2026-40217 is due 12-02."
+ ]
+}
