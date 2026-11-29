@@ -1,0 +1,316 @@
+{
+ "schema": 1,
+ "date": "2026-11-28",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-11-28T04:03:53Z",
+    4,
+    282.1
+   ],
+   [
+    "2026-11-28T07:48:35Z",
+    4,
+    282.1
+   ],
+   [
+    "2026-11-28T13:24:44Z",
+    4,
+    277.9
+   ],
+   [
+    "2026-11-28T16:53:35Z",
+    4,
+    289.1
+   ],
+   [
+    "2026-11-28T21:12:08Z",
+    4,
+    286.8
+   ],
+   [
+    "2026-11-28T22:48:04Z",
+    4,
+    281.6
+   ]
+  ],
+  "hours_at_level": {
+   "4": 6
+  },
+  "highest": 4,
+  "lowest": 4
+ },
+ "first_seen": {
+  "count": 32,
+  "by_severity": {
+   "medium": 20,
+   "high": 11,
+   "low": 1
+  },
+  "by_type": {
+   "ransomware": 16,
+   "news": 13,
+   "community": 2,
+   "breach": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Drupal",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-132165",
+    "CVE-2026-136716"
+   ],
+   "lead": {
+    "title": "Drupal warns of new site takeover flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-11-27T10:10:15Z"
+   }
+  },
+  {
+   "name": "1Password",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Hackers help themselves to 1Password's source code and customer data",
+    "url": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
+    "source": "The Register",
+    "published": "2026-11-26T11:02:00Z"
+   }
+  },
+  {
+   "name": "Software giant SAP confirms cyber incident amid reports of source…",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
+    "url": "https://therecord.media/sap-germany-cyberattack-github",
+    "source": "The Record",
+    "published": "2026-11-27T13:15:00Z"
+   }
+  },
+  {
+   "name": "Air Force",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-11-27T15:09:40Z"
+   }
+  },
+  {
+   "name": "FIFA",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
+    "url": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
+    "source": "Help Net Security",
+    "published": "2026-11-27T13:21:50Z"
+   }
+  },
+  {
+   "name": "Flight Centre",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Flight Centre Travel Group warns of customer data breach involving some passport details",
+    "url": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/",
+    "source": "Help Net Security",
+    "published": "2026-11-27T09:31:44Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published": "2026-11-28T17:45:59Z",
+   "first_seen": "2026-11-28T21:12:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "published": "2026-11-28T15:32:49Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/",
+   "published": "2026-11-28T13:34:03Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
+   "published": "2026-11-28T13:28:22Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/",
+   "published": "2026-11-28T13:24:31Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/",
+   "published": "2026-11-28T13:18:01Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HK: App breach may expose 500,000 construction workers",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/",
+   "published": "2026-11-28T13:17:56Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/",
+   "published": "2026-11-28T13:17:36Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "published": "2026-11-28T08:08:11Z",
+   "first_seen": "2026-11-28T13:24:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyber incident disrupting services for Pacific Blue Cross members",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/",
+   "published": "2026-11-28T01:18:52Z",
+   "first_seen": "2026-11-28T04:03:53Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "published": "2026-11-25T14:06:06Z",
+   "first_seen": "2026-11-28T21:12:08Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Jornal Sergipe Verdade on Instagram: \"Prefeituras de Sergipe enfrentaram dificuldades para fechar a folha de pagamento de novembro depois que o Contabilis, sistema usado pelos municípios para registrar despesas e…",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.instagram.com/reel/DgSLWYgON5y/",
+   "published": "2026-11-28T00:00:00Z",
+   "first_seen": "2026-11-28T16:53:35Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 15,
+  "groups": [
+   [
+    "rhysida",
+    4
+   ],
+   [
+    "pear",
+    3
+   ],
+   [
+    "netrunner",
+    3
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "Puppeteer",
+    1
+   ],
+   [
+    "hyflock",
+    1
+   ],
+   [
+    "payload",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-11-28",
+  "exploited": 0.0,
+  "ransomware": 3.75,
+  "breaches": 0.0,
+  "community": 1.2,
+  "kev": 0,
+  "claims": 15,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "top_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+ },
+ "sitreps": [
+  "sitreps/2026-11-28/153337Z.json"
+ ]
+}
