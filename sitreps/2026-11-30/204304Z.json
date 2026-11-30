@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-11-30T20:43:04Z",
+ "by": "Claude",
+ "headline": "WP Rocket flaw exploited to breach WordPress sites; Rejetto HFS and TYPO3 added to KEV; Cacti flaw now reported exploited",
+ "bullets": [
+  {
+   "text": "New: BleepingComputer reports attackers are exploiting a critical flaw in the WordPress WP Rocket plugin, CVE-2026-125812, to breach sites. The board does not name a fixed release, so confirm the patched version with the vendor.",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  {
+   "text": "New in CISA KEV on 11-30: Rejetto HTTP File Server CVE-2026-61500 (weak PRNG, federal due date 12-03) and TYPO3 CMS CVE-2026-125160 (information disclosure, due 12-14). Still active: GeoServer CVE-2026-120705 and Drupal core CVE-2026-136716 are due today, 11-30.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
+  {
+   "text": "Changed: SecurityWeek reports a Cacti vulnerability dubbed '4HTTP2SHELL' is being exploited in attacks. The previous SITREP carried a Cacti remote code execution zero-day as unpatched with a public PoC; the board names no fixed release.",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "text": "New supply-chain reports: a critical RubyGems flaw could have let any gem publisher run code on the registry; 'TrojanPony' targets AI coding tools across 400+ repos; the React2Keys campaign stole secrets from 400 organizations; SANS ISC describes a backdoored PHP obfuscator.",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+  },
+  {
+   "text": "New vendor breaches with customer impact: easyDNS exposed customer AWS keys and mail password hashes, with key misuse reported; 1Password says an employee GitHub account was breached and limited customer data stolen; pCloud says encrypted password manager data was accessed.",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+  },
+  {
+   "text": "SITCON moved from 4 to 5 (QUIET): 5 KEV additions in three working days, 7 critical reports in two, last 7 days at 1.33x the 90-day average; the board says SITCON 3 if the next sweep agrees. Top story is College Board (5 outlets), which says AI tools were used to breach user accounts.",
+   "url": "https://therecord.media/cyberattack-college-board-ai"
+  }
+ ],
+ "actions": [
+  "WP Rocket: inventory WordPress sites running the plugin, update to the vendor's fixed release for CVE-2026-125812, and check those sites for compromise.",
+  "Rejetto HFS: patch or take CVE-2026-61500 instances offline by 12-03. TYPO3: schedule the CVE-2026-125160 fix before 12-14.",
+  "GeoServer and Drupal: CVE-2026-120705 and CVE-2026-136716 are due today. Patch now and check exposed instances for compromise.",
+  "Cacti: exploitation is now reported. Restrict who can reach the UI, review logs for unexpected access, and apply a vendor fix as soon as one is available.",
+  "easyDNS customers: rotate AWS keys and mail passwords held there and review AWS activity for misuse. 1Password and pCloud users: follow the vendor notices.",
+  "Dependencies: check lockfiles against the GitHub Advisory malicious-package list (300 in 7 days), including npm Baileys forks and PyPI shell-named packages."
+ ]
+}
