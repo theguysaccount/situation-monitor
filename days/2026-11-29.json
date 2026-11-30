@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "date": "2026-11-29",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-11-29T02:25:01Z",
+    4,
+    280.4
+   ],
+   [
+    "2026-11-29T03:44:48Z",
+    4,
+    279.7
+   ],
+   [
+    "2026-11-29T10:50:13Z",
+    4,
+    285.8
+   ],
+   [
+    "2026-11-29T13:24:27Z",
+    4,
+    286.3
+   ],
+   [
+    "2026-11-29T20:45:10Z",
+    4,
+    286.1
+   ],
+   [
+    "2026-11-29T21:28:05Z",
+    4,
+    288.6
+   ]
+  ],
+  "hours_at_level": {
+   "4": 6
+  },
+  "highest": 4,
+  "lowest": 4
+ },
+ "first_seen": {
+  "count": 28,
+  "by_severity": {
+   "high": 3,
+   "medium": 19,
+   "low": 6
+  },
+  "by_type": {
+   "news": 10,
+   "ransomware": 15,
+   "advisory": 1,
+   "community": 2
+  }
+ },
+ "situations": [
+  {
+   "name": "Air Force",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-11-27T15:09:40Z"
+   }
+  },
+  {
+   "name": "Software giant SAP confirms cyber incident amid reports of source…",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
+    "url": "https://therecord.media/sap-germany-cyberattack-github",
+    "source": "The Record",
+    "published": "2026-11-27T13:15:00Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "source": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33556",
+   "published": "2026-11-29T21:02:10Z",
+   "first_seen": "2026-11-29T21:28:05Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "published": "2026-11-29T15:16:42Z",
+   "first_seen": "2026-11-29T20:45:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "source": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33544",
+   "published": "2026-11-29T09:24:12Z",
+   "first_seen": "2026-11-29T10:50:13Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Decathlon: 137,535 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/Decathlon",
+   "published": "2026-11-29T23:50:14Z",
+   "first_seen": "2026-11-30T02:05:50Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 16,
+  "groups": [
+   [
+    "qilin",
+    5
+   ],
+   [
+    "vexy",
+    4
+   ],
+   [
+    "Eclipse",
+    2
+   ],
+   [
+    "rhysida",
+    2
+   ],
+   [
+    "eclipse",
+    1
+   ],
+   [
+    "whitearmor",
+    1
+   ],
+   [
+    "beast",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-11-29",
+  "exploited": 0.0,
+  "ransomware": 4.0,
+  "breaches": 0.6,
+  "community": 1.2,
+  "kev": 0,
+  "claims": 16,
+  "breach_count": 1,
+  "accounts": 137535,
+  "stories": 2,
+  "top": "Hacker Laws",
+  "top_url": "https://github.com/dwmkerr/hacker-laws"
+ },
+ "sitreps": [
+  "sitreps/2026-11-29/204408Z.json"
+ ]
+}
