@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-01T15:28:03Z",
+ "by": "Claude",
+ "headline": "WP Rocket and TYPO3 flaws exploited; Rejetto HFS attacks hit Check Point servers; React2Keys theft grows to 50,000 credentials",
+ "bullets": [
+  {
+   "text": "Changed: SecurityWeek says the critical WP Rocket flaw is being exploited days after patching; The Hacker News describes CVE-2026-125812 as unauthenticated remote code execution. The board names no fixed release, so confirm it with the vendor.",
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+  },
+  {
+   "text": "Changed: The Hacker News reports Rejetto HFS (CVE-2026-61500, KEV due 12-03) exploited to target Check Point servers. SecurityWeek now reports a TYPO3 CMS flaw exploited in attacks; the board links it to KEV entry CVE-2026-125160 (due 12-14).",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  {
+   "text": "Escalated: SecurityWeek says the React2Keys campaign has stolen 50,000 credentials by exploiting React2Shell. The previous SITREP carried it as secrets stolen from 400 organizations.",
+   "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+  },
+  {
+   "text": "New: DataBreaches.net reports attackers exploited Turnitin flaws and had access to its systems for 54 days. College Board, which says AI tools were used to breach user accounts, is still the top story at 6 outlets.",
+   "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/"
+  },
+  {
+   "text": "New: AI-assisted attacks on governments. Canada may take some public services offline after hacks on departments; the UK Prime Minister says the DWP attack was AI-enabled; CISA warns of hackers using AI tools against federal agencies.",
+   "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+  },
+  {
+   "text": "SITCON rose from 5 to 3 (ELEVATED): 5 KEV additions in three working days, 10 critical reports in two, last 7 days at 1.24x the 90-day average. New breaches include JERA, Japan's largest power company (operations unaffected), and Bordeaux hospital patient records.",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+  }
+ ],
+ "actions": [
+  "WP Rocket: update every WordPress site running the plugin to the vendor's fixed release for CVE-2026-125812 and check those sites for compromise.",
+  "Rejetto HFS: patch or take CVE-2026-61500 servers offline before 12-03 and check those hosts for compromise.",
+  "TYPO3: exploitation is now reported. Apply the CVE-2026-125160 fix now instead of waiting for the 12-14 deadline.",
+  "React2Shell: patch affected React apps, rotate secrets and credentials those apps held, and review logs for React2Keys activity.",
+  "easyDNS customers: rotate AWS keys and mail passwords held there. Turnitin and College Board users: follow the vendor notices.",
+  "Dependencies: check lockfiles against GitHub's malicious-package list (300 in 7 days); treat game-cheat repos on GitHub and Hugging Face as malware."
+ ]
+}
