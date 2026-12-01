@@ -1,0 +1,680 @@
+{
+ "schema": 1,
+ "date": "2026-11-30",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-11-30T02:05:50Z",
+    4,
+    242.9
+   ],
+   [
+    "2026-11-30T02:57:47Z",
+    5,
+    242.9
+   ],
+   [
+    "2026-11-30T12:00:21Z",
+    5,
+    243.8
+   ],
+   [
+    "2026-11-30T20:42:33Z",
+    5,
+    309.2
+   ],
+   [
+    "2026-11-30T20:43:53Z",
+    3,
+    309.2
+   ]
+  ],
+  "hours_at_level": {
+   "4": 1,
+   "5": 3,
+   "3": 1
+  },
+  "highest": 3,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 133,
+  "by_severity": {
+   "medium": 64,
+   "high": 41,
+   "low": 23,
+   "critical": 5
+  },
+  "by_type": {
+   "ransomware": 40,
+   "vuln": 3,
+   "news": 64,
+   "community": 3,
+   "breach": 21,
+   "kev": 2
+  }
+ },
+ "situations": [
+  {
+   "name": "College Board",
+   "severity": "high",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Cybersecurity incidents expose College Board, Turnitin user data",
+    "url": "https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-11-30T22:50:00Z"
+   }
+  },
+  {
+   "name": "Pacific Blue Cross",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-11-30T13:08:08Z"
+   }
+  },
+  {
+   "name": "Balance Japan",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Japan’s JERA power company says it was hacked",
+    "url": "https://therecord.media/japan-jera-cyberattack-energy",
+    "source": "The Record",
+    "published": "2026-11-30T13:30:00Z"
+   }
+  },
+  {
+   "name": "Scientific",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+    "source": "Help Net Security",
+    "published": "2026-11-30T12:00:12Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "published": "2026-11-30T16:20:14Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": [
+    "CVE-2026-125812"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "published": "2026-11-30T10:43:14Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "BoG uncovers 'sophisticated' cyber-attack behind banking disruptions",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "published": "2026-11-30T20:18:59Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "published": "2026-11-30T18:55:41Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "published": "2026-11-30T18:38:45Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "published": "2026-11-30T18:27:07Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "published": "2026-11-30T17:28:24Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "published": "2026-11-30T16:45:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "published": "2026-11-30T16:38:52Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "published": "2026-11-30T16:02:56Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "source": "The Record",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "published": "2026-11-30T15:55:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "published": "2026-11-30T15:48:50Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "community",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "source": "Hacker News",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "published": "2026-11-30T15:41:36Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "College Board limits services as it investigates security incident",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
+   "published": "2026-11-30T15:30:08Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "1Password says hacker breached employee GitHub account and stole limited customer data",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855/",
+   "published": "2026-11-30T14:56:38Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Japan’s JERA power company says it was hacked",
+   "source": "The Record",
+   "url": "https://therecord.media/japan-jera-cyberattack-energy",
+   "published": "2026-11-30T13:30:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/",
+   "published": "2026-11-30T13:17:38Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/",
+   "published": "2026-11-30T13:17:14Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Czechia suspends government portals, digital ID service after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+   "published": "2026-11-30T13:15:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "published": "2026-11-30T13:08:08Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "SAP stays tight-lipped on breach of its GitHub environment",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+   "published": "2026-11-30T12:51:36Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "published": "2026-11-30T12:39:54Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "published": "2026-11-30T12:23:02Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+   "published": "2026-11-30T12:00:12Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "due": "2026-12-14",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "due": "2026-12-03",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "BilimClass сообщила о кибератаке на образовательную платформу",
+   "source": "ransomware.live disclosures",
+   "url": "https://bes.media/news/bilimclass-soobschila-o-kiberatake-na-obrazovatelnuyu-platformu/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "孙东：政府业界要共同努力应对网络攻击挑战 - RTHK",
+   "source": "ransomware.live disclosures",
+   "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1879608-20261128.htm?spTabChangeable=0",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ataque cibernético na operadora do ticket da Codau",
+   "source": "ransomware.live disclosures",
+   "url": "https://jmonline.com.br/colunas/alternativa/ataque-cibernetico-na-operadora-do-ticket-da-codau-1.688863",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cook County Court Portal Down After Cyber Incident | Wisevoter",
+   "source": "ransomware.live disclosures",
+   "url": "https://wisevoter.com/world/us/il/2026/11/27/cook-county-court-portal-down-cyber-incident",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "'Cyber incident' hits Burnaby's Pacific Blue Cross",
+   "source": "ransomware.live disclosures",
+   "url": "https://ca.news.yahoo.com/cyber-incident-hits-burnabys-pacific-190348151.html",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ataque cibernético proveniente de China afectó sistemas de la Secretaría de Finanzas de BCS - 624 NOTICIAS ::: Noticias de Los Cabos y Baja California Sur",
+   "source": "ransomware.live disclosures",
+   "url": "https://624noticias.com/ataque-cibernetico-proveniente-de-china-afecto-sistemas-de-la-secretaria-de-finanzas-de-bcs/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Unimed Natal investiga ataque cibernético após sistemas ficarem fora do ar",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bnewsrn.com.br/noticias/geral/unimed-natal-investiga-ataque-cibernetico-apos-sistemas-ficarem-fora-do-ar.html",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Kitas lahmgelegt, Daten gestohlen: großflächiger Hacker-Angriff auf Olching - Stadt warnt ihre Bürger",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/olching-ort29215/kitas-lahmgelegt-daten-gestohlen-grossflaechiger-hacker-angriff-auf-die-stadt-olching-internet-cyber-94611729.html",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Disruption to digital services due to a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.reykjavik.is/en/news/2026/disruption-digital-services-due-cyberattack",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T12:00:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "RSA identifies ‘attempted cyberattack’ on its systems",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "AVVISO AGLI INTERESSATI – COMUNICAZIONE DI UNA VIOLAZIONE DEI DATI PERSONALI (DATA BREACH), INCIDENTE DEL 24 NOVEMBRE 2026 - ai sensi dell'art. 34 del Regolamento (UE) 2016/679 (GDPR)",
+   "source": "ransomware.live disclosures",
+   "url": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Update on Monday, 30 November: Cyber incident latest - University of Liverpool News",
+   "source": "ransomware.live disclosures",
+   "url": "https://news.liverpool.ac.uk/2026/11/30/update-on-monday-30-november-cyber-incident-latest/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "BoG uncovers 'sophisticated' cyber-attack behind banking disruptions",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Miehen puhelimeen kilahti outo viesti – nyt suomalaishotelli varoittaa asiakkaitaan",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.is.fi/digitoday/tietoturva/art-2000012329422.html",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Shinhan Bank Việt Nam gián đoạn dịch vụ 4 ngày liên tiếp sau khi bị tấn công mạng",
+   "source": "ransomware.live disclosures",
+   "url": "https://vietnamfinance.vn/shinhan-bank-viet-nam-gian-doan-dich-vu-4-ngay-lien-tiep-sau-no-luc-tan-cong-mang-d154438.html",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "教育ソフトウェアのサーバーに不正アクセス、一部サービスを停止-8月にも休眠サーバーでランサムウェア被害|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/kyoikusw-unauthorized-access-service-suspension-2026/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "한국거래소 해킹에 개인정보 138명 유출… 자본시장 사이버 보안 ‘비상’ - 충청시사신문",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.csnnews.co.kr/news/articleView.html?idxno=34611",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "美国大学委员会遭网络攻击 部分考生基本资料外泄 - Dosya Haber",
+   "source": "ransomware.live disclosures",
+   "url": "https://dosyahaber.com/post/zh-37d57d67-17537384584861",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Waterbury Public Schools in Connecticut takes systems offline after cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/waterbury-schools-cyber-incident/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-30T20:42:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T02:50:53Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Le Théâtre français de Toronto victime d’une cyberattaque",
+   "source": "ransomware.live disclosures",
+   "url": "https://ici.radio-canada.ca/article/info/2304007/toronto-theatre-francais-cyberattaque-tft",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T02:50:53Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Post archive - Day: November 22, 2026",
+   "source": "ransomware.live disclosures",
+   "url": "https://panlink.se/2026/11/22/",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T02:50:53Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 48,
+  "groups": [
+   [
+    "qilin",
+    6
+   ],
+   [
+    "inc ransom",
+    6
+   ],
+   [
+    "akira",
+    3
+   ],
+   [
+    "termite",
+    2
+   ],
+   [
+    "leakeddata",
+    2
+   ],
+   [
+    "interlock",
+    2
+   ],
+   [
+    "black x",
+    2
+   ],
+   [
+    "aoqin leaks",
+    2
+   ],
+   [
+    "Aoqin",
+    2
+   ],
+   [
+    "the gentlemen",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-11-30",
+  "exploited": 8.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 3.1,
+  "kev": 2,
+  "claims": 48,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "Cryptanalytic result from Anthropic: paper title leaked",
+  "top_url": "https://twitter.com/justalexoki/status/2127397764250456277"
+ },
+ "sitreps": [
+  "sitreps/2026-11-30/204304Z.json"
+ ]
+}
