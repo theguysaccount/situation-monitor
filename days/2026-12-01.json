@@ -1,0 +1,635 @@
+{
+ "schema": 1,
+ "date": "2026-12-01",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-01T02:50:53Z",
+    3,
+    314.5
+   ],
+   [
+    "2026-12-01T04:16:00Z",
+    3,
+    317.8
+   ],
+   [
+    "2026-12-01T15:22:34Z",
+    3,
+    366.7
+   ],
+   [
+    "2026-12-01T15:29:01Z",
+    3,
+    367.3
+   ],
+   [
+    "2026-12-01T21:45:19Z",
+    3,
+    394.6
+   ],
+   [
+    "2026-12-01T23:12:46Z",
+    3,
+    400.6
+   ]
+  ],
+  "hours_at_level": {
+   "3": 6
+  },
+  "highest": 3,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 190,
+  "by_severity": {
+   "critical": 8,
+   "medium": 104,
+   "high": 41,
+   "low": 37
+  },
+  "by_type": {
+   "news": 92,
+   "ransomware": 67,
+   "vuln": 6,
+   "advisory": 8,
+   "breach": 17
+  }
+ },
+ "situations": [
+  {
+   "name": "Rocket",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "lead": {
+    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "source": "SecurityWeek",
+    "published": "2026-12-01T10:59:57Z"
+   }
+  },
+  {
+   "name": "Balance Japan",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Japan's largest power company JERA hacked, operations unaffected",
+    "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+    "source": "BleepingComputer",
+    "published": "2026-12-01T14:18:36Z"
+   }
+  },
+  {
+   "name": "College Board",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Cybersecurity incidents expose College Board, Turnitin user data",
+    "url": "https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-11-30T22:50:00Z"
+   }
+  },
+  {
+   "name": "HFS",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T05:10:24Z"
+   }
+  },
+  {
+   "name": "AI-assisted",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "source": "Microsoft Security Blog",
+    "published": "2026-12-01T22:34:57Z"
+   }
+  },
+  {
+   "name": "React2Keys",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "source": "SecurityWeek",
+    "published": "2026-12-01T11:22:16Z"
+   }
+  },
+  {
+   "name": "Turnitin",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+    "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-01T12:53:27Z"
+   }
+  },
+  {
+   "name": "CMS",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-125160"
+   ],
+   "lead": {
+    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+    "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-01T13:27:50Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "published": "2026-12-01T21:59:05Z",
+   "first_seen": "2026-12-01T23:12:46Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+   "published": "2026-12-01T19:15:38Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-01T13:27:50Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/",
+   "published": "2026-12-01T12:53:27Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "published": "2026-12-01T11:22:16Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "published": "2026-12-01T10:59:57Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "published": "2026-12-01T06:20:22Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": [
+    "CVE-2026-125812"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "published": "2026-12-01T05:10:24Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": [
+    "CVE-2026-61500"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "published": "2026-12-01T19:59:41Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+   "published": "2026-12-01T18:39:00Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "published": "2026-12-01T18:07:57Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+   "published": "2026-12-01T17:23:00Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+   "source": "The Record",
+   "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+   "published": "2026-12-01T16:59:00Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "published": "2026-12-01T16:50:26Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "published": "2026-12-01T16:31:45Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": [
+    "CVE-2026-97631"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "published": "2026-12-01T15:42:30Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "published": "2026-12-01T15:40:23Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA shares advice for repelling agentic AI–fueled cyberattacks",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/",
+   "published": "2026-12-01T15:22:09Z",
+   "first_seen": "2026-12-01T21:45:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+   "published": "2026-12-01T15:18:24Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+   "published": "2026-12-01T14:53:36Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "published": "2026-12-01T14:18:36Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK: Home care supplier allegedly hacked, patient data leaked",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
+   "published": "2026-12-01T14:11:58Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "published": "2026-12-01T13:37:38Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "published": "2026-12-01T13:17:08Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "published": "2026-12-01T13:08:08Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Portál občana po kybernetickém útoku znovu funguje | ČeskéNoviny.cz",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ceskenoviny.cz/zpravy/portal-obcana-zustane-po-kyberutoku-nepristupny-zrejme-do-pondelniho-rana/2908251",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "證期權",
+   "source": "ransomware.live disclosures",
+   "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2451762002&PU=0010",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Chunghwa Telecom discloses a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://finance.biggo.com/news/75b48702-6493-47ae-a40b-ef2a25ee3f61",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "シャープ「COCORO ENERGY」にサイバー攻撃、HEMSの全機能停止が長期化|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/sharp-cocoro-energy-cyberattack-hems-recovery-2026/",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff-Verdacht: Deutschlandticket-App weiter gestört - Dosya Haber",
+   "source": "ransomware.live disclosures",
+   "url": "https://dosyahaber.com/post/cyberangriff-verdacht-deutschlandticket-app-weiter-gestoert-17537384587797",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "IIJのメール基盤にサイバー攻撃、最大30万9,342件のメールアドレス・パスワードなどが情報漏洩の恐れ|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/iij-mailsaas-202611/",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "GoodReturns | NZ’s financial adviser news-item centre",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.goodreturns.co.nz/article/trail-cyber-attack-puts-advisers-in-a-spin",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ENEOSホールディングスに不正アクセスによるサイバー攻撃、ファイルサーバから情報漏洩を確認 個人情報漏洩の可能性も|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/eneos_holdings_file_server_data_breach_20261130/",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ロフトにサイバー攻撃、ロフトネットストア・MoMA Design Storeオンラインストアを停止―アプリのポイント付与や商品発送にも影響|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/loft-cyberattack-online-store-app-suspension-202611/",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberaanval op systeem recyclagepark Zandvoorde: Oostende onderzoekt mogelijk datalek",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.westnieuws.be/en/cyberaanval-op-systeem-recyclagepark-zandvoorde-oostende-onderzoekt-mogelijk-datalek/",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "佐川急便「お荷物問い合わせサービス」不正アクセスにより情報流出の可能性、ウェブの荷物問い合わせなどを停止中",
+   "source": "ransomware.live disclosures",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2145343.html",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "The Port of Rotterdam Authority investigates cyber incident | Port of Rotterdam",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ithome.com.tw/news/180913",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "inline訂位系統爆資安事件！部分訂位資料遭存取 信用卡末4碼恐外洩",
+   "source": "ransomware.live disclosures",
+   "url": "https://news.tvbs.com.tw/life/4059116",
+   "published": "2026-12-01T00:00:00Z",
+   "first_seen": "2026-12-01T15:22:34Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 68,
+  "groups": [
+   [
+    "N0n",
+    13
+   ],
+   [
+    "play",
+    7
+   ],
+   [
+    "booba team",
+    5
+   ],
+   [
+    "Booba Project",
+    5
+   ],
+   [
+    "the gentlemen",
+    4
+   ],
+   [
+    "incransom",
+    4
+   ],
+   [
+    "Kotik",
+    4
+   ],
+   [
+    "qilin",
+    3
+   ],
+   [
+    "inc ransom",
+    3
+   ],
+   [
+    "akira",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-01",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 68,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "",
+  "top_url": ""
+ },
+ "sitreps": [
+  "sitreps/2026-12-01/152803Z.json"
+ ]
+}
