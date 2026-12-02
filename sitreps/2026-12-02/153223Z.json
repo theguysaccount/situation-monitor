@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-02T15:32:23Z",
+ "by": "Claude",
+ "headline": "HPE patches two 10.0-rated flaws; Django4Shell RCE disclosed; WP Rocket and Rejetto HFS exploitation still active",
+ "bullets": [
+  {
+   "text": "New: HPE patched two 10.0-rated flaws that could allow full appliance takeover and data access, The Hacker News reports. The board names no CVEs, products or fixed releases, so get them from HPE's advisory.",
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+  },
+  {
+   "text": "New: Django4Shell (CVE-2026-124827) enables remote code execution in Django through GeoDjango form validation. The board does not list it as exploited and names no fixed release.",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+  },
+  {
+   "text": "New: a Docker Sandboxes bug could leak AI API keys via malicious updates, BleepingComputer reports. The board names no CVE or fixed version.",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+  },
+  {
+   "text": "Changed: Canada has confirmed government data was stolen in a cyberattack, SecurityWeek reports. AI-assisted attacks are now a four-outlet story, with CISA and the FBI releasing guidance after federal agencies were targeted.",
+   "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+  },
+  {
+   "text": "New: pCloud says last week's breach exposed encrypted password vaults. Other breaches reported today include Osaic Wealth (3.3 million people) and Proliance Surgeons and Omni Insurance (over 1 million each).",
+   "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/"
+  },
+  {
+   "text": "Still active: WP Rocket (CVE-2026-125812) is exploited and the top story. Rejetto HFS (CVE-2026-61500) is due tomorrow, 12-03, in CISA KEV; TYPO3 (CVE-2026-125160) is due 12-14. React2Keys and Turnitin also remain on the board.",
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+  }
+ ],
+ "actions": [
+  "HPE: check the vendor advisory for the two 10.0-rated flaws against your appliances and patch affected ones first.",
+  "Django: find apps using GeoDjango forms and apply the vendor's fix for CVE-2026-124827.",
+  "Rejetto HFS: patch or take CVE-2026-61500 servers offline by 12-03 and check those hosts for compromise.",
+  "WP Rocket and TYPO3: apply the CVE-2026-125812 and CVE-2026-125160 fixes now and check those sites for compromise.",
+  "Docker Sandboxes: check for a vendor fix, review recent updates and rotate AI API keys that may have been exposed.",
+  "pCloud users: change the vault master password and rotate the passwords stored in it. React2Shell-exposed apps: patch and rotate secrets."
+ ]
+}
