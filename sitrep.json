@@ -3,7 +3,7 @@
  "by": "Claude",
  "headline": "Critical TeamCity flaw exposes build secrets; vBulletin RCE exploit is public; Django4Shell is patched",
  "bullets": [
-  {"text": "New: a critical JetBrains TeamCity flaw (CVE-2026-136858) lets unauthenticated attackers pose as build agents and grab secrets. Help Net Security's report links to a fix; the board names no fixed version and does not list it as exploited.", "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"},
+  {"text": "New: a critical JetBrains TeamCity flaw (CVE-2026-136858) lets unauthenticated attackers pose as build agents and grab secrets, Help Net Security reports. The board names no fixed version and does not list it as exploited.", "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"},
   {"text": "New: a critical vBulletin flaw (CVE-2026-137330) now has a public exploit for unauthenticated remote code execution, The Hacker News reports.", "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"},
   {"text": "Changed: Django has patched the Django4Shell flaw leading to RCE, SecurityWeek reports. The board names no fixed release.", "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"},
   {"text": "New: a device-code phishing campaign planted rogue devices in 305 Entra tenants, BleepingComputer reports.", "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"},
@@ -11,7 +11,7 @@
   {"text": "Still active: WP Rocket (CVE-2026-125812) is exploited. Rejetto HFS (CVE-2026-61500) reaches its CISA KEV federal due date today, 12-03.", "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"}
  ],
  "actions": [
-  "TeamCity: apply the JetBrains fix for CVE-2026-136858, review connected build agents and rotate exposed build secrets.",
+  "TeamCity: check JetBrains' advisory for CVE-2026-136858, patch, review connected build agents and rotate exposed build secrets.",
   "vBulletin: patch CVE-2026-137330 or restrict access to the forum now, and check it for compromise.",
   "Django: apply the Django4Shell fix (CVE-2026-124827), starting with apps that use GeoDjango forms.",
   "Entra: review recently registered devices, remove unknown ones and block device-code sign-in where it is not needed.",
