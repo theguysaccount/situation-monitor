@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-03T15:34:15Z",
+ "by": "Claude",
+ "headline": "Google fixes Android flaws that could allow no-interaction RCE; pCloud vault theft confirmed; Rejetto HFS fix due today",
+ "bullets": [
+  {
+   "text": "New: Google fixed Android video decoder and IMS flaws that could allow remote code execution without user interaction, The Hacker News reports. The board names no CVEs or patch level and does not list them as exploited.",
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+  },
+  {
+   "text": "Changed: pCloud confirmed that hackers accessed encrypted password vaults, BleepingComputer reports.",
+   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
+  },
+  {
+   "text": "New: attackers are using AI to target Linux systems at key firms, Cybersecurity Dive reports. Microsoft published details of the AI-assisted framework on 12-01.",
+   "url": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/"
+  },
+  {
+   "text": "New: an Artex flaw turns websites into platforms for attacker commands, Dark Reading reports. The board names no CVE or fixed version.",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
+  },
+  {
+   "text": "Still active: Rejetto HFS (CVE-2026-61500) is exploited, and its CISA KEV federal due date is today, 12-03.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  {
+   "text": "Still active: WP Rocket (CVE-2026-125812) is exploited and remains the top story.",
+   "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+  }
+ ],
+ "actions": [
+  "Android: check Google's bulletin for the video decoder and IMS fixes and update managed devices.",
+  "Rejetto HFS: patch or take CVE-2026-61500 servers offline today and check those hosts for compromise.",
+  "WP Rocket and TYPO3: apply the CVE-2026-125812 and CVE-2026-125160 fixes and check those sites for compromise.",
+  "pCloud users: change the vault master password and rotate the passwords stored in it.",
+  "Linux: review Microsoft's 12-01 write-up of the AI-assisted framework and check your hosts against it.",
+  "HPE and Django: check the vendor advisories for the two 10.0-rated HPE flaws and CVE-2026-124827, then patch."
+ ]
+}

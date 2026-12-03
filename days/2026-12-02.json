@@ -1,0 +1,502 @@
+{
+ "schema": 1,
+ "date": "2026-12-02",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-02T15:31:35Z",
+    3,
+    296.1
+   ],
+   [
+    "2026-12-02T15:32:56Z",
+    3,
+    296.1
+   ],
+   [
+    "2026-12-02T17:41:44Z",
+    3,
+    289.2
+   ],
+   [
+    "2026-12-02T18:18:35Z",
+    4,
+    287.6
+   ]
+  ],
+  "hours_at_level": {
+   "3": 3,
+   "4": 1
+  },
+  "highest": 3,
+  "lowest": 4
+ },
+ "first_seen": {
+  "count": 212,
+  "by_severity": {
+   "medium": 165,
+   "low": 25,
+   "critical": 2,
+   "high": 20
+  },
+  "by_type": {
+   "ransomware": 150,
+   "news": 53,
+   "advisory": 4,
+   "breach": 4,
+   "community": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "ISP",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Attackers use AI to target Linux systems at ISP, other critical infrastructure operators",
+    "url": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-02T16:13:32Z"
+   }
+  },
+  {
+   "name": "Rocket",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "lead": {
+    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "source": "SecurityWeek",
+    "published": "2026-12-01T10:59:57Z"
+   }
+  },
+  {
+   "name": "AI-Assisted",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+    "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+    "source": "SecurityWeek",
+    "published": "2026-12-02T10:55:11Z"
+   }
+  },
+  {
+   "name": "College Board",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Cybersecurity incidents expose College Board, Turnitin user data",
+    "url": "https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-11-30T22:50:00Z"
+   }
+  },
+  {
+   "name": "HFS",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T05:10:24Z"
+   }
+  },
+  {
+   "name": "React2Keys",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "source": "SecurityWeek",
+    "published": "2026-12-01T11:22:16Z"
+   }
+  },
+  {
+   "name": "Turnitin",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+    "url": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-01T12:53:27Z"
+   }
+  },
+  {
+   "name": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can…",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-97631"
+   ],
+   "lead": {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "source": "The Hacker News",
+    "published": "2026-12-01T16:31:45Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers use AI to target Linux systems at ISP, other critical infrastructure operators",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
+   "published": "2026-12-02T16:13:32Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "published": "2026-12-02T14:57:04Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "published": "2026-12-02T16:06:23Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "d6 breach hits South African school parent portal, company says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
+   "published": "2026-12-02T16:05:32Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Agentic attacks, critical flaws fuel demand for incident response",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-incident-response/876147/",
+   "published": "2026-12-02T16:01:09Z",
+   "first_seen": "2026-12-02T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "source": "The Record",
+   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+   "published": "2026-12-02T15:45:00Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "published": "2026-12-02T15:30:43Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "pCloud says last week’s breach exposed encrypted password vaults",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
+   "published": "2026-12-02T15:20:42Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "published": "2026-12-02T14:46:10Z",
+   "first_seen": "2026-12-02T17:41:44Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
+   "published": "2026-12-02T14:00:32Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Iran-linked crew takes aim at US waterworks, Britain’s energy sector",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/",
+   "published": "2026-12-02T14:00:24Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack disrupts payments and permits in East Greenwich, Rhode Island",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/",
+   "published": "2026-12-02T13:59:42Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "German public transportation apps disrupted for week after suspected cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+   "published": "2026-12-02T13:39:00Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "published": "2026-12-02T13:30:23Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": [
+    "CVE-2026-124827"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "published": "2026-12-02T13:11:38Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+   "published": "2026-12-02T11:33:56Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "published": "2026-12-02T10:55:11Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "published": "2026-12-02T09:26:17Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "published": "2026-12-02T08:15:56Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "published": "2026-12-02T06:22:12Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+   "published": "2026-12-01T23:38:28Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "advisory",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "published": "2026-12-01T22:34:57Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "BreachForums (2026): 711,462 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/BreachForums2026",
+   "published": "2026-12-02T06:50:23Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ARTE: 576,724 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/ARTE",
+   "published": "2026-12-02T05:03:09Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗧𝗜𝗢𝗡 - 𝗔𝗖𝗖𝗘̀𝗦 𝗔𝗨𝗫 𝗦𝗘𝗥𝗩𝗜𝗖𝗘𝗦 𝗕𝗥𝗘𝗗 𝗘𝗧 𝗔𝗣𝗣𝗟𝗜",
+   "source": "ransomware.live disclosures",
+   "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-02T15:31:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "East Greenwich, RI Cyber Attack Takes Town Systems Offline",
+   "source": "ransomware.live disclosures",
+   "url": "https://hoodline.com/2026/12/east-greenwich-shuts-down-town-computers-after-cyber-attack-hits-nov-25/",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T15:35:03Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 153,
+  "groups": [
+   [
+    "n0n",
+    39
+   ],
+   [
+    "the gentlemen",
+    34
+   ],
+   [
+    "N0n",
+    17
+   ],
+   [
+    "Vortex",
+    15
+   ],
+   [
+    "qilin",
+    11
+   ],
+   [
+    "Inception",
+    5
+   ],
+   [
+    "netrunner",
+    5
+   ],
+   [
+    "aoqin leaks",
+    3
+   ],
+   [
+    "Aoqin",
+    3
+   ],
+   [
+    "lamashtu",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-02",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 1.2,
+  "community": 2.5,
+  "kev": 0,
+  "claims": 153,
+  "breach_count": 2,
+  "accounts": 1288186,
+  "stories": 1,
+  "top": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+  "top_url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/"
+ },
+ "sitreps": [
+  "sitreps/2026-12-02/153223Z.json"
+ ]
+}
