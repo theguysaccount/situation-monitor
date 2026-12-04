@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-04T15:32:36Z",
+ "by": "Claude",
+ "headline": "Acronis Backup cPanel plugin flaw exploited and in CISA KEV; TeamCity flaw now exploited; Veeam and OpenEMR under attack",
+ "bullets": [
+  {
+   "text": "New: attackers are exploiting an Acronis Backup plugin flaw for cPanel and WHM (CVE-2026-87887), a five-outlet story. CISA added it to KEV on 12-03 with a federal due date of 12-17. SecurityWeek calls it another zero-day in the plugin.",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+  },
+  {
+   "text": "Changed: the critical JetBrains TeamCity flaw (CVE-2026-136858) from yesterday's SITREP is now exploited, one day after disclosure, SecurityWeek reports.",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+  },
+  {
+   "text": "New: hackers are now exploiting critical Veeam flaws that were patched in August, BleepingComputer reports. The board names no CVEs.",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+  },
+  {
+   "text": "New: OpenEMR healthcare software bugs are being exploited for credential theft, BleepingComputer reports. Separately, an unpatched Zimbra flaw lets attackers keep mailbox access after password resets, The Hacker News reports.",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  {
+   "text": "New breaches: DoorDash disclosed customer data exposure in an AI-assisted attack (six outlets); Woolworths says up to 14 million Australians are affected; Acquia's breach puts customer credentials at risk.",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  {
+   "text": "Still active: the Entra device-code phishing campaign has planted rogue devices in 305 organizations, and the vBulletin unauthenticated command-execution flaw remains on the board as critical.",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
+  }
+ ],
+ "actions": [
+  "Acronis Backup for cPanel/WHM: apply Acronis' fix for CVE-2026-87887 now or disable the plugin, then check hosting servers for compromise.",
+  "TeamCity: patch CVE-2026-136858 today, review connected build agents and rotate build secrets; assume exposure if the server was internet-facing.",
+  "Veeam: confirm the August security updates are installed on every backup server and check them for signs of compromise.",
+  "OpenEMR and Zimbra: restrict internet access, apply vendor fixes where available and reset sessions, not just passwords, for Zimbra users.",
+  "Entra: review recently registered devices, remove unknown ones and block device-code sign-in where it is not needed.",
+  "Acquia, DoorDash and Woolworths customers: rotate credentials tied to those services and watch for targeted phishing."
+ ]
+}
