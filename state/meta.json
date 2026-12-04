@@ -2831,6 +2831,7 @@
   "CVE-2026-86950",
   "CVE-2026-87491",
   "CVE-2026-87886",
+  "CVE-2026-87887",
   "CVE-2026-87902",
   "CVE-2026-88771",
   "CVE-2026-88772",
@@ -2852,10 +2853,10 @@
  ],
  "level": {
   "value": 4,
-  "since": "2026-12-02T18:18:35Z",
-  "pending": 5
+  "since": "2026-12-03T19:59:14Z",
+  "pending": null
  },
- "last_sweep_at": "2026-12-03T15:35:03Z",
+ "last_sweep_at": "2026-12-04T10:15:37Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"
