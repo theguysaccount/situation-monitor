@@ -1,21 +1,21 @@
 {
- "written_at": "2026-12-04T15:32:36Z",
+ "written_at": "2026-12-05T15:32:00Z",
  "by": "Claude",
- "headline": "Acronis Backup cPanel plugin flaw exploited and in CISA KEV; TeamCity flaw now exploited; Veeam and OpenEMR under attack",
+ "headline": "Exploited PingIDM and Azure APIM flaws added to CISA KEV; Veeam/OpenEMR attacks widen to 10 bugs; TeamCity and Acronis still active",
  "bullets": [
-  {"text": "New: attackers are exploiting an Acronis Backup plugin flaw for cPanel and WHM (CVE-2026-87887), a five-outlet story. CISA added it to KEV on 12-03 with a federal due date of 12-17. SecurityWeek calls it another zero-day in the plugin.", "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"},
-  {"text": "Changed: the critical JetBrains TeamCity flaw (CVE-2026-136858) from yesterday's SITREP is now exploited, one day after disclosure, SecurityWeek reports.", "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"},
-  {"text": "New: hackers are now exploiting critical Veeam flaws that were patched in August, BleepingComputer reports. The board names no CVEs.", "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"},
-  {"text": "New: OpenEMR healthcare software bugs are being exploited for credential theft, BleepingComputer reports. Separately, an unpatched Zimbra flaw lets attackers keep mailbox access after password resets, The Hacker News reports.", "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"},
-  {"text": "New breaches: DoorDash disclosed customer data exposure in an AI-assisted attack (six outlets); Woolworths says up to 14 million Australians are affected; Acquia's breach puts customer credentials at risk.", "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"},
-  {"text": "Still active: the Entra device-code phishing campaign has planted rogue devices in 305 organizations, and the vBulletin unauthenticated command-execution flaw remains on the board as critical.", "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"}
+  {"text": "New: CISA added three exploited flaws to KEV on 12-04 with a federal due date of 12-07: Azure API Management incorrect authorization (CVE-2026-139934) and two PingIDM permission flaws (CVE-2026-80325, CVE-2026-80326).", "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"},
+  {"text": "Changed: The Hacker News now counts 10 Veeam and OpenEMR vulnerabilities under active attack, including CVE-2026-58072. DataBreaches.net notes some of the exploited OpenEMR bugs are not in CISA KEV.", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"},
+  {"text": "Still active: the JetBrains TeamCity flaw (CVE-2026-136858) is being exploited to hijack build agents, and the Acronis Backup cPanel/WHM flaw (CVE-2026-87887) remains in KEV with a 12-17 due date.", "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"},
+  {"text": "New supply-chain risk: G.SKILL's website was hacked to distribute malware inside its software downloads, BleepingComputer reports. Separately, GL.iNet admits using reverse shells on customer routers during its breach response.", "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"},
+  {"text": "Breaches: DoorDash's AI-assisted attack is now an eight-outlet story; Foxconn confirmed a server hack amid a $15 million extortion attempt; Monash IVF patient data was exposed; Roche activated security measures after an alleged attack.", "url": "https://therecord.media/doordash-data-breach-used-ai-tools"},
+  {"text": "Threat activity: Iran-linked hackers have renewed targeting of water and energy utilities, Cybersecurity Dive reports. The Entra device-code phishing campaign (rogue devices in 305 organizations) remains on the board.", "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/"}
  ],
  "actions": [
-  "Acronis Backup for cPanel/WHM: apply Acronis' fix for CVE-2026-87887 now or disable the plugin, then check hosting servers for compromise.",
-  "TeamCity: patch CVE-2026-136858 today, review connected build agents and rotate build secrets; assume exposure if the server was internet-facing.",
-  "Veeam: confirm the August security updates are installed on every backup server and check them for signs of compromise.",
-  "OpenEMR and Zimbra: restrict internet access, apply vendor fixes where available and reset sessions, not just passwords, for Zimbra users.",
-  "Entra: review recently registered devices, remove unknown ones and block device-code sign-in where it is not needed.",
-  "Acquia, DoorDash and Woolworths customers: rotate credentials tied to those services and watch for targeted phishing."
+  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 now and review admin and permission changes.",
+  "Veeam and OpenEMR: install all vendor security updates, restrict internet exposure and check servers for compromise; do not rely on KEV alone for OpenEMR.",
+  "TeamCity: patch CVE-2026-136858, audit build agents and rotate build secrets; Acronis Backup for cPanel/WHM: patch CVE-2026-87887 or disable the plugin.",
+  "G.SKILL software users: treat recent downloads from its website as suspect, verify installers and scan machines that ran them.",
+  "Water and energy operators: review internet-exposed OT and remote-access paths in light of renewed Iran-linked targeting.",
+  "Entra: review recently registered devices and block device-code sign-in where it is not needed."
  ]
 }
