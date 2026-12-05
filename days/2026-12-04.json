@@ -1,0 +1,770 @@
+{
+ "schema": 1,
+ "date": "2026-12-04",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-04T10:15:37Z",
+    4,
+    276.3
+   ],
+   [
+    "2026-12-04T15:32:00Z",
+    4,
+    335.8
+   ],
+   [
+    "2026-12-04T15:33:18Z",
+    3,
+    335.8
+   ],
+   [
+    "2026-12-04T19:20:04Z",
+    3,
+    339.9
+   ],
+   [
+    "2026-12-04T19:27:34Z",
+    3,
+    352.5
+   ]
+  ],
+  "hours_at_level": {
+   "4": 2,
+   "3": 3
+  },
+  "highest": 3,
+  "lowest": 4
+ },
+ "first_seen": {
+  "count": 272,
+  "by_severity": {
+   "medium": 192,
+   "critical": 12,
+   "high": 38,
+   "low": 30
+  },
+  "by_type": {
+   "ransomware": 154,
+   "news": 83,
+   "community": 3,
+   "breach": 28,
+   "kev": 3,
+   "advisory": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "lead": {
+    "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+    "source": "Help Net Security",
+    "published": "2026-12-04T10:56:23Z"
+   }
+  },
+  {
+   "name": "JetBrains TeamCity",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "lead": {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "BleepingComputer",
+    "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash says AI tools used to steal user data",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "source": "The Record",
+    "published": "2026-12-04T16:47:00Z"
+   }
+  },
+  {
+   "name": "Foxconn",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+    "source": "SecurityWeek",
+    "published": "2026-12-03T16:51:28Z"
+   }
+  },
+  {
+   "name": "GitHub Commit History Exposes 80,409 Espionage Commands From…",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "published": "2026-12-04T12:02:04Z"
+   }
+  },
+  {
+   "name": "ISP",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+    "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+    "source": "The Register",
+    "published": "2026-12-02T21:28:00Z"
+   }
+  },
+  {
+   "name": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance…",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "source": "The Hacker News",
+    "published": "2026-12-02T14:57:04Z"
+   }
+  },
+  {
+   "name": "LifeStance",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "LifeStance Health Confirms Security Incident, Investigating Scope (1)",
+    "url": "https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-03T02:05:48Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "published": "2026-12-04T19:18:19Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T13:05:24Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+   "published": "2026-12-04T10:56:23Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": [
+    "CVE-2026-87887"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "published": "2026-12-04T10:51:24Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published": "2026-12-04T10:50:25Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "published": "2026-12-04T08:02:45Z",
+   "first_seen": "2026-12-04T10:15:37Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "published": "2026-12-04T07:37:14Z",
+   "first_seen": "2026-12-04T10:15:37Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published": "2026-12-04T04:19:14Z",
+   "first_seen": "2026-12-04T10:15:37Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "published": "2026-12-03T21:04:26Z",
+   "first_seen": "2026-12-04T10:15:37Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
+   "published": "2026-12-04T18:53:29Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "source": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "published": "2026-12-04T17:26:31Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": [
+    "CVE-2026-114938"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DoorDash says AI tools used to steal user data",
+   "source": "The Record",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "published": "2026-12-04T16:47:00Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published": "2026-12-04T16:16:11Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
+   "published": "2026-12-04T15:42:18Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "published": "2026-12-04T15:00:10Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "source": "The Record",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "published": "2026-12-04T15:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
+   "published": "2026-12-04T14:29:51Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published": "2026-12-04T14:15:23Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "source": "The Record",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "published": "2026-12-04T14:13:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Iran-linked hackers renew targeting of water, energy utilities",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
+   "published": "2026-12-04T14:00:00Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
+   "published": "2026-12-04T13:55:08Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
+   "published": "2026-12-04T13:54:49Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Roche activates security measures after alleged cyber attack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
+   "published": "2026-12-04T13:19:49Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "source": "The Record",
+   "url": "https://therecord.media/china-hackers-russia-belarus",
+   "published": "2026-12-04T13:15:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+   "published": "2026-12-04T12:41:06Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-139934",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "due": "2026-12-07",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-80325",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+   "due": "2026-12-07",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "due": "2026-12-07",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Error 1109",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.actusnews.com/fr/macomptafr/cp/2026/12/04/macompta_fr-a-retabli-ses-services-sa-plateforme-agreee-n_a-pas-ete-touchee-par-la-cyberattaque",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων – Συναγερμός στις αρμόδιες αρχές | MEGA TV",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.megatv.com/2026/12/04/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-synagermos-stis-armodies-arxes/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident detected at Poland’s National Institute of Public Health",
+   "source": "ransomware.live disclosures",
+   "url": "https://ua.news/en/world/u-pols-komu-instituti-gromadskogo-zdorovia-viiavili-kiberintsident-rmf24",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "У Польщі підтвердили факт кібератаки на системи каналізації та заявили про нову — на медичну установу",
+   "source": "ransomware.live disclosures",
+   "url": "https://slawa.tv/96869095/u-polshchi-pidtverdili-fakt-kiberataki-na-sistemi-kanalizatsi-ta-zayavili-pro-novu--na-medichnu-ustanovu",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff bei dm-Dienstleister: Kunden jetzt gewarnt",
+   "source": "ransomware.live disclosures",
+   "url": "https://karlobag.eu/de/technik/dm-warnt-kunden-nach-cyberangriff-auf-bewertungsdienstleister-daten-zu-online-be-z1et4/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Acquia tells customers to replace security keys after cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/acquia-cloud-console-cyberattack/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattaque chez Roche : les données personnelles de plus de 3 millions de personnes, dont 2,8 millions de patients, potentiellement dérobées",
+   "source": "ransomware.live disclosures",
+   "url": "https://frenchbreaches.com/blog/roche-cyberattaque-fuite-donnees-3-millions-patients-inception",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Tayland Başbakanlık Ofisinin bilgi sistemlerine siber saldırı düzenlendi",
+   "source": "ransomware.live disclosures",
+   "url": "https://aa.com.tr/tr/dunya/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlendi/4147224",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque chez DoorDash: des renseignements personnels de clients volés",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.qub.ca/article/cyberattaque-chez-doordash-des-renseignements-personnels-de-clients-compromis-414262275",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ビジネスエンジニアリング（B-EN-G）にランサムウェア攻撃、顧客向け会計・販売管理クラウドとサプライチェーン管理サービスが停止|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/b-en-g-ransomware-erp-supply-chain-service-outage-2026/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Attacco hacker alle cliniche Moncucco e Santa Chiara",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ticinonews.ch/ticino/attacco-hacker-alle-cliniche-moncucco-e-santa-chiara-447916",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une rançon exigée",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/cormeilles-en-parisis-une-cyberattaque-frappe-la-mairie-une-rancon-exigee/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Lootjestrekken.nl gehackt: alle lootjes op straat",
+   "source": "ransomware.live disclosures",
+   "url": "https://speld.nl/2026/12/03/lootjestrekkennl-gehackt-alle-lootjes-op-straat",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Alsbach-Hähnlein: Ausmaß der Attacke ist noch unklar",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-verwaltung-stark-eingeschraenkt-v1,cyberangriff-alsbach-haehnlein-100.html",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cadeaukaarten van onder meer Bol, VVV en Hema niet te gebruiken",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.rtl.nl/nieuws/artikel/5668523/hack-intersolve-cadeaukaarten-niet-te-verzilveren",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "介護記録ソフト「Care-wing（介護の翼）」にサイバー攻撃、利用者の個人情報漏洩を確認 施設の部屋番号も流出|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/care-wing-logic-data-breach-2026/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ADEKA傘下の日本農薬、AI病害虫診断アプリにサイバー攻撃、1,833件の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/nichino-adeka-ai-app-cyberattack-data-breach-1833-20261201/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Major Australian IVF firm hit by 'material' cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.dailymail.com/news/article-16341073/major-australian-ivf-company-hit-material-cyber-attack.html",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Tennessee’s Jackson-Madison County schools may reschedule exams after cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/jackson-madison-county-tennessee-schools-cyber-incident/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "研修管理システム「manaable（マナブル）」にサイバー攻撃、43団体の会員・受講者情報漏洩の恐れ 岐阜県看護協会は全機能を停止|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/manaable-data-breach-43-organizations-202612/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident disrupts 2 Texas agency operations",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Münih’te sağlık merkezine siber saldırı: Hastaların özel bilgileri çalındı",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.arti49.com/munihte-saglik-merkezine-siber-saldiri-hastalarin-ozel-bilgileri-calindi-2404372h.htm",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "八达通遭网络攻击 约60万项「转数快」收款人资料外泄 700份身分证副本被存取",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.stheadline.com/zh-hans/society/3643616/八达通遭网络攻击-约60万项转数快收款人资料外泄-700份身分证副本被存取",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "美國心理健康平台遭駭 估 210 萬人個資外洩股價重挫逾 7% | LIFE生活網",
+   "source": "ransomware.live disclosures",
+   "url": "https://life.tw/article/美國心理健康平台遭駭-估-210-萬人個資外洩股價重挫逾-7-3246002",
+   "published": "2026-12-04T00:00:00Z",
+   "first_seen": "2026-12-04T15:32:00Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 157,
+  "groups": [
+   [
+    "n0n",
+    45
+   ],
+   [
+    "m3rx",
+    32
+   ],
+   [
+    "alduin",
+    29
+   ],
+   [
+    "h4x0r LAaB",
+    9
+   ],
+   [
+    "the gentlemen",
+    5
+   ],
+   [
+    "SilentRansomGroup",
+    4
+   ],
+   [
+    "leakeddata",
+    4
+   ],
+   [
+    "everest",
+    4
+   ],
+   [
+    "Inception",
+    4
+   ],
+   [
+    "the cabal",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-04",
+  "exploited": 12.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 2.5,
+  "kev": 3,
+  "claims": 157,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "Claude still falls for old jailbreak exploits",
+  "top_url": "https://spectrum.ieee.org/anthropic-ipo-security"
+ },
+ "sitreps": [
+  "sitreps/2026-12-04/153236Z.json"
+ ]
+}

@@ -58,6 +58,7 @@
   "ap-router",
   "apache",
   "apex",
+  "apim",
   "apisix",
   "apm",
   "apple",
@@ -96,6 +97,7 @@
   "aviatrix",
   "ax21",
   "axis",
+  "azure",
   "backup",
   "balbooa",
   "barracuda",
@@ -667,6 +669,8 @@
   "phpmyadmin",
   "phpunit",
   "pi-hole",
+  "ping",
+  "pingidm",
   "pixel",
   "planning",
   "player",
@@ -2672,6 +2676,7 @@
   "CVE-2026-1340",
   "CVE-2026-134624",
   "CVE-2026-136716",
+  "CVE-2026-139934",
   "CVE-2026-15409",
   "CVE-2026-15410",
   "CVE-2026-1603",
@@ -2812,6 +2817,8 @@
   "CVE-2026-76466",
   "CVE-2026-76504",
   "CVE-2026-76519",
+  "CVE-2026-80325",
+  "CVE-2026-80326",
   "CVE-2026-8037",
   "CVE-2026-81578",
   "CVE-2026-81963",
@@ -2852,11 +2859,11 @@
   "CVE-2026-97229"
  ],
  "level": {
-  "value": 4,
-  "since": "2026-12-03T19:59:14Z",
+  "value": 3,
+  "since": "2026-12-04T15:33:18Z",
   "pending": null
  },
- "last_sweep_at": "2026-12-04T10:15:37Z",
+ "last_sweep_at": "2026-12-05T01:57:48Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"
