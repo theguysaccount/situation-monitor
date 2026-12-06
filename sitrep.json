@@ -1,21 +1,21 @@
 {
- "written_at": "2026-12-05T15:32:00Z",
+ "written_at": "2026-12-06T15:32:03Z",
  "by": "Claude",
- "headline": "Exploited PingIDM and Azure APIM flaws added to CISA KEV; Veeam/OpenEMR attacks widen to 10 bugs; TeamCity and Acronis still active",
+ "headline": "FBI warns of autonomous-AI attacks; PingIDM and Azure APIM KEV deadline is 12-07; Woolworths, Mixpanel and healthcare breaches",
  "bullets": [
-  {"text": "New: CISA added three exploited flaws to KEV on 12-04 with a federal due date of 12-07: Azure API Management incorrect authorization (CVE-2026-139934) and two PingIDM permission flaws (CVE-2026-80325, CVE-2026-80326).", "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"},
-  {"text": "Changed: The Hacker News now counts 10 Veeam and OpenEMR vulnerabilities under active attack, including CVE-2026-58072. DataBreaches.net notes some of the exploited OpenEMR bugs are not in CISA KEV.", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"},
-  {"text": "Still active: the JetBrains TeamCity flaw (CVE-2026-136858) is being exploited to hijack build agents, and the Acronis Backup cPanel/WHM flaw (CVE-2026-87887) remains in KEV with a 12-17 due date.", "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"},
-  {"text": "New supply-chain risk: G.SKILL's website was hacked to distribute malware inside its software downloads, BleepingComputer reports. Separately, GL.iNet admits using reverse shells on customer routers during its breach response.", "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"},
-  {"text": "Breaches: DoorDash's AI-assisted attack is now an eight-outlet story; Foxconn confirmed a server hack amid a $15 million extortion attempt; Monash IVF patient data was exposed; Roche activated security measures after an alleged attack.", "url": "https://therecord.media/doordash-data-breach-used-ai-tools"},
-  {"text": "Threat activity: Iran-linked hackers have renewed targeting of water and energy utilities, Cybersecurity Dive reports. The Entra device-code phishing campaign (rogue devices in 305 organizations) remains on the board.", "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/"}
+  {"text": "New: the FBI warns that hackers are using autonomous AI to attack government and critical infrastructure, The Hacker News reports. It follows DoorDash's AI-assisted breach, still an eight-outlet story.", "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"},
+  {"text": "Deadline tomorrow: CISA's federal due date for the exploited Azure API Management flaw (CVE-2026-139934) and two PingIDM permission flaws (CVE-2026-80325, CVE-2026-80326) is 12-07.", "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"},
+  {"text": "Still active: 10 Veeam and OpenEMR vulnerabilities under attack (including CVE-2026-58072), the TeamCity build-agent hijack flaw (CVE-2026-136858), and the Acronis Backup cPanel/WHM flaw (CVE-2026-87887, KEV due 12-17).", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"},
+  {"text": "New breaches: Mixpanel disclosed a new security breach affecting customers; Woolworths confirmed customer data was stolen from a 14-million-record database; Italy's Mooney confirmed an attack and says it paid no ransom.", "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"},
+  {"text": "Healthcare: the Monash IVF breach is now a three-outlet story; a medical practice network's ransomware attack affects up to 225,000 patients; Daixin leaked 191,000 purported Empath Health patient records.", "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"},
+  {"text": "Disruption: Transnet declared force majeure at all its container terminals after a cyber incident. Supply-chain risk from the G.SKILL website serving malware in software downloads remains on the board.", "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"}
  ],
  "actions": [
-  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 now and review admin and permission changes.",
-  "Veeam and OpenEMR: install all vendor security updates, restrict internet exposure and check servers for compromise; do not rely on KEV alone for OpenEMR.",
+  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 before the 12-07 deadline and review permission changes.",
+  "Veeam and OpenEMR: install all vendor security updates, limit internet exposure and check for compromise; do not rely on KEV alone for OpenEMR.",
   "TeamCity: patch CVE-2026-136858, audit build agents and rotate build secrets; Acronis Backup for cPanel/WHM: patch CVE-2026-87887 or disable the plugin.",
-  "G.SKILL software users: treat recent downloads from its website as suspect, verify installers and scan machines that ran them.",
-  "Water and energy operators: review internet-exposed OT and remote-access paths in light of renewed Iran-linked targeting.",
-  "Entra: review recently registered devices and block device-code sign-in where it is not needed."
+  "Mixpanel customers: watch for the vendor's notice, review what data you send to Mixpanel and rotate any project tokens or API secrets it holds.",
+  "Critical infrastructure operators: review exposed remote access and alerting for fast, automated attack patterns in light of the FBI warning.",
+  "G.SKILL software users: treat recent downloads from its website as suspect, verify installers and scan machines that ran them."
  ]
 }
