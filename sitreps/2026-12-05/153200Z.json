@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-05T15:32:00Z",
+ "by": "Claude",
+ "headline": "Exploited PingIDM and Azure APIM flaws added to CISA KEV; Veeam/OpenEMR attacks widen to 10 bugs; TeamCity and Acronis still active",
+ "bullets": [
+  {
+   "text": "New: CISA added three exploited flaws to KEV on 12-04 with a federal due date of 12-07: Azure API Management incorrect authorization (CVE-2026-139934) and two PingIDM permission flaws (CVE-2026-80325, CVE-2026-80326).",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
+  {
+   "text": "Changed: The Hacker News now counts 10 Veeam and OpenEMR vulnerabilities under active attack, including CVE-2026-58072. DataBreaches.net notes some of the exploited OpenEMR bugs are not in CISA KEV.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
+  {
+   "text": "Still active: the JetBrains TeamCity flaw (CVE-2026-136858) is being exploited to hijack build agents, and the Acronis Backup cPanel/WHM flaw (CVE-2026-87887) remains in KEV with a 12-17 due date.",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
+   "text": "New supply-chain risk: G.SKILL's website was hacked to distribute malware inside its software downloads, BleepingComputer reports. Separately, GL.iNet admits using reverse shells on customer routers during its breach response.",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+  },
+  {
+   "text": "Breaches: DoorDash's AI-assisted attack is now an eight-outlet story; Foxconn confirmed a server hack amid a $15 million extortion attempt; Monash IVF patient data was exposed; Roche activated security measures after an alleged attack.",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+  },
+  {
+   "text": "Threat activity: Iran-linked hackers have renewed targeting of water and energy utilities, Cybersecurity Dive reports. The Entra device-code phishing campaign (rogue devices in 305 organizations) remains on the board.",
+   "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/"
+  }
+ ],
+ "actions": [
+  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 now and review admin and permission changes.",
+  "Veeam and OpenEMR: install all vendor security updates, restrict internet exposure and check servers for compromise; do not rely on KEV alone for OpenEMR.",
+  "TeamCity: patch CVE-2026-136858, audit build agents and rotate build secrets; Acronis Backup for cPanel/WHM: patch CVE-2026-87887 or disable the plugin.",
+  "G.SKILL software users: treat recent downloads from its website as suspect, verify installers and scan machines that ran them.",
+  "Water and energy operators: review internet-exposed OT and remote-access paths in light of renewed Iran-linked targeting.",
+  "Entra: review recently registered devices and block device-code sign-in where it is not needed."
+ ]
+}

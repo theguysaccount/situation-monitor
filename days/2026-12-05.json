@@ -1,0 +1,261 @@
+{
+ "schema": 1,
+ "date": "2026-12-05",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-05T01:57:48Z",
+    3,
+    331.9
+   ],
+   [
+    "2026-12-05T02:05:30Z",
+    3,
+    331.9
+   ],
+   [
+    "2026-12-05T10:42:12Z",
+    3,
+    335.0
+   ],
+   [
+    "2026-12-05T15:31:38Z",
+    3,
+    344.1
+   ]
+  ],
+  "hours_at_level": {
+   "3": 4
+  },
+  "highest": 3,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 45,
+  "by_severity": {
+   "medium": 35,
+   "high": 3,
+   "low": 6,
+   "critical": 1
+  },
+  "by_type": {
+   "ransomware": 29,
+   "news": 14,
+   "vuln": 1,
+   "advisory": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "lead": {
+    "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+    "source": "Help Net Security",
+    "published": "2026-12-04T10:56:23Z"
+   }
+  },
+  {
+   "name": "JetBrains TeamCity",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "lead": {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "BleepingComputer",
+    "published": "2026-12-04T19:18:19Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash says AI tools used to steal user data",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "source": "The Record",
+    "published": "2026-12-04T16:47:00Z"
+   }
+  },
+  {
+   "name": "OpenEMR",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "lead": {
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T11:04:59Z"
+   }
+  },
+  {
+   "name": "PingIDM",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "lead": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T05:51:09Z"
+   }
+  },
+  {
+   "name": "GitHub Commit History Exposes 80,409 Espionage Commands From…",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "published": "2026-12-04T12:02:04Z"
+   }
+  },
+  {
+   "name": "Azure",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "lead": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T05:51:09Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published": "2026-12-05T11:04:59Z",
+   "first_seen": "2026-12-05T15:31:38Z",
+   "cves": [
+    "CVE-2026-58072"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-05T15:05:15Z",
+   "first_seen": "2026-12-05T15:31:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-05T05:51:09Z",
+   "first_seen": "2026-12-05T10:42:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-04T21:56:42Z",
+   "first_seen": "2026-12-05T01:57:48Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [],
+ "ransomware_claims": {
+  "count": 22,
+  "groups": [
+   [
+    "qilin",
+    3
+   ],
+   [
+    "redwire",
+    3
+   ],
+   [
+    "lamashtu",
+    2
+   ],
+   [
+    "interlock",
+    1
+   ],
+   [
+    "vexy",
+    1
+   ],
+   [
+    "Vexy Ransomware",
+    1
+   ],
+   [
+    "Wallstreet",
+    1
+   ],
+   [
+    "kotik",
+    1
+   ],
+   [
+    "akira",
+    1
+   ],
+   [
+    "pear",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-05",
+  "exploited": 0.0,
+  "ransomware": 5.5,
+  "breaches": 0.0,
+  "community": 0.6,
+  "kev": 0,
+  "claims": 22,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+  "top_url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+ },
+ "sitreps": [
+  "sitreps/2026-12-05/153200Z.json"
+ ]
+}
