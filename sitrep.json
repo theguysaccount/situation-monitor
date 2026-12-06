@@ -11,7 +11,7 @@
   {"text": "Disruption: Transnet declared force majeure at all its container terminals after a cyber incident. Supply-chain risk from the G.SKILL website serving malware in software downloads remains on the board.", "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"}
  ],
  "actions": [
-  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 before the 12-07 deadline and review permission changes.",
+  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 by 12-07 and review permission changes.",
   "Veeam and OpenEMR: install all vendor security updates, limit internet exposure and check for compromise; do not rely on KEV alone for OpenEMR.",
   "TeamCity: patch CVE-2026-136858, audit build agents and rotate build secrets; Acronis Backup for cPanel/WHM: patch CVE-2026-87887 or disable the plugin.",
   "Mixpanel customers: watch for the vendor's notice, review what data you send to Mixpanel and rotate any project tokens or API secrets it holds.",
