@@ -1,0 +1,380 @@
+{
+ "schema": 1,
+ "date": "2026-12-06",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-06T00:58:28Z",
+    3,
+    348.1
+   ],
+   [
+    "2026-12-06T08:52:39Z",
+    3,
+    348.1
+   ],
+   [
+    "2026-12-06T15:31:40Z",
+    3,
+    367.4
+   ],
+   [
+    "2026-12-06T15:58:10Z",
+    3,
+    367.4
+   ],
+   [
+    "2026-12-06T15:58:59Z",
+    3,
+    367.4
+   ],
+   [
+    "2026-12-06T17:52:25Z",
+    3,
+    374.9
+   ],
+   [
+    "2026-12-06T18:03:45Z",
+    3,
+    374.9
+   ]
+  ],
+  "hours_at_level": {
+   "3": 7
+  },
+  "highest": 3,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 51,
+  "by_severity": {
+   "medium": 35,
+   "high": 12,
+   "critical": 1,
+   "low": 3
+  },
+  "by_type": {
+   "ransomware": 27,
+   "news": 20,
+   "community": 2,
+   "breach": 2
+  }
+ },
+ "situations": [
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "lead": {
+    "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+    "source": "Help Net Security",
+    "published": "2026-12-04T10:56:23Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash says AI tools used to steal user data",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "source": "The Record",
+    "published": "2026-12-04T16:47:00Z"
+   }
+  },
+  {
+   "name": "OpenEMR",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "lead": {
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T11:04:59Z"
+   }
+  },
+  {
+   "name": "Monash IVF",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "source": "BleepingComputer",
+    "published": "2026-12-06T15:13:25Z"
+   }
+  },
+  {
+   "name": "PingIDM",
+   "severity": "high",
+   "outlets": 2,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+   ],
+   "lead": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T05:51:09Z"
+   }
+  },
+  {
+   "name": "Azure",
+   "severity": "high",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "lead": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "published": "2026-12-05T05:51:09Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published": "2026-12-05T17:28:53Z",
+   "first_seen": "2026-12-06T00:58:28Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+   "published": "2026-12-06T17:40:09Z",
+   "first_seen": "2026-12-06T17:52:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "published": "2026-12-06T17:23:14Z",
+   "first_seen": "2026-12-06T17:52:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published": "2026-12-06T15:13:25Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/",
+   "published": "2026-12-06T13:49:56Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/",
+   "published": "2026-12-06T12:58:45Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Japanese artist bait hackers with 600 million fake identities",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/japanese-artist-bait-hackers-with-600-million-fake-identities/",
+   "published": "2026-12-06T12:44:02Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
+   "published": "2026-12-06T12:43:54Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
+   "published": "2026-12-06T12:43:32Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Transnet Declares Force Majeure At All Container Terminals After Cyber Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Council takes action following attempted cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.somerset.gov.uk/news/council-takes-action-following-attempted-cyber-attack/",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-06T17:52:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+   "published": "2026-12-05T22:03:13Z",
+   "first_seen": "2026-12-06T00:58:28Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-05T20:33:30Z",
+   "first_seen": "2026-12-06T00:58:28Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Transnet Declares Force Majeure At All Container Terminals After Cyber Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-06T15:31:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Council takes action following attempted cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.somerset.gov.uk/news/council-takes-action-following-attempted-cyber-attack/",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-06T17:52:25Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+   "source": "ransomware.live disclosures",
+   "url": "https://stock.mk.co.kr/news/view/1211814",
+   "published": "2026-12-06T00:00:00Z",
+   "first_seen": "2026-12-04T19:20:04Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 26,
+  "groups": [
+   [
+    "qilin",
+    8
+   ],
+   [
+    "2027 dataleaks",
+    7
+   ],
+   [
+    "vexy",
+    2
+   ],
+   [
+    "emperador",
+    2
+   ],
+   [
+    "obsoft",
+    2
+   ],
+   [
+    "2027 Dataleaks",
+    1
+   ],
+   [
+    "h4x0r laab",
+    1
+   ],
+   [
+    "spirals",
+    1
+   ],
+   [
+    "incransom",
+    1
+   ],
+   [
+    "Redwire",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-06",
+  "exploited": 0.0,
+  "ransomware": 6.5,
+  "breaches": 0.0,
+  "community": 0.6,
+  "kev": 0,
+  "claims": 26,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+  "top_url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
+ },
+ "sitreps": [
+  "sitreps/2026-12-06/153203Z.json"
+ ]
+}
