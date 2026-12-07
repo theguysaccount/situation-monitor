@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-07T16:11:09Z",
+ "by": "Claude",
+ "headline": "Unpatched Exchange OWA zero-day under attack; TeamViewer CVSS 10 RCE; DoorDash breach adds 274M accounts to HIBP",
+ "bullets": [
+  {
+   "text": "New: Microsoft warns an Exchange Server zero-day (CVE-2026-145693) is exploited in attacks via crafted emails hitting OWA, with no patch available yet. Five outlets now carry it.",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"
+  },
+  {
+   "text": "New: TeamViewer urges customers to patch a maximum-severity (CVSS 10.0) remote code execution chain, CVE-2026-125690, per its security bulletin TV-2026-1017.",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  },
+  {
+   "text": "KEV due today (12-07): exploited Azure API Management flaw CVE-2026-139934 and PingIDM flaws CVE-2026-80325 and CVE-2026-80326; SecurityWeek reports the PingIDM flaws are being exploited in attacks.",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+  },
+  {
+   "text": "DoorDash: 273,905,108 accounts were added to Have I Been Pwned; reports say email and physical addresses were exposed. Mixpanel has reset credentials after its own breach.",
+   "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+  },
+  {
+   "text": "Disruption: LG Energy Solution halted factories worldwide after a cyberattack and is restarting some; NRG Energy disclosed theft of customer data; Greece took its tax portal offline.",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories"
+  },
+  {
+   "text": "Still active: Veeam and OpenEMR flaws under attack (incl. CVE-2026-58072); Acronis Backup CVE-2026-87887 is KEV-due 12-17. Apache says Submarine CVE-2026-129817 (CVSS 9.8) will get no patch.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  }
+ ],
+ "actions": [
+  "Exchange: no patch exists for CVE-2026-145693; follow Microsoft's mitigation guidance, limit OWA internet exposure and hunt for compromise from crafted emails.",
+  "TeamViewer: apply the fix from bulletin TV-2026-1017 for CVE-2026-125690 on every host and restrict inbound TeamViewer access until done.",
+  "Azure API Management and PingIDM: finish patching CVE-2026-139934, CVE-2026-80325 and CVE-2026-80326 today and review recent permission changes.",
+  "DoorDash users and staff: expect phishing using leaked addresses; check HIBP for corporate domains. Mixpanel customers: rotate tokens and secrets held there.",
+  "Apache Submarine: with no patch planned for CVE-2026-129817, remove or isolate any deployment.",
+  "Veeam, OpenEMR and Acronis Backup for cPanel/WHM: install vendor security updates and check for signs of compromise."
+ ]
+}
