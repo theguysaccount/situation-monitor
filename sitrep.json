@@ -1,21 +1,21 @@
 {
- "written_at": "2026-12-06T15:32:03Z",
+ "written_at": "2026-12-07T16:11:09Z",
  "by": "Claude",
- "headline": "FBI warns of autonomous-AI attacks; PingIDM and Azure APIM KEV deadline is 12-07; Woolworths, Mixpanel and healthcare breaches",
+ "headline": "Unpatched Exchange OWA zero-day under attack; TeamViewer CVSS 10 RCE; DoorDash breach adds 274M accounts to HIBP",
  "bullets": [
-  {"text": "New: the FBI warns that hackers are using autonomous AI to attack government and critical infrastructure, The Hacker News reports. It follows DoorDash's AI-assisted breach, still an eight-outlet story.", "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"},
-  {"text": "Deadline tomorrow: CISA's federal due date for the exploited Azure API Management flaw (CVE-2026-139934) and two PingIDM permission flaws (CVE-2026-80325, CVE-2026-80326) is 12-07.", "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"},
-  {"text": "Still active: 10 Veeam and OpenEMR vulnerabilities under attack (including CVE-2026-58072), the TeamCity build-agent hijack flaw (CVE-2026-136858), and the Acronis Backup cPanel/WHM flaw (CVE-2026-87887, KEV due 12-17).", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"},
-  {"text": "New breaches: Mixpanel disclosed a new security breach affecting customers; Woolworths confirmed customer data was stolen from a 14-million-record database; Italy's Mooney confirmed an attack and says it paid no ransom.", "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"},
-  {"text": "Healthcare: the Monash IVF breach is now a three-outlet story; a medical practice network's ransomware attack affects up to 225,000 patients; Daixin leaked 191,000 purported Empath Health patient records.", "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"},
-  {"text": "Disruption: Transnet declared force majeure at all its container terminals after a cyber incident. Supply-chain risk from the G.SKILL website serving malware in software downloads remains on the board.", "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"}
+  {"text": "New: Microsoft warns an Exchange Server zero-day (CVE-2026-145693) is exploited in attacks via crafted emails hitting OWA, with no patch available yet. Five outlets now carry it.", "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"},
+  {"text": "New: TeamViewer urges customers to patch a maximum-severity (CVSS 10.0) remote code execution chain, CVE-2026-125690, per its security bulletin TV-2026-1017.", "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"},
+  {"text": "KEV due today (12-07): exploited Azure API Management flaw CVE-2026-139934 and PingIDM flaws CVE-2026-80325 and CVE-2026-80326; SecurityWeek reports the PingIDM flaws are being exploited in attacks.", "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"},
+  {"text": "DoorDash: 273,905,108 accounts were added to Have I Been Pwned; reports say email and physical addresses were exposed. Mixpanel has reset credentials after its own breach.", "url": "https://haveibeenpwned.com/Breach/DoorDash2026"},
+  {"text": "Disruption: LG Energy Solution halted factories worldwide after a cyberattack and is restarting some; NRG Energy disclosed theft of customer data; Greece took its tax portal offline.", "url": "https://therecord.media/lg-energy-cyberattack-factories"},
+  {"text": "Still active: Veeam and OpenEMR flaws under attack (incl. CVE-2026-58072); Acronis Backup CVE-2026-87887 is KEV-due 12-17. Apache says Submarine CVE-2026-129817 (CVSS 9.8) will get no patch.", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"}
  ],
  "actions": [
-  "PingIDM and Azure API Management: apply vendor fixes for CVE-2026-80325, CVE-2026-80326 and CVE-2026-139934 by 12-07 and review permission changes.",
-  "Veeam and OpenEMR: install all vendor security updates, limit internet exposure and check for compromise; do not rely on KEV alone for OpenEMR.",
-  "TeamCity: patch CVE-2026-136858, audit build agents and rotate build secrets; Acronis Backup for cPanel/WHM: patch CVE-2026-87887 or disable the plugin.",
-  "Mixpanel customers: watch for the vendor's notice, review what data you send to Mixpanel and rotate any project tokens or API secrets it holds.",
-  "Critical infrastructure operators: review exposed remote access and alerting for fast, automated attack patterns in light of the FBI warning.",
-  "G.SKILL software users: treat recent downloads from its website as suspect, verify installers and scan machines that ran them."
+  "Exchange: no patch exists for CVE-2026-145693; follow Microsoft's mitigation guidance, limit OWA internet exposure and hunt for compromise from crafted emails.",
+  "TeamViewer: apply the fix from bulletin TV-2026-1017 for CVE-2026-125690 on every host and restrict inbound TeamViewer access until done.",
+  "Azure API Management and PingIDM: finish patching CVE-2026-139934, CVE-2026-80325 and CVE-2026-80326 today and review recent permission changes.",
+  "DoorDash users and staff: expect phishing using leaked addresses; check HIBP for corporate domains. Mixpanel customers: rotate tokens and secrets held there.",
+  "Apache Submarine: with no patch planned for CVE-2026-129817, remove or isolate any deployment.",
+  "Veeam, OpenEMR and Acronis Backup for cPanel/WHM: install vendor security updates and check for signs of compromise."
  ]
 }
