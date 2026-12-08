@@ -1,0 +1,651 @@
+{
+ "schema": 1,
+ "date": "2026-12-07",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-07T00:13:56Z",
+    3,
+    383.8
+   ],
+   [
+    "2026-12-07T10:10:24Z",
+    3,
+    396.8
+   ],
+   [
+    "2026-12-07T16:10:38Z",
+    3,
+    439.8
+   ],
+   [
+    "2026-12-07T16:11:49Z",
+    2,
+    439.8
+   ],
+   [
+    "2026-12-07T22:52:11Z",
+    2,
+    446.1
+   ]
+  ],
+  "hours_at_level": {
+   "3": 3,
+   "2": 2
+  },
+  "highest": 2,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 201,
+  "by_severity": {
+   "medium": 127,
+   "high": 31,
+   "critical": 16,
+   "low": 27
+  },
+  "by_type": {
+   "ransomware": 93,
+   "vuln": 2,
+   "news": 86,
+   "advisory": 1,
+   "community": 1,
+   "breach": 17,
+   "kev": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Microsoft Exchange",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "lead": {
+    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+    "source": "Dark Reading",
+    "published": "2026-12-07T15:55:18Z"
+   }
+  },
+  {
+   "name": "TeamViewer",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "lead": {
+    "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+    "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+    "source": "The Register",
+    "published": "2026-12-07T19:02:00Z"
+   }
+  },
+  {
+   "name": "Microsoft Azure",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "lead": {
+    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T09:34:17Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash (2026): 273,905,108 accounts added to Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+    "source": "Have I Been Pwned",
+    "published": "2026-12-07T06:46:10Z"
+   }
+  },
+  {
+   "name": "NRG Energy",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T20:30:40Z"
+   }
+  },
+  {
+   "name": "Financial",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Principal Financial Outage Leaves Retirement Customers Without Online Access for Days - AOL",
+    "url": "https://www.aol.com/articles/principal-financial-outage-leaves-retirement-155504000.html",
+    "source": "ransomware.live disclosures",
+    "published": "2026-12-07T00:00:00Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "published": "2026-12-07T22:15:18Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+   "published": "2026-12-07T19:02:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "published": "2026-12-07T15:55:18Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+   "published": "2026-12-07T14:40:49Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "published": "2026-12-07T12:56:26Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": [
+    "CVE-2026-125690"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published": "2026-12-07T12:21:42Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-07T10:49:47Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "published": "2026-12-07T09:34:17Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": [
+    "CVE-2026-139934"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-07T09:34:17Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": [
+    "CVE-2026-139934"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published": "2026-12-07T08:30:41Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "published": "2026-12-07T07:48:45Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "DoorDash (2026): 273,905,108 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+   "published": "2026-12-07T06:46:10Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published": "2026-12-07T06:16:21Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "published": "2026-12-06T21:27:55Z",
+   "first_seen": "2026-12-07T00:13:56Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "published": "2026-12-07T22:32:02Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "published": "2026-12-07T20:30:40Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+   "published": "2026-12-07T19:17:05Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "published": "2026-12-07T18:25:28Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "published": "2026-12-07T17:50:04Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "RedWire: a new group that has been hitting health systems",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
+   "published": "2026-12-07T17:12:54Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "source": "The Record",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "published": "2026-12-07T16:22:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "published": "2026-12-07T15:00:10Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "published": "2026-12-07T14:51:42Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DoorDash data breach leaks over 273M customers’ addresses",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
+   "published": "2026-12-07T14:44:52Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "title": "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "due": "2026-12-10",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "DoorDash (2026): 273,905,108 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+   "published": "2026-12-07T06:46:10Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nocutnews.co.kr/news/6617706",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T10:10:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Κυβερνοεπίθεση στην NRG Energy – Πρόσβαση σε προσωπικά δεδομένα πελατών",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.energymag.gr/epikairotita/130141_kybernoepithesi-stin-nrg-energy-prosbasi-se-prosopika-dedomena-pelaton",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo - Cyber Security 360",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "家事代行のベアーズにサイバー攻撃、18万3,886人の個人情報漏洩を確認 住所・口座情報・鍵管理情報も流出、利用者が取るべき対策は|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/bears-data-breach-183886-key-management-information-personal-security/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Principal Financial Outage Leaves Retirement Customers Without Online Access for Days - AOL",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.aol.com/articles/principal-financial-outage-leaves-retirement-155504000.html",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "MAZAMET. Mazamet : une cyberattaque a paralysé les services informatiques de la mairie pendant plusieurs jours",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.letarnlibre.com/actualite-15921-mazamet-mazamet-une-cyberattaque-a-paralyse-les-services-informatiques-de-la-mairie-pendant-plusieurs-jours",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Infomaniak piraté : des bases de données compromises",
+   "source": "ransomware.live disclosures",
+   "url": "https://frenchbreaches.com/alertes/infomaniak-cyberattaque-fuite-donnees-hebergement-web-mx9jj4pp8u8nknjb2oj",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Sicherheits-News zum 4.12.2026",
+   "source": "ransomware.live disclosures",
+   "url": "https://borncity.com/blog/2026/12/04/sicherheits-news-zum-4-12-2026/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cybersicherheitsvorfall bei Constructiv",
+   "source": "ransomware.live disclosures",
+   "url": "https://constructiv.be/de/crisis/cybersicherheitsvorfall-bei-constructiv/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T16:10:38Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Pennsylvania’s Highlands School District cancels Monday classes amid possible cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/highlands-school-district-pennsylvania-cyber-incident-closures/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberangriff auf BDMS-Kliniken, Thailand",
+   "source": "ransomware.live disclosures",
+   "url": "https://der-farang.com/de/pages/cyberangriff-auf-bdms-kliniken",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff durchkreuzt laut Insidern die Börsengangpläne des von Bain unterstützten Softwareunternehmens WHI",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47I008:0/",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "L’Université de Sherbrooke victime d’une cyberattaque",
+   "source": "ransomware.live disclosures",
+   "url": "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Une clinique privée parisienne victime d'une cyberattaque, près de 150 opérations annulées",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-clinique-privee-parisienne-visee-par-une-cyberattaque-7856942",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "L’ULB victime d’une cyberattaque ce lundi matin",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bruxellestoday.be/actualite/cyberattaque-en-cours-ulb-decembre-2026.html",
+   "published": "2026-12-07T00:00:00Z",
+   "first_seen": "2026-12-07T22:52:11Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 96,
+  "groups": [
+   [
+    "n0n",
+    26
+   ],
+   [
+    "the gentlemen",
+    18
+   ],
+   [
+    "2027 Dataleaks",
+    10
+   ],
+   [
+    "vortex",
+    4
+   ],
+   [
+    "incransom",
+    4
+   ],
+   [
+    "lamashtu",
+    3
+   ],
+   [
+    "inc ransom",
+    3
+   ],
+   [
+    "ransomhouse",
+    3
+   ],
+   [
+    "lockbit5",
+    3
+   ],
+   [
+    "leakeddata",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-07",
+  "exploited": 4.0,
+  "ransomware": 10.0,
+  "breaches": 6.0,
+  "community": 2.5,
+  "kev": 1,
+  "claims": 96,
+  "breach_count": 1,
+  "accounts": 273905108,
+  "stories": 1,
+  "top": "Critical Vulnerability Chain in TeamViewer Clients",
+  "top_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+ },
+ "sitreps": [
+  "sitreps/2026-12-07/161109Z.json"
+ ]
+}
