@@ -2861,10 +2861,10 @@
  ],
  "level": {
   "value": 2,
-  "since": "2026-12-07T16:11:49Z",
+  "since": "2026-12-08T22:31:48Z",
   "pending": 3
  },
- "last_sweep_at": "2026-12-08T08:12:09Z",
+ "last_sweep_at": "2026-12-09T05:04:53Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"

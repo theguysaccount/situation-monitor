@@ -1,0 +1,643 @@
+{
+ "schema": 1,
+ "date": "2026-12-08",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-08T08:12:09Z",
+    2,
+    393.2
+   ],
+   [
+    "2026-12-08T11:05:57Z",
+    3,
+    401.7
+   ],
+   [
+    "2026-12-08T20:33:03Z",
+    3,
+    427.1
+   ],
+   [
+    "2026-12-08T22:31:48Z",
+    2,
+    435.2
+   ]
+  ],
+  "hours_at_level": {
+   "2": 2,
+   "3": 2
+  },
+  "highest": 2,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 170,
+  "by_severity": {
+   "medium": 92,
+   "high": 37,
+   "low": 38,
+   "critical": 3
+  },
+  "by_type": {
+   "ransomware": 56,
+   "news": 84,
+   "advisory": 11,
+   "vuln": 1,
+   "community": 2,
+   "breach": 16
+  }
+ },
+ "situations": [
+  {
+   "name": "Microsoft Exchange",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 9,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "lead": {
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "source": "The Hacker News",
+    "published": "2026-12-08T06:10:57Z"
+   }
+  },
+  {
+   "name": "TeamViewer",
+   "severity": "critical",
+   "outlets": 7,
+   "reports": 7,
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "lead": {
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-08T14:10:55Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash (2026): 273,905,108 accounts added to Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+    "source": "Have I Been Pwned",
+    "published": "2026-12-07T06:46:10Z"
+   }
+  },
+  {
+   "name": "Energy Solution",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 7,
+   "cves": [],
+   "lead": {
+    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+    "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-08T12:34:49Z"
+   }
+  },
+  {
+   "name": "Microsoft Azure",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "lead": {
+    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T09:34:17Z"
+   }
+  },
+  {
+   "name": "Cobalt Strike",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+    "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "source": "The Register",
+    "published": "2026-12-08T16:46:00Z"
+   }
+  },
+  {
+   "name": "HashiCorp",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "HashiCorp restricts new software releases after credential theft in its build systems",
+    "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
+    "source": "CyberScoop",
+    "published": "2026-12-08T15:30:19Z"
+   }
+  },
+  {
+   "name": "Financial",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Principal Financial Outage Leaves Retirement Customers Without Online Access for Days - AOL",
+    "url": "https://www.aol.com/articles/principal-financial-outage-leaves-retirement-155504000.html",
+    "source": "ransomware.live disclosures",
+    "published": "2026-12-07T00:00:00Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published": "2026-12-08T14:10:55Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": [
+    "CVE-2026-125690"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published": "2026-12-08T06:10:57Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": [
+    "CVE-2026-145693"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "community",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "source": "Hacker News",
+   "url": "https://mrbruh.com/zoom/",
+   "published": "2026-12-08T01:32:55Z",
+   "first_seen": "2026-12-08T08:12:09Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "published": "2026-12-08T22:26:09Z",
+   "first_seen": "2026-12-08T22:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "published": "2026-12-08T21:55:55Z",
+   "first_seen": "2026-12-08T22:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published": "2026-12-08T20:55:48Z",
+   "first_seen": "2026-12-08T22:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Texas Workforce Commission down for days amid account hijack reports",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "published": "2026-12-08T19:34:56Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "advisory",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "published": "2026-12-08T19:31:32Z",
+   "first_seen": "2026-12-08T22:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "source": "The Record",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "published": "2026-12-08T18:08:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+   "published": "2026-12-08T16:46:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "published": "2026-12-08T16:41:24Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "published": "2026-12-08T16:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "published": "2026-12-08T15:45:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "published": "2026-12-08T15:35:21Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HashiCorp restricts new software releases after credential theft in its build systems",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
+   "published": "2026-12-08T15:30:19Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "published": "2026-12-08T15:02:56Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+   "published": "2026-12-08T14:56:14Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "published": "2026-12-08T14:47:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
+   "published": "2026-12-08T14:41:46Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published": "2026-12-08T13:31:48Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "published": "2026-12-08T13:29:32Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published": "2026-12-08T12:50:20Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/",
+   "published": "2026-12-08T12:41:55Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
+   "published": "2026-12-08T12:34:49Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cobalt Strike licenses revoked by Fortra after security incident",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+   "published": "2026-12-08T12:29:35Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque : fuites d'informations personnelles de 5,7 mlns d'utilisateurs de NHN PAYCO | AGENCE DE PRESSE YONHAP",
+   "source": "ransomware.live disclosures",
+   "url": "https://fr.yna.co.kr/view/AFR20261208002400884",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "アイ・エス・ビーのMDMがランサムウェア被害に遭い契約企業の情報が流出のおそれ",
+   "source": "ransomware.live disclosures",
+   "url": "https://cybersecurity-jp.com/news/120278",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-08",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/cnbctv:1700a15ad094b:0/",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Sistemas da Prefeitura de São Leopoldo ficam fora do ar após ataque cibernético | abc+",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.abcmais.com/brasil/rio-grande-do-sul/vale-do-rio-dos-sinos/sao-leopoldo/sistemas-da-prefeitura-de-sao-leopoldo-ficam-fora-do-ar-apos-ataque-cibernetico/",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "AGCO Corp. meldt cyberaanval die PTx-operaties en resultaten 2026 verstoort",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.headliner.nl/artikelen/agco-corp-meldt-cyberaanval-ptx-operaties-resultaten-2026-verstoort-295713",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T11:05:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Possible fuite de données lors d’un incident de cybersécurité chez AG Insurance",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lesoir.be/787267/article/2026-12-08/possible-fuite-de-donnees-lors-dun-incident-de-cybersecurite-chez-ag-insurance",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "新聞テレビ欄配信システムに障害 日刊スポーツにサイバー攻撃（共同通信）｜ｄメニューニュース",
+   "source": "ransomware.live disclosures",
+   "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/business/kyodo_nor-2026120801001599",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Autoritatea Feroviară din Polonia confirmă un atac cibernetic și scurgerea de date din sistemele UTK",
+   "source": "ransomware.live disclosures",
+   "url": "https://mobilitate.eu/autoritatea-feroviara-polonia-12826/",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "State Department payment tool shuts down after hack, sources say",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf die Kirchgemeinde",
+   "source": "ransomware.live disclosures",
+   "url": "https://bremgarterbezirksanzeiger.ch/cyberangriff-auf-die-kirchgemeinde",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Siewert & Kau: Nach Insolvenz auch noch Cyberangriff (7.12.2026)",
+   "source": "ransomware.live disclosures",
+   "url": "https://borncity.com/blog/2026/12/08/siewert-kau-nach-insolvenz-auch-noch-cyberangriff-7-12-2026/",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Page non trouvée",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.gabonreview.com/cyberattaque-contre-finam-lapdpvp-annonce-un-controle-des-installations-informatiques/",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Un ciberataque golpea a empresas de ambulancias de Cataluña en pleno puente de la Constitución",
+   "source": "ransomware.live disclosures",
+   "url": "https://cronicaglobal.elespanol.com/business/20261207/ciberataque-golpea-empresas-ambulancias-cataluna-puente-constitucion/1003742818603_0.html",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://m.economictimes.com/markets/stocks/news/ransomware-attack-wockhardt-shares-fall-5-after-firm-reports-cyber-security-incident/articleshow/136547305.cms",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "East Midlands Ambulance Service (EMAS) confirms cyber-incident data breach",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bbc.com/news/articles/c98r748k76e0o",
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-08T20:33:03Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 46,
+  "groups": [
+   [
+    "brain cipher",
+    14
+   ],
+   [
+    "BrainCipher",
+    5
+   ],
+   [
+    "play",
+    3
+   ],
+   [
+    "vortex",
+    3
+   ],
+   [
+    "payload",
+    3
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "SilentRansomGroup",
+    2
+   ],
+   [
+    "leakeddata",
+    2
+   ],
+   [
+    "aurora",
+    2
+   ],
+   [
+    "azur group",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-08",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 3.1,
+  "kev": 0,
+  "claims": 46,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "Finding a zero-day RCE in Zoom's custom video codec",
+  "top_url": "https://mrbruh.com/zoom/"
+ },
+ "sitreps": []
+}
