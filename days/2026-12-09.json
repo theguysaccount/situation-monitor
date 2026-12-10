@@ -1,0 +1,659 @@
+{
+ "schema": 1,
+ "date": "2026-12-09",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-09T05:04:53Z",
+    2,
+    342.0
+   ],
+   [
+    "2026-12-09T07:47:58Z",
+    3,
+    342.6
+   ],
+   [
+    "2026-12-09T18:58:01Z",
+    3,
+    377.7
+   ],
+   [
+    "2026-12-09T23:36:26Z",
+    3,
+    386.5
+   ]
+  ],
+  "hours_at_level": {
+   "2": 1,
+   "3": 3
+  },
+  "highest": 2,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 270,
+  "by_severity": {
+   "medium": 181,
+   "high": 42,
+   "critical": 14,
+   "low": 33
+  },
+  "by_type": {
+   "ransomware": 148,
+   "news": 88,
+   "vuln": 14,
+   "advisory": 2,
+   "kev": 6,
+   "breach": 12
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 9,
+   "reports": 13,
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145693",
+    "CVE-2026-145705"
+   ],
+   "lead": {
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "source": "Dark Reading",
+    "published": "2026-12-09T22:52:05Z"
+   }
+  },
+  {
+   "name": "Microsoft Exchange",
+   "severity": "critical",
+   "outlets": 7,
+   "reports": 11,
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145693"
+   ],
+   "lead": {
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "source": "Krebs on Security",
+    "published": "2026-12-09T00:42:14Z"
+   }
+  },
+  {
+   "name": "TeamViewer",
+   "severity": "critical",
+   "outlets": 7,
+   "reports": 7,
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "lead": {
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-08T14:10:55Z"
+   }
+  },
+  {
+   "name": "HashiCorp",
+   "severity": "high",
+   "outlets": 7,
+   "reports": 9,
+   "cves": [],
+   "lead": {
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "source": "BleepingComputer",
+    "published": "2026-12-09T23:05:10Z"
+   }
+  },
+  {
+   "name": "DoorDash",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "DoorDash (2026): 273,905,108 accounts added to Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+    "source": "Have I Been Pwned",
+    "published": "2026-12-07T06:46:10Z"
+   }
+  },
+  {
+   "name": "Cobalt Strike",
+   "severity": "high",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "source": "Dark Reading",
+    "published": "2026-12-09T21:14:07Z"
+   }
+  },
+  {
+   "name": "Energy Solution",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 7,
+   "cves": [],
+   "lead": {
+    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+    "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-08T12:34:49Z"
+   }
+  },
+  {
+   "name": "Microsoft Azure",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "lead": {
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T09:34:17Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "published": "2026-12-09T22:52:05Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
+   "published": "2026-12-09T16:24:18Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+   "published": "2026-12-09T14:23:45Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "published": "2026-12-09T11:41:47Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "published": "2026-12-09T11:26:24Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "published": "2026-12-09T06:42:54Z",
+   "first_seen": "2026-12-09T07:47:58Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "source": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "published": "2026-12-09T00:42:14Z",
+   "first_seen": "2026-12-09T05:04:53Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hacker exploits zero-day in Apereo single sign-on service in AI-assisted blitz",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/hacker-exploits-zero-day-apereo-single-sign-on-ai-assisted/876689/",
+   "published": "2026-12-08T16:10:12Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "published": "2026-12-09T23:05:10Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "published": "2026-12-09T21:14:07Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+   "published": "2026-12-09T21:04:30Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "published": "2026-12-09T20:57:15Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "published": "2026-12-09T20:52:52Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "published": "2026-12-09T20:11:08Z",
+   "first_seen": "2026-12-09T23:36:26Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+   "published": "2026-12-09T17:59:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "source": "The Record",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "published": "2026-12-09T17:30:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "published": "2026-12-09T17:28:54Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/",
+   "published": "2026-12-09T16:15:40Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "published": "2026-12-09T15:52:58Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": [
+    "CVE-2026-145705"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "published": "2026-12-09T15:41:45Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "published": "2026-12-09T14:54:01Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
+   "published": "2026-12-09T14:52:23Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
+   "published": "2026-12-09T14:51:53Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+   "published": "2026-12-09T14:42:03Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "published": "2026-12-09T14:27:04Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "due": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "due": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "due": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "due": "2026-12-12",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "title": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "due": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "due": "2026-12-12",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/waianae-health-center-cyber-incident/",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Justiça recupera, EPAL visada. Empresa do Grupo Águas de Portugal debate-se com ciberataque",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.rtp.pt/noticias/pais/justica-recupera-epal-visada-empresa-do-grupo-aguas-de-portugal-debate-se-com-ciberataque_n1784206",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "チャットプラスへのサイバー攻撃、ファイルアップロード機能の不備が原因と判明 認証情報を窃取されデータベース・クラウドストレージにも侵入|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/chatplus-cyberattack-file-upload-database-cloud-storage-followup-2026/",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Port Vale video services suspended after cyber attack on streaming provider",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.sixtownsdaily.co.uk/stoke/port-vale-video-services-suspended-after-cyber-attack-on-streaming-provider",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Oxnard Union cyber attack takes out systems, possibly exposes data",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/08/oxnard-union-cyber-attack-takes-out-systems-possibly-exposes-data/93146399007/",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Australia’s Megaport says 5 of 20 servers compromised in cybersecurity incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.straitstimes.com/business/australias-megaport-says-20-servers-accessed-in-cybersecurity-incident",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "CBRM hit by ransomware attack without insurance: confidential report",
+   "source": "ransomware.live disclosures",
+   "url": "https://ca.news.yahoo.com/cbrm-hit-ransomware-attack-without-100000308.html",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "日本直販にサイバー攻撃、約1万8,000名の情報漏洩の恐れ 従業員のデータ保管用端末に不正アクセス|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/nihonchokuhan-cyberattack-data-breach-18000/",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ciberataque a Fundación Integra Chile: WallStreet publica datos de jardines infantiles y empleados",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Hygiena Data Breach Exposes Consumer Data in Ransomware Attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.claimdepot.com/data-breach/hygiena-2026-12",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "A November update from our CEO",
+   "source": "ransomware.live disclosures",
+   "url": "https://airbyte.com/blog/what-happened-in-november",
+   "published": "2026-12-09T00:00:00Z",
+   "first_seen": "2026-12-09T18:58:01Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 153,
+  "groups": [
+   [
+    "bavacai",
+    47
+   ],
+   [
+    "n0n",
+    41
+   ],
+   [
+    "booba team",
+    12
+   ],
+   [
+    "Booba Project",
+    12
+   ],
+   [
+    "safepay",
+    9
+   ],
+   [
+    "qilin",
+    6
+   ],
+   [
+    "rhysida",
+    5
+   ],
+   [
+    "pear",
+    4
+   ],
+   [
+    "2027 Dataleaks",
+    3
+   ],
+   [
+    "aurora",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-09",
+  "exploited": 24.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.6,
+  "kev": 6,
+  "claims": 153,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+  "top_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+ },
+ "sitreps": []
+}
