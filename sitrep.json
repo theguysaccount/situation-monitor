@@ -1,21 +1,21 @@
 {
- "written_at": "2026-12-07T16:11:09Z",
+ "written_at": "2026-12-10T02:54:20Z",
  "by": "Claude",
- "headline": "Unpatched Exchange OWA zero-day under attack; TeamViewer CVSS 10 RCE; DoorDash breach adds 274M accounts to HIBP",
+ "headline": "NemesIIS ASP.NET RCE exploited within hours of patch; HashiCorp Terraform cloud breach; Cisco, F5, Fortinet and Ivanti flaws under attack",
  "bullets": [
-  {"text": "New: Microsoft warns an Exchange Server zero-day (CVE-2026-145693) is exploited in attacks via crafted emails hitting OWA, with no patch available yet. Five outlets now carry it.", "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"},
-  {"text": "New: TeamViewer urges customers to patch a maximum-severity (CVSS 10.0) remote code execution chain, CVE-2026-125690, per its security bulletin TV-2026-1017.", "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"},
-  {"text": "KEV due today (12-07): exploited Azure API Management flaw CVE-2026-139934 and PingIDM flaws CVE-2026-80325 and CVE-2026-80326; SecurityWeek reports the PingIDM flaws are being exploited in attacks.", "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"},
-  {"text": "DoorDash: 273,905,108 accounts were added to Have I Been Pwned; reports say email and physical addresses were exposed. Mixpanel has reset credentials after its own breach.", "url": "https://haveibeenpwned.com/Breach/DoorDash2026"},
-  {"text": "Disruption: LG Energy Solution halted factories worldwide after a cyberattack and is restarting some; NRG Energy disclosed theft of customer data; Greece took its tax portal offline.", "url": "https://therecord.media/lg-energy-cyberattack-factories"},
-  {"text": "Still active: Veeam and OpenEMR flaws under attack (incl. CVE-2026-58072); Acronis Backup CVE-2026-87887 is KEV-due 12-17. Apache says Submarine CVE-2026-129817 (CVSS 9.8) will get no patch.", "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"}
+  {"text": "New: NemesIIS, a critical ASP.NET flaw (CVE-2026-142748, CVSS 9.8) allowing unauthenticated RCE with one HTTP request, was patched by Microsoft and exploited within hours. CISA KEV due date 12-12. Related IIS2Bleed (CVE-2026-145705) lets attackers steal ASP.NET keys.", "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"},
+  {"text": "Still active: the Exchange Server zero-day CVE-2026-145693, exploited via OWA, is KEV-due today (12-10). Microsoft's December release fixes more than 1,300 flaws.", "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"},
+  {"text": "New KEV entries (12-09): Cisco Secure Email Gateway CVE-2026-131530 (unauthenticated root RCE), F5 BIG-IP APM CVE-2026-145717 and Linux kernel BPF CVE-2026-52910, all due 12-12; F5 AI Guardrails CVE-2026-144435 and WhatsApp CVE-2026-23871 due 12-23.", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"},
+  {"text": "New: Fortinet confirms a FortiManager authentication bypass (CVSS 9.6) is exploited in the wild, advisory FG-IR-26-290.", "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"},
+  {"text": "New: attackers began targeting a maximum-severity Ivanti ITSM flaw one day after it was disclosed.", "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"},
+  {"text": "Supply chain: HashiCorp confirms a Terraform cloud breach and has suspended services (7 outlets). Separately, a breach at bare-metal host Latitude.sh led to hacks of customer servers.", "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"}
  ],
  "actions": [
-  "Exchange: no patch exists for CVE-2026-145693; follow Microsoft's mitigation guidance, limit OWA internet exposure and hunt for compromise from crafted emails.",
-  "TeamViewer: apply the fix from bulletin TV-2026-1017 for CVE-2026-125690 on every host and restrict inbound TeamViewer access until done.",
-  "Azure API Management and PingIDM: finish patching CVE-2026-139934, CVE-2026-80325 and CVE-2026-80326 today and review recent permission changes.",
-  "DoorDash users and staff: expect phishing using leaked addresses; check HIBP for corporate domains. Mixpanel customers: rotate tokens and secrets held there.",
-  "Apache Submarine: with no patch planned for CVE-2026-129817, remove or isolate any deployment.",
-  "Veeam, OpenEMR and Acronis Backup for cPanel/WHM: install vendor security updates and check for signs of compromise."
+  "Patch ASP.NET/IIS for NemesIIS (CVE-2026-142748) today and check internet-facing IIS servers for signs of compromise.",
+  "Exchange: CVE-2026-145693 is KEV-due today; apply Microsoft's fix or mitigation and limit OWA internet exposure.",
+  "Patch Cisco Secure Email Gateway, F5 BIG-IP APM and Linux kernels for the 12-09 KEV additions before 12-12.",
+  "Patch FortiManager per FG-IR-26-290 and Ivanti ITSM, and keep their management interfaces off the internet.",
+  "Terraform cloud users: follow HashiCorp's breach notice and rotate tokens and secrets held in Terraform cloud.",
+  "TeamViewer: finish rolling out the fix for CVE-2026-125690 on every host."
  ]
 }
