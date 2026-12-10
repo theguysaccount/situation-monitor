@@ -1,21 +1,21 @@
 {
- "written_at": "2026-12-10T02:54:20Z",
+ "written_at": "2026-12-10T15:32:18Z",
  "by": "Claude",
- "headline": "NemesIIS ASP.NET RCE exploited within hours of patch; HashiCorp Terraform cloud breach; Cisco, F5, Fortinet and Ivanti flaws under attack",
+ "headline": "NemesIIS ASP.NET flaw under mass exploitation; Cisco email gateway, F5, Fortinet and PAN-OS attacks confirmed; HCP Terraform breach",
  "bullets": [
-  {"text": "New: NemesIIS, a critical ASP.NET flaw (CVE-2026-142748, CVSS 9.8) allowing unauthenticated RCE with one HTTP request, was patched by Microsoft and exploited within hours. CISA KEV due date 12-12. Related IIS2Bleed (CVE-2026-145705) lets attackers steal ASP.NET keys.", "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"},
-  {"text": "Still active: the Exchange Server zero-day CVE-2026-145693, exploited via OWA, is KEV-due today (12-10). Microsoft's December release fixes more than 1,300 flaws.", "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"},
-  {"text": "New KEV entries (12-09): Cisco Secure Email Gateway CVE-2026-131530 (unauthenticated root RCE), F5 BIG-IP APM CVE-2026-145717 and Linux kernel BPF CVE-2026-52910, all due 12-12; F5 AI Guardrails CVE-2026-144435 and WhatsApp CVE-2026-23871 due 12-23.", "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"},
-  {"text": "New: Fortinet confirms a FortiManager authentication bypass (CVSS 9.6) is exploited in the wild, advisory FG-IR-26-290.", "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"},
-  {"text": "New: attackers began targeting a maximum-severity Ivanti ITSM flaw one day after it was disclosed.", "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"},
-  {"text": "Supply chain: HashiCorp confirms a Terraform cloud breach and has suspended services (7 outlets). Separately, a breach at bare-metal host Latitude.sh led to hacks of customer servers.", "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"}
+  {"text": "Escalated: NemesIIS (CVE-2026-142748), the critical ASP.NET/IIS RCE patched this week, is now under mass exploitation affecting over 2,200 hosts. CISA KEV due date 12-12.", "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"},
+  {"text": "Attackers hitting IIS via NemesIIS are stealing keys that outlast the patch, so patched servers can stay exposed until those keys are replaced.", "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/"},
+  {"text": "Cisco warns of a new exploited Secure Email Gateway zero-day, CVE-2026-131530, that can give attackers root access. KEV due date 12-12.", "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"},
+  {"text": "New KEV entries (12-10): FortiManager/FortiAnalyzer auth bypass CVE-2026-147577 and JetBrains TeamCity CVE-2026-136858 (both due 12-13), and PAN-OS CVE-2026-0342 (due 12-24). Fortinet, F5 and Palo Alto confirm attacks.", "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"},
+  {"text": "F5 warns of two actively exploited flaws, including a critical BIG-IP RCE; KEV lists BIG-IP APM CVE-2026-145717 (due 12-12) and AI Guardrails CVE-2026-144435 (due 12-23). Attackers also hit a CVSS 10.0 Ivanti ITSM flaw a day after its patch.", "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"},
+  {"text": "Supply chain: HCP Terraform was breached and HashiCorp has suspended the service to contain the intrusion (6 outlets). Nestlé also confirmed a breach of customer, partner and employee data.", "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"}
  ],
  "actions": [
-  "Patch ASP.NET/IIS for NemesIIS (CVE-2026-142748) today and check internet-facing IIS servers for signs of compromise.",
-  "Exchange: CVE-2026-145693 is KEV-due today; apply Microsoft's fix or mitigation and limit OWA internet exposure.",
-  "Patch Cisco Secure Email Gateway, F5 BIG-IP APM and Linux kernels for the 12-09 KEV additions before 12-12.",
-  "Patch FortiManager per FG-IR-26-290 and Ivanti ITSM, and keep their management interfaces off the internet.",
-  "Terraform cloud users: follow HashiCorp's breach notice and rotate tokens and secrets held in Terraform cloud.",
-  "TeamViewer: finish rolling out the fix for CVE-2026-125690 on every host."
+  "Patch ASP.NET/IIS for NemesIIS (CVE-2026-142748) now, check internet-facing IIS for compromise and replace keys on any server that was exposed.",
+  "Patch Cisco Secure Email Gateway (CVE-2026-131530) and F5 BIG-IP APM (CVE-2026-145717) before the 12-12 KEV deadline.",
+  "Patch FortiManager/FortiAnalyzer (CVE-2026-147577) and TeamCity (CVE-2026-136858) by 12-13, and PAN-OS for CVE-2026-0342.",
+  "Patch Ivanti ITSM and keep management interfaces for Fortinet, F5, Ivanti and TeamCity off the internet.",
+  "Exchange: CVE-2026-145693 hit its KEV deadline today; confirm Microsoft's fix or mitigation is in place.",
+  "HCP Terraform users: follow HashiCorp's notice and rotate tokens and secrets stored in HCP Terraform."
  ]
 }
