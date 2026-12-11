@@ -1,0 +1,710 @@
+{
+ "schema": 1,
+ "date": "2026-12-10",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-10T02:52:00Z",
+    3,
+    363.1
+   ],
+   [
+    "2026-12-10T02:55:06Z",
+    3,
+    363.1
+   ],
+   [
+    "2026-12-10T08:17:34Z",
+    3,
+    385.3
+   ],
+   [
+    "2026-12-10T14:42:14Z",
+    3,
+    414.1
+   ],
+   [
+    "2026-12-10T15:31:51Z",
+    2,
+    426.5
+   ],
+   [
+    "2026-12-10T15:33:30Z",
+    2,
+    429.0
+   ]
+  ],
+  "hours_at_level": {
+   "3": 4,
+   "2": 2
+  },
+  "highest": 2,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 156,
+  "by_severity": {
+   "medium": 96,
+   "high": 33,
+   "critical": 12,
+   "low": 15
+  },
+  "by_type": {
+   "ransomware": 78,
+   "news": 58,
+   "community": 3,
+   "breach": 14,
+   "kev": 3
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 12,
+   "reports": 21,
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748",
+    "CVE-2026-145705",
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-10T20:18:19Z"
+   }
+  },
+  {
+   "name": "FortiManager",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T18:44:25Z"
+   }
+  },
+  {
+   "name": "Cisco CVE-2026-131530",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "lead": {
+    "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+    "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+    "source": "Help Net Security",
+    "published": "2026-12-10T10:33:53Z"
+   }
+  },
+  {
+   "name": "Exchange",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145693"
+   ],
+   "lead": {
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "source": "Krebs on Security",
+    "published": "2026-12-09T00:42:14Z"
+   }
+  },
+  {
+   "name": "Cobalt Strike",
+   "severity": "high",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "source": "Dark Reading",
+    "published": "2026-12-09T21:14:07Z"
+   }
+  },
+  {
+   "name": "Alto",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-0342",
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-10T22:37:40Z"
+   }
+  },
+  {
+   "name": "BIG-IP APM",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-144435",
+    "CVE-2026-145717"
+   ],
+   "lead": {
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T06:25:53Z"
+   }
+  },
+  {
+   "name": "Ivanti ITSM",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T06:41:22Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "published": "2026-12-10T14:00:57Z",
+   "first_seen": "2026-12-10T15:31:51Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "published": "2026-12-10T13:54:57Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+   "published": "2026-12-10T10:33:53Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": [
+    "CVE-2026-131530"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T09:44:22Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+   "published": "2026-12-10T07:40:54Z",
+   "first_seen": "2026-12-10T08:17:34Z",
+   "cves": [
+    "CVE-2026-131530"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "published": "2026-12-10T07:35:31Z",
+   "first_seen": "2026-12-10T08:17:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "published": "2026-12-10T06:41:22Z",
+   "first_seen": "2026-12-10T08:17:34Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "published": "2026-12-10T06:25:53Z",
+   "first_seen": "2026-12-10T08:17:34Z",
+   "cves": [
+    "CVE-2026-144435"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "published": "2026-12-10T06:20:08Z",
+   "first_seen": "2026-12-10T08:17:34Z",
+   "cves": [
+    "CVE-2026-131530"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "published": "2026-12-10T15:31:31Z",
+   "first_seen": "2026-12-10T15:33:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+   "published": "2026-12-10T14:50:46Z",
+   "first_seen": "2026-12-10T15:31:51Z",
+   "cves": [
+    "CVE-2026-147577"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "published": "2026-12-10T14:28:05Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": [
+    "CVE-2026-52910"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "source": "The Record",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "published": "2026-12-10T14:21:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+   "source": "The Record",
+   "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+   "published": "2026-12-10T14:10:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "published": "2026-12-10T14:04:41Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+   "published": "2026-12-10T13:55:04Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+   "published": "2026-12-10T13:54:42Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+   "published": "2026-12-10T13:32:38Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "published": "2026-12-10T13:25:16Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK’s governing Labour Party hit by cyber incident",
+   "source": "The Record",
+   "url": "https://therecord.media/uk-labour-party-cyberattack",
+   "published": "2026-12-10T13:15:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+   "published": "2026-12-10T13:00:08Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "published": "2026-12-10T12:29:25Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+   "published": "2026-12-10T12:24:19Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "published": "2026-12-10T12:14:25Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "published": "2026-12-10T11:32:54Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": [
+    "CVE-2026-147577"
+   ]
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "title": "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+   "due": "2026-12-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "due": "2026-12-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "title": "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "due": "2026-12-24",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "title": "CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "due": "2026-12-13",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "BreachForums (breached.st): 330,428 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
+   "published": "2026-12-10T22:12:44Z",
+   "first_seen": "2026-12-11T02:01:36Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Yazio: Neue Details zum Cyberangriff",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Addveo piraté : les données de ses clients menacées",
+   "source": "ransomware.live disclosures",
+   "url": "https://frenchbreaches.com/alertes/addveo-cyberattaque-fuite-donnees-clients-rancon-mxgg8jakblo80mwx58r",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=2&spoke_time=173619&spoke_date=20261209&co_id=9943",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성 - 데일리시큐",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Popular camping, 4WD brand hit by cyber attack as credit card details stolen",
+   "source": "ransomware.live disclosures",
+   "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque : des documents d’identité et des RIB dérobés chez Imodirect, spécialiste de la gestion locative",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/cyberattaque-des-documents-didentite-et-des-rib-derobes-chez-imodirect-specialiste-de-la-gestion-locative/",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Dynamatic Technologies launches probe into ransomware attack, says operations unaffected",
+   "source": "ransomware.live disclosures",
+   "url": "https://legal.economictimes.indiatimes.com/news/corporate-business/dynamatic-technologies-launches-probe-into-ransomware-attack-says-operations-unaffected/136601061",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Universidad Nacional sufre ciberataque “de gran magnitud” en sus servicios",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.noticiascaracol.com/colombia/universidad-nacional-sufre-ciberataque-de-gran-magnitud-en-sus-servicios-rg10",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "McPherson's discloses a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03173201-2A1716335&v=undefined",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident cuts phones and internet at Ohio’s Upper Arlington Schools",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/upper-arlington-schools-ohio-cyber-incident-network-disruption/",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Privatbank Maerki Baumann",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.inside-it.ch/cyberangriff-auf-privatbank-maerki-baumann-20261201",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Computerschule Bern erleidet Ransomware-Angriff",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.inside-it.ch/computerschule-bern-erleidet-ransomware-angriff-20261209",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Hargreaves Lansdown遭网络攻击——City A.M.",
+   "source": "ransomware.live disclosures",
+   "url": "https://ua.news/cn/dovkolo-svitu/u-britaniyi-investitsiina-platforma-hargreaves-lansdown-zaznala-kiberataki-city-a-m",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Abacus Research kämpft gegen KI-gestützten Cyberangriff",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-10T14:42:14Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 86,
+  "groups": [
+   [
+    "N0n",
+    24
+   ],
+   [
+    "ven0m",
+    10
+   ],
+   [
+    "rhysida",
+    4
+   ],
+   [
+    "qilin",
+    4
+   ],
+   [
+    "metaencryptor",
+    4
+   ],
+   [
+    "orova",
+    4
+   ],
+   [
+    "the gentlemen",
+    3
+   ],
+   [
+    "thegentlemen",
+    3
+   ],
+   [
+    "hyflock",
+    3
+   ],
+   [
+    "lockbit5",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-10",
+  "exploited": 16.0,
+  "ransomware": 10.0,
+  "breaches": 0.6,
+  "community": 3.0,
+  "kev": 4,
+  "claims": 86,
+  "breach_count": 1,
+  "accounts": 330428,
+  "stories": 5,
+  "top": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+  "top_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+ },
+ "sitreps": [
+  "sitreps/2026-12-10/025420Z.json",
+  "sitreps/2026-12-10/153218Z.json"
+ ]
+}
