@@ -1,0 +1,38 @@
+{
+ "written_at": "2026-12-11T15:32:41Z",
+ "by": "Claude",
+ "headline": "Second exploited IIS flaw gets emergency patch as NemesIIS hits 3,200+ servers; F5, Fortinet zero-days; GitHub repo breach",
+ "bullets": [
+  {
+   "text": "New: Microsoft shipped an out-of-band fix for another exploited IIS flaw, CVE-2026-105519. CISA added it to KEV with a 12-13 due date.",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+  },
+  {
+   "text": "Escalated: NemesIIS (CVE-2026-142748, KEV due 12-12, known ransomware use) attacks have now hit over 3,200 servers, and attackers have begun probing a separate IIS2Bleed flaw, CVE-2026-145705.",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+  },
+  {
+   "text": "F5 confirms BIG-IP APM (CVE-2026-145717, KEV due 12-12) and AI Guardrails (CVE-2026-144435, due 12-23) flaws were exploited as zero-days.",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  {
+   "text": "Still active: FortiManager/FortiAnalyzer CVE-2026-147577 and TeamCity CVE-2026-136858 (KEV due 12-13), Cisco Secure Email Gateway CVE-2026-131530 (due 12-12), and PAN-OS SAML flaw CVE-2026-0342 (due 12-24) are all under attack.",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"
+  },
+  {
+   "text": "New: a SharePoint zero-day was exploited for two months before its patch, and NetScaler appliances were hit with a firmware-resistant bootkit. Citrix separately patched six critical NetScaler flaws.",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+  },
+  {
+   "text": "Supply chain: GitHub confirms attackers breached about 4,300 internal repositories in May, exposing enterprise customer data (5 outlets). HCP Terraform's breach from yesterday also remains open.",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+  }
+ ],
+ "actions": [
+  "Apply Microsoft's out-of-band IIS fix for CVE-2026-105519 and the NemesIIS patch; check exposed IIS servers for compromise and replace their keys.",
+  "Patch F5 BIG-IP APM (CVE-2026-145717) and Cisco Secure Email Gateway (CVE-2026-131530) before the 12-12 KEV deadline.",
+  "Patch FortiManager/FortiAnalyzer (CVE-2026-147577) and TeamCity (CVE-2026-136858) by 12-13, and PAN-OS for CVE-2026-0342.",
+  "Patch SharePoint and Citrix NetScaler, and check NetScaler appliances for signs of persistent compromise.",
+  "GitHub Enterprise and HCP Terraform customers: read the vendor notices and rotate tokens and secrets held there."
+ ]
+}
