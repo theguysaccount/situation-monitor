@@ -2011,6 +2011,7 @@ def page_head(data: dict, cfg: dict) -> str:
                      "@context": "https://schema.org", "@type": "WebSite", "name": "The Situation Monitor", "url": site,
                      "description": SHARE_TEXT, "image": site + "og-card.png"}).replace("</", "<\\/") + "</script>"]
     tags.append('<script type="application/ld+json">' + json.dumps(offer_catalog_ld(site or "https://thesituationmonitor.org/")).replace("</", "<\\/") + "</script>")
+    tags.append('<script type="application/ld+json">' + json.dumps(home_faq_ld()).replace("</", "<\\/") + "</script>")
     return (
         '<!doctype html><html lang="en"><head>' + "".join(tags) + PAGE_RESET
         + '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
@@ -2048,6 +2049,39 @@ PRICING_OFFERS = (
         "url": "https://buy.stripe.com/14A00kaToeEs3aAck5d7t0g",
     },
 )
+
+
+def home_faq_ld() -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Does the live Situation Monitor board stay free?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Live SITCON scoring, CISA KEV tracking, public RSS alerts, and JSON snapshots remain free with zero cookies.",
+                },
+            },
+            {
+                "@type": "Question",
+                "name": "How does SITCON severity scoring work?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "SITCON scores public hacks, exploited CVEs, breaches, and malicious packages from the last two working days on a 1–5 condition scale.",
+                },
+            },
+            {
+                "@type": "Question",
+                "name": "How can security researchers or engineers lead a mission?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Visit the Lead a mission page to steward open parsers and source feeds or apply through RSIO Vision and Persist Cofoundathon.",
+                },
+            },
+        ],
+    }
 
 
 def offer_catalog_ld(site_url: str) -> dict:
@@ -2161,13 +2195,100 @@ def pricing_page(data: dict, cfg: dict) -> str:
         'footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);font-size:.88rem}'
         '</style></head><body>'
         '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
-        '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a class="active" href="/pricing">Pricing</a></nav></div></header>'
+        '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a href="/lead">Lead a mission</a><a class="active" href="/pricing">Pricing</a></nav></div></header>'
         '<main class="wrap"><section class="hero"><div class="kicker">Transparent Monetization · Independent Scoring</div>'
         '<h1>Pro Threat Feeds, SOC Licenses &amp; Cybersecurity Sponsorships</h1>'
         '<p class="lead">The public live dashboard, RSS feed, and JSON snapshots stay free with zero cookies. Subscribe via direct Stripe Checkout for structured alert feeds, team routing, or a clearly labeled sponsor slot.</p></section>'
         f'<section class="grid" aria-label="Plans">{cards}</section>'
         f'<section class="faq" id="faq"><h2>Pricing &amp; Billing FAQ</h2>{faq_html}</section></main>'
-        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
+        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/lead">Lead a mission</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
+        '</body></html>\n'
+    )
+
+
+def lead_page(data: dict, cfg: dict) -> str:
+    """Engine B Steward & Operator Recruitment page at /lead."""
+    base = (data.get("site_url") or "https://thesituationmonitor.org/").rstrip("/")
+    canonical = f"{base}/lead"
+    title = "Lead a Mission — Steward Open Security Telemetry | The Situation Monitor"
+    desc = "Steward open threat-intelligence parsers, verified CVE/KEV source feeds, and autonomous detection missions on The Situation Monitor."
+    ld = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "description": desc,
+        "url": canonical,
+    }).replace("</", "<\\/")
+    tracks = [
+        (
+            "Threat Parser & Source Steward",
+            "Verify and maintain public CVE, CISA KEV, CERT, and vendor advisory parsers with deterministic severity scoring.",
+            "https://rsio.org/vision#join",
+            "Steward a Source Track",
+        ),
+        (
+            "Detection & Alert Operator",
+            "Design high-signal deduplication, exploit correlation, and zero-cookie telemetry alerts for SOC and incident responders.",
+            "https://rsio.org/vision#join",
+            "Apply as Operator",
+        ),
+        (
+            "Venture & Cofoundathon Builder",
+            "Ship an independent security product or co-found the next open cyber-defense mission inside the Persist Venture ecosystem.",
+            "https://persist.org/apply-to-cofoundathon",
+            "Apply to Cofoundathon",
+        ),
+    ]
+    cards = "".join(
+        f'<article class="card"><h2>{html.escape(name)}</h2><p>{html.escape(summary)}</p>'
+        f'<div class="actions"><a class="btn primary" href="{href}" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="{html.escape(name, quote=True)}">{html.escape(cta)}</a></div></article>'
+        for name, summary, href, cta in tracks
+    )
+    return (
+        '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<title>{html.escape(title)}</title>'
+        f'<meta name="description" content="{html.escape(desc, quote=True)}">'
+        f'<link rel="canonical" href="{html.escape(canonical, quote=True)}">'
+        f'<meta property="og:title" content="{html.escape(title, quote=True)}">'
+        f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
+        f'<meta property="og:url" content="{html.escape(canonical, quote=True)}">'
+        f'<meta property="og:image" content="{html.escape(base, quote=True)}/og-card.png">'
+        f'<script type="application/ld+json">{ld}</script>'
+        '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
+        '<style>'
+        '*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e6edf3;font:15px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}'
+        '.wrap{max-width:1040px;margin:0 auto;padding:0 20px}'
+        'header{border-bottom:1px solid #1e293b;background:#0f172a}'
+        '.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}'
+        '.brand{color:#f8fafc;font-weight:700;text-decoration:none;font-size:16px}'
+        '.links{display:flex;gap:16px;flex-wrap:wrap}'
+        '.links a{color:#94a3b8;text-decoration:none;font-size:14px}'
+        '.links a:hover,.links a.active{color:#38bdf8}'
+        '.hero{padding:48px 0 28px}'
+        '.kicker{color:#38bdf8;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}'
+        'h1{margin:10px 0 12px;font-size:clamp(28px,4vw,40px);line-height:1.15;color:#f8fafc}'
+        '.lead{max-width:720px;color:#cbd5e1;font-size:17px;margin:0 0 22px}'
+        '.hero-cta{display:flex;gap:12px;flex-wrap:wrap}'
+        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;padding:12px 0 42px}'
+        '.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}'
+        '.card h2{margin:0;font-size:19px;color:#f8fafc}'
+        '.card p{margin:0;color:#94a3b8;font-size:14px}'
+        '.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;font-size:14px;border:1px solid #334155;color:#e2e8f0}'
+        '.btn.primary{background:#0284c7;border-color:#0284c7;color:#ffffff}'
+        'footer{border-top:1px solid #1e293b;padding:24px 0 36px;color:#94a3b8;font-size:13px}'
+        'footer a{color:#38bdf8;text-decoration:none}'
+        '</style></head><body>'
+        '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
+        '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a class="active" href="/lead">Lead a mission</a><a href="/pricing">Pricing</a></nav></div></header>'
+        '<main class="wrap"><section class="hero"><div class="kicker">Engine B Mission Stewardship · Open Security Telemetry</div>'
+        '<h1>Lead an Open Cyber Telemetry Mission</h1>'
+        '<p class="lead">The Situation Monitor keeps real-time threat tracking free and public. If you build threat parsers, analyze zero-day advisories, or want to launch an AI-native defense startup, step in as a mission steward.</p>'
+        '<div class="hero-cta">'
+        '<a class="btn primary" href="https://rsio.org/vision#join" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="vision">Join RSIO Vision Steward Network</a>'
+        '<a class="btn" href="https://persist.org/apply-to-cofoundathon" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="cofoundathon">Apply to Persist Cofoundathon</a>'
+        '</div></section>'
+        f'<section class="grid" aria-label="Steward Tracks">{cards}</section></main>'
+        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/pricing">Pricing</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
         '</body></html>\n'
     )
 
@@ -2176,6 +2297,7 @@ def sitemap(data: dict) -> str:
     base = xml_escape(data["site_url"])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             f'<url><loc>{base}</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>hourly</changefreq></url>'
+            f'<url><loc>{base}lead</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>weekly</changefreq></url>'
             f'<url><loc>{base}pricing</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>weekly</changefreq></url>'
             "</urlset>\n")
 
@@ -2579,7 +2701,9 @@ def write_outputs(data: dict, new_items: list[dict], alert_items: list[dict]) ->
         body = re.sub(r"^\s*<title>.*?</title>\s*", "", static_page(app.read_text(encoding="utf-8"), data), count=1, flags=re.S)
         page = page_head(data, load_config()) + body + "</body></html>\n"
         save_text(SITE / "index.html", page)
-    save_text(SITE / "pricing.html", pricing_page(data, load_config()))
+    cfg = load_config()
+    save_text(SITE / "pricing.html", pricing_page(data, cfg))
+    save_text(SITE / "lead.html", lead_page(data, cfg))
     # The page and its first data file share the first-load budget; whatever doesn't fit waits in more.json.
     board, rest = split_board(data, FIRST_LOAD_BUDGET - FIRST_LOAD_SLACK - gzip_size(page))
     save_json(DATA / "situation.json", board, compact=True)
@@ -2595,6 +2719,7 @@ def write_outputs(data: dict, new_items: list[dict], alert_items: list[dict]) ->
             f"- [Situation JSON]({data['site_url']}data/situation.json): Machine-readable feed snapshot.\n"
             f"- [RSS Feed]({data['site_url']}feed.xml): Syndicated alert feed.\n"
             f"- [Pricing]({data['site_url']}pricing): Pro Threat Feed ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo).\n"
+            f"- [Lead a Mission]({data['site_url']}lead): Steward threat-intelligence parsers or apply to build open security missions via RSIO Vision and Persist Cofoundathon.\n"
             "- [MCP Server (Streamable HTTP)](https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp): Live threat brief, incident search, CVE/ransomware lookups, and verified plans.\n"
             f"- [MCP Discovery]({data['site_url']}.well-known/mcp.json): Machine-readable MCP manifest (`/.well-known/mcp/server-card.json`, `/server.json`).\n"
         ))
