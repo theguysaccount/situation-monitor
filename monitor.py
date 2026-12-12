@@ -2008,12 +2008,173 @@ def page_head(data: dict, cfg: dict) -> str:
                  '<script type="application/ld+json">' + json.dumps({
                      "@context": "https://schema.org", "@type": "WebSite", "name": "The Situation Monitor", "url": site,
                      "description": SHARE_TEXT, "image": site + "og-card.png"}).replace("</", "<\\/") + "</script>"]
-    return '<!doctype html><html lang="en"><head>' + "".join(tags) + PAGE_RESET + '<script defer src="https://rsio.org/vital.js"></script></head><body>'
+    tags.append('<script type="application/ld+json">' + json.dumps(offer_catalog_ld(site or "https://thesituationmonitor.org/")).replace("</", "<\\/") + "</script>")
+    return (
+        '<!doctype html><html lang="en"><head>' + "".join(tags) + PAGE_RESET
+        + '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
+        + '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org"></script>'
+        + '</head><body>'
+    )
+
+
+PRICING_OFFERS = (
+    {
+        "slug": "pro_feed",
+        "name": "The Situation Monitor Pro Threat Feed & Alerts",
+        "price": "19",
+        "price_label": "$19 / month",
+        "summary": "Priority threat-intelligence feed access, custom keyword watchlists, and structured severity alerts for solo defenders and security engineers.",
+        "cta": "Subscribe — $19/mo",
+        "url": "https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e",
+    },
+    {
+        "slug": "team_briefing",
+        "name": "The Situation Monitor SOC Team License",
+        "price": "79",
+        "price_label": "$79 / month",
+        "summary": "Team-wide Slack, Microsoft Teams, Discord, and webhook alert routing plus structured daily analyst briefings for security operations teams.",
+        "cta": "Subscribe — $79/mo",
+        "url": "https://buy.stripe.com/fZu9AU6D80NC4eEabXd7t0f",
+    },
+    {
+        "slug": "security_sponsor",
+        "name": "The Situation Monitor Cybersecurity Partner Sponsor",
+        "price": "399",
+        "price_label": "$399 / month",
+        "summary": "Clearly labeled sponsor placement across The Situation Monitor dashboard and briefings with complete editorial independence on severity scoring.",
+        "cta": "Reserve Sponsor Slot — $399/mo",
+        "url": "https://buy.stripe.com/14A00kaToeEs3aAck5d7t0g",
+    },
+)
+
+
+def offer_catalog_ld(site_url: str) -> dict:
+    base = site_url.rstrip("/")
+    return {
+        "@context": "https://schema.org",
+        "@type": "OfferCatalog",
+        "name": "The Situation Monitor Pro Feeds, SOC Licenses & Sponsorships",
+        "url": f"{base}/pricing",
+        "itemListElement": [
+            {
+                "@type": "Offer",
+                "name": o["name"],
+                "url": o["url"],
+                "price": o["price"],
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "price": o["price"],
+                    "priceCurrency": "USD",
+                    "unitCode": "MON",
+                    "billingDuration": 1,
+                },
+            }
+            for o in PRICING_OFFERS
+        ],
+    }
+
+
+def pricing_page(data: dict, cfg: dict) -> str:
+    e = lambda s: html.escape(str(s), quote=True)
+    site = (data.get("site_url") or "https://thesituationmonitor.org/").rstrip("/") + "/"
+    canonical = site + "pricing"
+    faqs = (
+        ("Does the public Situation Monitor board remain free?",
+         "Yes. The live situation dashboard, RSS alert feed, CISA KEV tracker, and public JSON snapshots remain free to read with zero cookies."),
+        ("What paid tiers are available on The Situation Monitor?",
+         "The Situation Monitor offers Pro Threat Feed & Alerts ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo), all billed transparently via Stripe Checkout."),
+        ("Does sponsorship influence severity scoring or SITCON levels?",
+         "No. Incident scoring, SITCON calculations, and source inclusion remain 100% deterministic and editorially independent of partner sponsorships."),
+        ("Can monthly subscriptions be canceled anytime?",
+         "Yes. Every monthly subscription is managed directly through Stripe billing with instant receipts and cancellation anytime."),
+    )
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faqs
+        ],
+    }
+    web_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "The Situation Monitor",
+        "url": site,
+        "description": SHARE_TEXT,
+    }
+    cards = "".join(
+        f'<article class="card">'
+        f'<div class="price">{e(o["price_label"])}</div>'
+        f'<h2>{e(o["name"])}</h2>'
+        f'<p>{e(o["summary"])}</p>'
+        f'<a class="btn" href="{e(o["url"])}" target="_blank" rel="nofollow noopener noreferrer" '
+        f'data-vital-event="offer_clicked" data-vital-path="{e(o["url"])}">{e(o["cta"])} →</a>'
+        f'</article>'
+        for o in PRICING_OFFERS
+    )
+    faq_html = "".join(
+        f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>'
+        for q, a in faqs
+    )
+    return (
+        '<!doctype html><html lang="en"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<title>Pricing — Pro Threat Feed, SOC License &amp; Sponsors | The Situation Monitor</title>'
+        '<meta name="description" content="Subscribe to The Situation Monitor Pro Threat Feed ($19/mo), SOC Team License ($79/mo), or reserve a Cybersecurity Partner Sponsor slot ($399/mo) via Stripe Checkout.">'
+        f'<link rel="canonical" href="{e(canonical)}">'
+        '<link rel="icon" type="image/png" href="favicon.png">'
+        f'<meta property="og:type" content="website"><meta property="og:site_name" content="The Situation Monitor">'
+        '<meta property="og:title" content="Pricing — Pro Threat Feed, SOC License &amp; Sponsors | The Situation Monitor">'
+        '<meta property="og:description" content="Pro Threat Feed ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo) via Stripe Checkout.">'
+        f'<meta property="og:url" content="{e(canonical)}"><meta property="og:image" content="{e(site)}og-card.png">'
+        '<meta name="twitter:card" content="summary_large_image">'
+        '<script type="application/ld+json">' + json.dumps(web_ld).replace("</", "<\\/") + '</script>'
+        '<script type="application/ld+json">' + json.dumps(offer_catalog_ld(site)).replace("</", "<\\/") + '</script>'
+        '<script type="application/ld+json">' + json.dumps(faq_ld).replace("</", "<\\/") + '</script>'
+        '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
+        '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org"></script>'
+        '<style>'
+        ':root{--bg:#edf0f5;--panel:#ffffff;--ink:#0c1a33;--muted:#5f6c84;--line:#d2d9e4;--brand:#0a2552;--alert:#c8102e}'
+        '*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}'
+        'a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}'
+        'header{background:var(--brand);color:#fff;border-bottom:3px solid var(--alert)}'
+        '.wrap{max-width:1040px;margin:0 auto;padding:0 20px}'
+        '.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}'
+        '.brand{font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.02em;text-transform:uppercase}'
+        '.links{display:flex;gap:16px;font-size:.92rem}.links a{color:#b9c7e2}.links a.active,.links a:hover{color:#fff}'
+        '.hero{padding:42px 0 24px}.kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--alert)}'
+        'h1{margin:8px 0 10px;font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.15}.lead{color:var(--muted);max-width:720px;margin:0}'
+        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin:24px 0 36px}'
+        '.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}'
+        '.price{font-size:1.5rem;font-weight:800;color:var(--brand);margin-bottom:6px}'
+        '.card h2{margin:0 0 8px;font-size:1.12rem}.card p{margin:0 0 18px;color:var(--muted);flex:1;font-size:.94rem}'
+        '.btn{display:inline-block;text-align:center;background:var(--brand);color:#fff;font-weight:700;padding:11px 16px;border-radius:7px;font-size:.92rem}'
+        '.btn:hover{text-decoration:none;background:#153b7a}'
+        '.faq{margin:16px 0 48px}.faq h2{font-size:1.35rem;margin:0 0 14px}'
+        'details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:10px}'
+        'summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--muted);font-size:.94rem}'
+        'footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);font-size:.88rem}'
+        '</style></head><body>'
+        '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
+        '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a class="active" href="/pricing">Pricing</a></nav></div></header>'
+        '<main class="wrap"><section class="hero"><div class="kicker">Transparent Monetization · Independent Scoring</div>'
+        '<h1>Pro Threat Feeds, SOC Licenses &amp; Cybersecurity Sponsorships</h1>'
+        '<p class="lead">The public live dashboard, RSS feed, and JSON snapshots stay free with zero cookies. Subscribe via direct Stripe Checkout for structured alert feeds, team routing, or a clearly labeled sponsor slot.</p></section>'
+        f'<section class="grid" aria-label="Plans">{cards}</section>'
+        f'<section class="faq" id="faq"><h2>Pricing &amp; Billing FAQ</h2>{faq_html}</section></main>'
+        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
+        '</body></html>\n'
+    )
 
 
 def sitemap(data: dict) -> str:
+    base = xml_escape(data["site_url"])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-            f'<url><loc>{xml_escape(data["site_url"])}</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>hourly</changefreq></url>'
+            f'<url><loc>{base}</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>hourly</changefreq></url>'
+            f'<url><loc>{base}pricing</loc><lastmod>{data["generated_at"]}</lastmod><changefreq>weekly</changefreq></url>'
             "</urlset>\n")
 
 
@@ -2416,6 +2577,7 @@ def write_outputs(data: dict, new_items: list[dict], alert_items: list[dict]) ->
         body = re.sub(r"^\s*<title>.*?</title>\s*", "", static_page(app.read_text(encoding="utf-8"), data), count=1, flags=re.S)
         page = page_head(data, load_config()) + body + "</body></html>\n"
         save_text(SITE / "index.html", page)
+    save_text(SITE / "pricing.html", pricing_page(data, load_config()))
     # The page and its first data file share the first-load budget; whatever doesn't fit waits in more.json.
     board, rest = split_board(data, FIRST_LOAD_BUDGET - FIRST_LOAD_SLACK - gzip_size(page))
     save_json(DATA / "situation.json", board, compact=True)
@@ -2430,6 +2592,7 @@ def write_outputs(data: dict, new_items: list[dict], alert_items: list[dict]) ->
             f"- [Home]({data['site_url']}): Live situation dashboard.\n"
             f"- [Situation JSON]({data['site_url']}data/situation.json): Machine-readable feed snapshot.\n"
             f"- [RSS Feed]({data['site_url']}feed.xml): Syndicated alert feed.\n"
+            f"- [Pricing]({data['site_url']}pricing): Pro Threat Feed ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo).\n"
         ))
 
 
