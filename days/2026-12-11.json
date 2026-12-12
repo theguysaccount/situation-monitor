@@ -1,0 +1,591 @@
+{
+ "schema": 1,
+ "date": "2026-12-11",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-11T02:01:36Z",
+    2,
+    426.0
+   ],
+   [
+    "2026-12-11T07:43:52Z",
+    2,
+    426.6
+   ],
+   [
+    "2026-12-11T15:31:33Z",
+    2,
+    434.2
+   ],
+   [
+    "2026-12-11T15:33:22Z",
+    1,
+    434.2
+   ],
+   [
+    "2026-12-11T18:10:55Z",
+    1,
+    441.7
+   ]
+  ],
+  "hours_at_level": {
+   "2": 3,
+   "1": 2
+  },
+  "highest": 1,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 180,
+  "by_severity": {
+   "medium": 90,
+   "low": 36,
+   "high": 43,
+   "critical": 11
+  },
+  "by_type": {
+   "ransomware": 64,
+   "news": 87,
+   "advisory": 12,
+   "community": 5,
+   "vuln": 3,
+   "breach": 8,
+   "kev": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 13,
+   "reports": 30,
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748",
+    "CVE-2026-145705",
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "source": "Dark Reading",
+    "published": "2026-12-11T18:26:41Z"
+   }
+  },
+  {
+   "name": "FortiManager",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T18:44:25Z"
+   }
+  },
+  {
+   "name": "IIS",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+    "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+    "source": "Help Net Security",
+    "published": "2026-12-11T10:30:49Z"
+   }
+  },
+  {
+   "name": "Cisco CVE-2026-131530",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "lead": {
+    "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+    "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+    "source": "Help Net Security",
+    "published": "2026-12-10T10:33:53Z"
+   }
+  },
+  {
+   "name": "Alto",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-0342",
+    "CVE-2026-147577"
+   ],
+   "lead": {
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "source": "SecurityWeek",
+    "published": "2026-12-11T10:42:05Z"
+   }
+  },
+  {
+   "name": "BIG-IP APM",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-144435",
+    "CVE-2026-145717"
+   ],
+   "lead": {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source": "BleepingComputer",
+    "published": "2026-12-11T09:34:17Z"
+   }
+  },
+  {
+   "name": "Ivanti ITSM",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "source": "The Hacker News",
+    "published": "2026-12-10T06:41:22Z"
+   }
+  },
+  {
+   "name": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-11T13:32:50Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11T16:41:37Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": [
+    "CVE-2026-140097"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+   "published": "2026-12-11T10:30:49Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": [
+    "CVE-2026-105519"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "published": "2026-12-11T09:34:17Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "published": "2026-12-11T09:19:37Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "published": "2026-12-11T08:56:38Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "published": "2026-12-11T06:35:13Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "published": "2026-12-11T05:03:54Z",
+   "first_seen": "2026-12-11T07:43:52Z",
+   "cves": [
+    "CVE-2026-105519"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T20:18:19Z",
+   "first_seen": "2026-12-11T02:01:36Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "published": "2026-12-10T18:44:25Z",
+   "first_seen": "2026-12-11T02:01:36Z",
+   "cves": [
+    "CVE-2026-147577"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "published": "2026-12-10T17:14:11Z",
+   "first_seen": "2026-12-11T02:01:36Z",
+   "cves": [
+    "CVE-2026-147577"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published": "2026-12-11T17:48:35Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published": "2026-12-11T17:30:58Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "advisory",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "published": "2026-12-11T17:00:00Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "source": "The Record",
+   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+   "published": "2026-12-11T16:28:00Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+   "published": "2026-12-11T14:15:49Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+   "source": "The Record",
+   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+   "published": "2026-12-11T14:11:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "VIP passports exposed by Swiss cheese border security",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+   "published": "2026-12-11T14:01:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "community",
+   "title": "HashiCorp hasn't updated about the breach since 44 hours",
+   "source": "Hacker News",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "published": "2026-12-11T13:44:03Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "published": "2026-12-11T13:37:18Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": [
+    "CVE-2026-145705"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "published": "2026-12-11T13:32:50Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Sembi ASPM scans code and config files for exposed credentials",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+   "published": "2026-12-11T12:22:50Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published": "2026-12-11T12:00:03Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "published": "2026-12-11T11:54:55Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+   "published": "2026-12-11T11:30:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "published": "2026-12-11T10:58:58Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "title": "CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "due": "2026-12-14",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "IBM傘下のHashiCorpにサイバー攻撃、TerraformやVaultの署名・配布用認証情報が流出の恐れ 公式が自動アップデートの一時停止を推奨|セキュリティニュースのセキュリティ対策Lab",
+   "source": "ransomware.live disclosures",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/hashicorp-ci-supply-chain-attack-202612/",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T07:43:52Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "New York’s Icahn School of Medicine takes research tool offline after cyber intrusion",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/icahn-school-of-medicine-redcap-outage-new-york/",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "New cyber incidents targeted Defense Department systems, sources say",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack cripples websites of Interior Ministry, police and fire service. Ministry disconnects its systems",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.aktu.news/kyberneticky-utok-ochromil-weby-ministerstva-vnitra-policie-i-hasicu-resort-odpojil-sve-systemy",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque de Simpliciti : les plateformes de transports à l’arrêt en France",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Νέα κυβερνοεπίθεση στην Ελλάδα – Χάκερς «χτυπούν» φαρμακεία και ζητούν λύτρα",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.flash.gr/nea-kyvernoepithesi-stin-ellada-chakers-chtypoun-farmakeia-kai-zitoun-lytra-1664819",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T15:31:33Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Northampton builders merchant Travis Perkins hit by cyber-attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bbc.com/news/articles/c95y1znl3k70o",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-11T18:10:55Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 63,
+  "groups": [
+   [
+    "the gentlemen",
+    20
+   ],
+   [
+    "2027 dataleaks",
+    7
+   ],
+   [
+    "iah647",
+    6
+   ],
+   [
+    "iah6477",
+    6
+   ],
+   [
+    "dark project",
+    4
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "rhysida",
+    2
+   ],
+   [
+    "Barracuda",
+    2
+   ],
+   [
+    "inc ransom",
+    2
+   ],
+   [
+    "play",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-11",
+  "exploited": 4.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 10.0,
+  "kev": 1,
+  "claims": 63,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 4,
+  "top": "Is your son an open source AI hacker?",
+  "top_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+ },
+ "sitreps": [
+  "sitreps/2026-12-11/153241Z.json"
+ ]
+}
