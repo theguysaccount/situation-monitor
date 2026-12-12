@@ -1979,13 +1979,15 @@ PAGE_TITLE = "The Situation Monitor — Live Hacks, Breaches and CVEs"
 SHARE_TITLE = "The Situation Monitor: I am monitoring the situation"
 SHARE_TEXT = ("A live board of the hacks, breaches, exploited vulnerabilities and ransomware attacks happening now, "
               "from 25 public sources, with a master prompt teams use to check their exposure.")
+META_DESCRIPTION = ("Live cybersecurity situation room tracking hacks, breaches, CISA KEV exploits, and ransomware "
+                    "across 25 public sources, with an AI exposure prompt.")
 
 
 def page_head(data: dict, cfg: dict) -> str:
     """The static site's <head>: search and share tags around the same reset the claude.ai viewer applies."""
     site, e = data.get("site_url") or "", lambda v: html.escape(str(v), quote=True)
     tags = ['<meta charset="utf-8">', '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">',
-            f"<title>{e(PAGE_TITLE)}</title>", f'<meta name="description" content="I am monitoring the situation. {e(SHARE_TEXT)}">',
+            f"<title>{e(PAGE_TITLE)}</title>", f'<meta name="description" content="{e(META_DESCRIPTION)}">',
             '<meta name="theme-color" content="#0a2552">', '<link rel="icon" type="image/png" href="favicon.png">',
             '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
             '<link rel="alternate" type="application/rss+xml" title="The Situation Monitor: critical and high reports" href="data/feed.xml">']
@@ -2123,7 +2125,7 @@ def pricing_page(data: dict, cfg: dict) -> str:
         '<!doctype html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         '<title>Pricing — Pro Threat Feed, SOC License &amp; Sponsors | The Situation Monitor</title>'
-        '<meta name="description" content="Subscribe to The Situation Monitor Pro Threat Feed ($19/mo), SOC Team License ($79/mo), or reserve a Cybersecurity Partner Sponsor slot ($399/mo) via Stripe Checkout.">'
+        '<meta name="description" content="The Situation Monitor plans via Stripe Checkout: Pro Threat Feed ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo).">'
         f'<link rel="canonical" href="{e(canonical)}">'
         '<link rel="icon" type="image/png" href="favicon.png">'
         f'<meta property="og:type" content="website"><meta property="og:site_name" content="The Situation Monitor">'

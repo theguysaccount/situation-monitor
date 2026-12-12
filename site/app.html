@@ -2,8 +2,15 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:wght@400;500;600;700&display=optional">
 <style>
+@font-face {
+  font-family: "Barlow Condensed Fallback";
+  src: local("Arial Narrow"), local("Helvetica Neue"), local("Arial");
+  size-adjust: 80%;
+  ascent-override: 96%;
+  descent-override: 24%;
+}
 /* Layout: a cable-news situation room. Chyron masthead, SITCON board and lower-third SITREP up top, a two-column wire desk below, a headline crawl pinned to the bottom. */
 :root {
   --bg: #edf0f5;
@@ -40,7 +47,7 @@
   --cat-2: #eb6834;
   --cat-3: #1baf7a;
   --cat-4: #eda100;
-  --font-display: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --font-display: "Barlow Condensed", "Barlow Condensed Fallback", "Roboto Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
   --font-body: "Libre Franklin", "Franklin Gothic Medium", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
@@ -96,8 +103,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .mast-nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .mast-nav a { font: 600 14px/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; padding: 9px 10px; color: var(--brand-ink-2); white-space: nowrap; }
 .mast-nav a:hover { color: var(--brand-ink); box-shadow: inset 0 -2px 0 var(--flash); }
-.mast-status { font: 500 12px/1.25 var(--font-mono); color: var(--brand-ink-2); white-space: nowrap; text-align: right; }
+.mast-status { font: 500 12px/1.25 var(--font-mono); color: var(--brand-ink-2); white-space: nowrap; text-align: right; min-height: 32px; }
 .mast-status b { color: var(--brand-ink); font-weight: 600; }
+.mast-status .clock { display: inline-block; min-height: 15px; min-width: 72px; }
 @media (max-width: 860px) {
   .mast-nav { order: 3; width: 100%; margin-left: -10px; }
   .mast-status { margin-left: auto; }
@@ -107,7 +115,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 /* Hero */
 .hero { display: grid; grid-template-columns: minmax(250px, 330px) minmax(0, 1fr); gap: 28px 36px; padding-block: 28px 22px; align-items: start; }
 @media (max-width: 880px) { .hero { grid-template-columns: minmax(0, 1fr); } }
-.board { background: var(--panel); border: 1px solid var(--line); padding: 16px 16px 18px; }
+.board { background: var(--panel); border: 1px solid var(--line); padding: 16px 16px 18px; min-height: 296px; }
 .board-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .label { font: 700 13px/1.1 var(--font-display); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
 .board-since { font: 500 12px/1.2 var(--font-mono); color: var(--muted); }
@@ -126,9 +134,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .eyebrow b { color: var(--alert); font-weight: 700; }
 h1 { font: 800 clamp(38px, 6vw, 72px)/.92 var(--font-display); text-transform: uppercase; letter-spacing: .005em; margin: 0; text-wrap: balance; }
 .reason { font-size: 16.5px; color: var(--ink-2); margin: 14px 0 0; max-width: 62ch; text-wrap: pretty; }
-.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 20px; }
-@media (max-width: 560px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.tile { background: var(--panel); padding: 12px 14px 13px; min-width: 0; }
+.hero-cta { margin: 12px 0 0; font-size: 13.5px; color: var(--muted); min-height: 22px; }
+.hero-cta a { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.hero-cta a:hover { color: var(--alert); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hero-cta a { color: var(--flash); } }
+:root[data-theme="dark"] .hero-cta a { color: var(--flash); }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 16px; min-height: 204px; }
+@media (max-width: 560px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 306px; } }
+.tile { background: var(--panel); padding: 12px 14px 13px; min-width: 0; min-height: 98px; }
 .tile-label { font: 600 13px/1.15 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .tile-value { font: 700 31px/1.1 var(--font-body); margin-top: 6px; letter-spacing: -.01em; }
 .tile-value.is-hot { color: var(--alert); }
@@ -169,8 +182,8 @@ h2::before { content: ""; width: 12px; height: 12px; background: var(--alert); f
 .section-head p { margin: 0; color: var(--ink-2); font-size: 14px; max-width: 70ch; }
 
 /* Developing situations */
-.sit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
-.sit { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px 14px; display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.sit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; min-height: 196px; }
+.sit { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px 14px; display: flex; flex-direction: column; gap: 9px; min-width: 0; min-height: 196px; }
 .sit-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .chip-dev { background: var(--flash); color: var(--flash-ink); font: 800 12px/1 var(--font-display); letter-spacing: .14em; padding: 5px 7px 4px; }
 .sit-count { font: 600 13px/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
@@ -178,7 +191,7 @@ h2::before { content: ""; width: 12px; height: 12px; background: var(--alert); f
 .sit-lead { font-weight: 600; font-size: 14.5px; line-height: 1.35; text-decoration: none; text-wrap: pretty; }
 .sit-lead:hover { text-decoration: underline; }
 .sit-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: auto; }
-.sit-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line); padding-top: 9px; font-size: 12.5px; color: var(--muted); }
+.sit-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line); padding-top: 9px; font-size: 12.5px; color: var(--muted); min-height: 28px; }
 .linkish { background: none; border: 0; padding: 0; font: 700 13px/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .linkish:hover { color: var(--alert); }
 .empty { background: var(--panel); border: 1px dashed var(--line); padding: 18px; color: var(--ink-2); }
@@ -200,7 +213,7 @@ a.chip:hover { color: var(--ink); border-color: var(--ink-2); }
 .desk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: 28px; align-items: start; }
 @media (max-width: 1060px) { .desk { grid-template-columns: minmax(0, 1fr); } }
 .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
-.tabs { display: flex; overflow-x: auto; border: 1px solid var(--line); background: var(--panel); max-width: 100%; scrollbar-width: thin; }
+.tabs { display: flex; overflow-x: auto; border: 1px solid var(--line); background: var(--panel); max-width: 100%; scrollbar-width: thin; min-height: 38px; }
 .tab { font: 600 14px/1 var(--font-display); letter-spacing: .08em; text-transform: uppercase; padding: 10px 12px 9px; border: 0; background: transparent; color: var(--ink-2); cursor: pointer; white-space: nowrap; }
 .tab + .tab { border-left: 1px solid var(--line); }
 .tab:hover { color: var(--ink); background: var(--panel-2); }
@@ -212,7 +225,7 @@ a.chip:hover { color: var(--ink); border-color: var(--ink-2); }
 .toggle input { width: 16px; height: 16px; accent-color: var(--brand); margin: 0; }
 .active-filter { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -2px 0 10px; font-size: 14px; color: var(--ink-2); }
 .active-filter strong { color: var(--ink); }
-.feed { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); }
+.feed { list-style: none; margin: 0; padding: 0; background: var(--panel); border: 1px solid var(--line); min-height: 960px; }
 .row { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 12px; padding: 13px 14px 13px 11px; border-left: 4px solid var(--sev-low); border-bottom: 1px solid var(--line); }
 .row:last-child { border-bottom: 0; }
 .row.s-critical { border-left-color: var(--sev-critical); }
@@ -255,7 +268,10 @@ a.chip:hover { color: var(--ink); border-color: var(--ink-2); }
 
 /* Charts */
 .chart { position: relative; }
-#trend-chart { min-height: 240px; } #cve-chart { min-height: 220px; } #activity-chart { min-height: 160px; }
+#trend-chart { min-height: 240px; height: 240px; } #cve-chart { min-height: 220px; height: 220px; } #activity-chart { min-height: 160px; height: 160px; }
+#groups-chart { min-height: 146px; } #sitcon-strip { min-height: 16px; } #cve-vendors { min-height: 242px; }
+#kev-list { min-height: 320px; } #rw-list, #br-list, #pk-list { min-height: 280px; }
+#cve-table { min-height: 440px; } #sources-table { min-height: 480px; }
 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
 .chart .gridline { stroke: var(--grid); stroke-width: 1; }
 .chart .baseline { stroke: var(--axis); stroke-width: 1; }
@@ -288,9 +304,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-fam
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button:hover { background: var(--panel-2); color: var(--ink); }
 .seg button[aria-pressed="true"] { background: var(--brand); color: var(--brand-ink); }
-.trend-panel { padding: 14px 16px 16px; }
+.trend-panel { padding: 14px 16px 16px; min-height: 440px; }
 .trend-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px 20px; flex-wrap: wrap; margin-bottom: 12px; }
-.trend-summary { font-size: 15.5px; color: var(--ink-2); max-width: 78ch; margin: 0; text-wrap: pretty; }
+.trend-summary { font-size: 15.5px; color: var(--ink-2); max-width: 78ch; margin: 0; text-wrap: pretty; min-height: 3em; }
+#trend-note { min-height: 54px; }
 .trend-summary b { color: var(--ink); }
 .trend-summary a { color: var(--ink); }
 .c1 { fill: var(--cat-1); } .c2 { fill: var(--cat-2); } .c3 { fill: var(--cat-3); } .c4 { fill: var(--cat-4); }
@@ -305,11 +322,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-fam
 .cvev { margin-bottom: 22px; }
 .cvev .panel-head { flex-wrap: wrap; align-items: center; }
 .cvev .trend-summary { margin: 2px 0 10px; }
-#cvev-chart { min-height: 260px; }
+#cvev-chart { min-height: 260px; height: 260px; }
 .cvev .is-partial { opacity: .6; }
 .cve-kev-head { font-size: 15px; margin: 0 0 10px; }
-.cve-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
-@media (max-width: 760px) { .cve-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cve-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; min-height: 102px; }
+@media (max-width: 760px) { .cve-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 204px; } }
 .cve-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; align-items: start; }
 @media (max-width: 960px) { .cve-grid { grid-template-columns: minmax(0, 1fr); } }
 .cve-recent { margin-top: 16px; }
@@ -335,7 +352,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
 .prompt-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 14px; border-bottom: 1px solid var(--line); }
 .prompt-bar .meta { font: 500 12px/1.3 var(--font-mono); color: var(--muted); }
 .prompt-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-pre.prompt { margin: 0; padding: 14px 16px; max-height: 520px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.6 var(--font-mono); background: var(--panel-2); color: var(--ink); }
+pre.prompt { margin: 0; padding: 14px 16px; min-height: 320px; max-height: 520px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.6 var(--font-mono); background: var(--panel-2); color: var(--ink); }
 .copy-note { font-size: 12.5px; color: var(--ink-2); padding: 0 14px 10px; margin: 0; }
 .plan { border-top: 1px solid var(--line); padding: 14px 16px 16px; }
 .plan-out { margin-top: 12px; font-size: 14.5px; }
@@ -404,9 +421,9 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       <a href="#protect">Protect</a>
       <a href="#alerts">Alerts</a>
       <a href="#sources">Sources</a>
-      <a href="/pricing">Pricing</a>
+      <a href="/pricing" data-vital-event="offer_clicked" data-vital-path="/pricing">Pricing</a>
     </nav>
-    <div class="mast-status"><span id="sweep-status">Waiting for the first sweep</span><br><span class="clock" id="clock"></span></div>
+    <div class="mast-status"><span id="sweep-status">Waiting for the first sweep</span><br><span class="clock" id="clock">&mdash; UTC</span></div>
   </div>
 </header>
 
@@ -425,6 +442,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       <p class="eyebrow" id="eyebrow">Situation report</p>
       <h1 id="hero-title">I am monitoring the situation.</h1>
       <p class="reason" id="reason">Hacks, breaches, exploited vulnerabilities and supply-chain attacks, pulled from public sources several times a day.</p>
+      <p class="hero-cta">Public board stays free · <a href="/pricing" data-vital-event="offer_clicked" data-vital-path="/pricing">Pro Threat Feeds ($19/mo) &amp; SOC Team Alerts ($79/mo) →</a></p>
       <div class="tiles" id="tiles"></div>
     </div>
   </section>
@@ -674,7 +692,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
       <h2 id="pricing-title">Pro Threat Feeds, SOC Licenses &amp; Sponsorships</h2>
       <p>The public dashboard, RSS feed, and JSON snapshots remain free. Upgrade via direct Stripe Checkout or view <a href="/pricing">full pricing and FAQs</a>.</p>
     </div>
-    <div class="alerts-grid">
+    <div class="alert-grid">
       <article class="panel alert-card">
         <h3>Pro Threat Feed &amp; Alerts — $19/mo</h3>
         <p>Priority threat-intelligence feed access, custom keyword watchlists, and structured severity alerts for solo defenders and security engineers.</p>
@@ -1196,7 +1214,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     const max = niceMax(Math.max(1, ...daily.map((d) => d.critical + d.high + d.medium)));
     const y = (v) => m.t + ih - (v / max) * ih;
     const band = iw / daily.length, bw = Math.max(6, Math.min(20, band * 0.64));
-    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", role: "img", "aria-label": "Critical, high and medium reports per day for the last 14 days" });
+    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", height: String(H), role: "img", "aria-label": "Critical, high and medium reports per day for the last 14 days" });
     const ticks = max % 2 === 0 ? [0, max / 2, max] : [0, max];
     for (const v of ticks) {
       svg.append(s("line", { class: v === 0 ? "baseline" : "gridline", x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }));
@@ -1263,7 +1281,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     else {
       const W = Math.max(240, Math.round(box.clientWidth || 340)), rowH = 24, labelW = Math.min(124, Math.round(W * 0.38)), valW = 30;
       const H = groups.length * rowH + 2, max = Math.max(...groups.map((g) => g.count));
-      const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", role: "img", "aria-label": "Ransomware leak-site claims by group, last 7 days" });
+      const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", height: String(H), role: "img", "aria-label": "Ransomware leak-site claims by group, last 7 days" });
       box.replaceChildren();
       const tip = tooltip(box);
       groups.forEach((g, i) => {
@@ -1336,7 +1354,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     const y = (v) => m.t + ih - (v / max) * ih;
     const band = iw / n, bw = Math.max(1.5, Math.min(24, band * (band > 8 ? 0.66 : 0.82))), gap = band > 8 ? 2 : 1;
     const cx = (i) => m.l + band * i + band / 2;
-    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", role: "img", "aria-label": cfg.label });
+    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", height: String(H), role: "img", "aria-label": cfg.label });
     for (const v of (max % 2 === 0 ? [0, max / 2, max] : [0, max])) {
       svg.append(s("line", { class: v === 0 ? "baseline" : "gridline", x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }));
       const t = s("text", { x: m.l - 6, y: y(v) + 3.5, "text-anchor": "end" }); t.textContent = fmtTick(v); svg.append(t);
@@ -1464,7 +1482,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     if (!geom || !changes.length) { wrap.hidden = true; return; }
     wrap.hidden = false;
     $("#strip-label").textContent = "Live SITCON level, recorded since " + fmtDay(hs.sitcon_since) + " " + utcTime(hs.sitcon_since);
-    const svg = s("svg", { viewBox: "0 0 " + geom.W + " 14", width: "100%", role: "img", "aria-label": "Recorded SITCON levels" });
+    const svg = s("svg", { viewBox: "0 0 " + geom.W + " 14", width: "100%", height: "14", role: "img", "aria-label": "Recorded SITCON levels" });
     rows.forEach((r, i) => {
       const start = r.date + "T00:00:00Z", end = (r.end || r.date) + "T23:59:59Z";
       let active = null, worst = null;
@@ -1492,7 +1510,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     const tip = tooltip(box);
     const W = Math.max(240, Math.round(box.clientWidth || 340)), rowH = 24, labelW = Math.min(150, Math.round(W * 0.42)), valW = 34;
     const H = rows.length * rowH + 2, max = Math.max(...rows.map((r) => r.value));
-    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", role: "img", "aria-label": label });
+    const svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: "100%", height: String(H), role: "img", "aria-label": label });
     rows.forEach((r, i) => {
       const yy = i * rowH + 6, len = Math.max(3, (W - labelW - valW) * (r.value / max)), rr = Math.min(4, len / 2);
       const lbl = s("text", { class: "lbl", x: labelW - 8, y: yy + 9.5, "text-anchor": "end" }); lbl.textContent = r.label.length > 22 ? r.label.slice(0, 21) + "…" : r.label;
