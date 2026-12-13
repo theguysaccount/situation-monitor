@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-13T18:20:54Z",
+ "by": "Claude",
+ "headline": "NemesIIS attackers still hunting ASP.NET keys; KEV deadlines for IIS, Fortinet and TeamCity fall today, Vite tomorrow",
+ "bullets": [
+  {
+   "text": "New: Huntington Bancshares says it recently became aware of a report of a cyber incident targeting the bank. Disclosures added today also cover Deloitte US payroll data, the UK Atomic Energy Authority and Fnatic.",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M15P:0-huntington-bancshares-recently-became-aware-of-a-report-of-a-cyber-incident-targeting-the-bank-spokesperson/"
+  },
+  {
+   "text": "New: China-linked hackers are using Nepal-Tibet flood lures in a Sliver phishing campaign targeting over 200.",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
+  {
+   "text": "Still active: NemesIIS attackers are hunting for ASP.NET keys that could preserve access after patching. CVE-2026-142748 (known ransomware use) was due 12-12 in KEV; the second exploited flaw, CVE-2026-105519, is due today, 12-13.",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+  },
+  {
+   "text": "Still active: attackers are exploiting a critical Vite flaw, CVE-2026-140097, to deploy Havoc. Its KEV due date is tomorrow, 12-14.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+  },
+  {
+   "text": "Still active: HashiCorp confirmed the HCP Terraform breach impacted customers. The service was offline as of the 12-12 report; the board has no later report of it being restored.",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+  },
+  {
+   "text": "Still active: critical flaws in the orjson Python library allow code execution. They were reported as unpatched on 12-11, and the board shows no fix yet.",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+  }
+ ],
+ "actions": [
+  "Patch IIS and .NET for CVE-2026-142748 and CVE-2026-105519, then rotate ASP.NET keys and check exposed servers for compromise.",
+  "Patch FortiManager/FortiAnalyzer (CVE-2026-147577) and TeamCity (CVE-2026-136858) today; both are due 12-13.",
+  "Find Vite in your projects and internet-reachable hosts, and fix CVE-2026-140097 by 12-14.",
+  "HCP Terraform customers: read HashiCorp's notice and rotate the credentials and secrets stored there.",
+  "Finish overdue F5 BIG-IP APM and Cisco Secure Email Gateway patches (due 12-12), then PAN-OS CVE-2026-0342 by 12-24.",
+  "Find services that use orjson on untrusted input and watch for a fixed release."
+ ]
+}
