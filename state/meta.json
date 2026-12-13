@@ -2877,7 +2877,7 @@
   "since": "2026-12-11T15:33:22Z",
   "pending": null
  },
- "last_sweep_at": "2026-12-12T00:17:40Z",
+ "last_sweep_at": "2026-12-13T01:36:40Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"
