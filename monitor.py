@@ -956,7 +956,7 @@ appliance appliances controller controllers studio office console agent agents e
 plugins extension extensions framework library kernel firmware browser browsers email mail web
 ssh vpn ssl tls dns rce dos ddos sql xss csrf mfa sso nas iot ics scada llm llms http https sdk cli ide pdf usb
 wifi wi-fi bluetooth uefi bios api
-university universities college school schools hospital hospitals health healthcare bank banks city county council
+financial finance insurance university universities college school schools hospital hospitals health healthcare bank banks city county council
 ministry department airlines airline airport holdings labs foundation institute police library systems networks
 technologies solutions services retail retailers supermarket supermarkets
 """.split())
@@ -1636,6 +1636,8 @@ def update_history(ctx: dict, items: list[dict], now: datetime, sources: list[di
     if ctx.get("kev_all"):
         hist["kev"] = {d: v for d, v in kev_days(ctx["kev_all"]).items() if d >= cutoff}
         hist["cves"] = cve_history(ctx["kev_all"], now)
+        hist["kev_due"] = [[due, cve, vendor, product, rw] for _, cve, vendor, product, _, due, rw in ctx["kev_all"]
+                           if due >= now.date().isoformat()]
     if ctx.get("hibp_all"):
         hist["hibp"] = {d: v for d, v in hibp_days(ctx["hibp_all"]).items() if d >= cutoff}
 
@@ -1806,49 +1808,46 @@ def analyst_written_at(sr: dict | None) -> str | None:
     return sr["written_at"] if sr and not sr.get("auto") else None
 
 
-def auto_sitrep(data: dict, now: datetime) -> dict | None:
+def auto_sitrep(data: dict, kev_due: list, now: datetime) -> dict | None:
     """A plain briefing made from the board, for days the analyst (a Claude task on the owner's Mac) didn't run.
-    It only arranges what the sources reported: the most covered stories, the CISA fixes due soon, then the
+    It only quotes what the sources reported: the most covered stories, the CISA fixes due soon (kev_due: the
+    whole catalog's open deadlines, since an entry often leaves the 14-day board before its fix is due), then the
     newest critical reports, each with its source link."""
-    day_name = lambda d: "today" if d == today else f"{datetime.strptime(d, '%Y-%m-%d'):%b} {int(d[8:])}"  # noqa: E731
     today, soon = now.date().isoformat(), (now + timedelta(days=3)).date().isoformat()
-    top = [s for s in data["situations"] if s["severity"] in ("critical", "high")][:4]
-    due = sorted((it for it in data["items"] if it["type"] == "kev" and today <= (it["extra"].get("due") or "") <= soon),
-                 key=lambda it: (it["extra"]["due"], not it["extra"].get("ransomware")))
 
-    def affected(it: dict) -> str:
-        vendor, product = it["extra"].get("vendor") or "", it["extra"].get("product") or ""
+    def when(day: str) -> str:
+        return "today" if day == today else f"{datetime.strptime(day, '%Y-%m-%d'):%b} {int(day[8:])}"
+
+    def affected(vendor: str, product: str) -> str:
         return product if product.lower().startswith(vendor.lower()) else f"{vendor} {product}".strip()
 
-    # A story without a product or company name goes by its headline; don't say that twice.
-    named = {s["id"] for s in top if len(s["name"]) <= 40 and norm(s["name"]) != norm(s["lead"]["title"])}
-    bullets = [{"text": (f"{s['name']}: " if s["id"] in named else "")
-                        + f"\"{clean(s['lead']['title'], 200)}\" ({s['lead']['source']}; "
-                        f"{s['source_count']} outlets in the last 72 hours).", "url": s["lead"]["url"]} for s in top]
-    if due:
-        more = f"; and {len(due) - 4} more" if len(due) > 4 else ""
-        bullets.append({"text": "CISA fix deadlines: " + "; ".join(
-            f"{affected(it)} {it['cves'][0]} ({day_name(it['extra']['due'])})" for it in due[:4]) + more + ".", "url": KEV_CATALOG})
+    top = [s for s in data["situations"] if s["severity"] in ("critical", "high")][:4]
+    due = [(day, cve, affected(vendor, product)) for day, cve, vendor, product, _ in
+           sorted(kev_due, key=lambda r: (r[0], -r[4], r[1])) if today <= day <= soon]
     covered = {i for s in data["situations"] for i in s["items"]}
     latest = [it for it in data["items"] if it["severity"] == "critical" and it["type"] not in ("kev", "ransomware")
               and it["id"] not in covered and hours_since(it["published"], now) <= 48]
-    bullets += [{"text": f"\"{clean(it['title'], 220)}\" ({it['source']}).", "url": it["url"]} for it in latest[:6 - len(bullets)]]
+
+    bullets = [(f"\"{clean(s['lead']['title'], 220)}\" ({s['lead']['source']}; {s['source_count']} outlets in the last 72 hours).",
+                s["lead"]["url"]) for s in top]
+    if due:
+        more = f"; and {len(due) - 4} more" if len(due) > 4 else ""
+        bullets.append(("CISA fix deadlines: " + "; ".join(f"{what} {cve} ({when(day)})" for day, cve, what in due[:4]) + more + ".",
+                        KEV_CATALOG))
+    bullets += [(f"\"{clean(it['title'], 220)}\" ({it['source']}).", it["url"]) for it in latest[:6 - len(bullets)]]
     if not bullets:
         return None
 
-    names = [s["name"] for s in top if s["id"] in named][:3]
-    parts = [f"Most covered: {', '.join(names[:-1]) + ' and ' if names[:-1] else ''}{names[-1]}"] if names else []
-    if due:
-        parts.append(f"{len(due)} CISA fix{'es' if len(due) > 1 else ''} due by {day_name(due[-1]['extra']['due'])}")
-    headline = "; ".join(parts) or (top[0]["lead"] if top else latest[0])["title"]
-    actions = [f"Patch {affected(it)} ({it['cves'][0]}) by {day_name(it['extra']['due'])}." if it["extra"]["due"] != today
-               else f"Patch {affected(it)} ({it['cves'][0]}) today." for it in due[:4]]
+    lead = top[0]["lead"]["title"] if top else latest[0]["title"] if latest else ""
+    fixes = f"{len(due)} CISA fix{'es' if len(due) > 1 else ''} due by {when(due[-1][0])}" if due else ""
+    actions = [f"Patch {what} ({cve}) {'' if day == today else 'by '}{when(day)}." for day, cve, what in due[:4]]
     actions += [f"Check your lockfiles for the malicious {'PyPI' if p['ecosystem'] == 'pip' else p['ecosystem']} package {p['name']}."
                 for p in data["packages"] if p.get("in_news")][:1]
     actions.append("Check whether you run anything named in these reports, and confirm with the vendor's advisory.")
-    return {"written_at": iso(now), "by": "Automatic summary", "auto": True, "headline": clean(headline, 160),
-            "bullets": [{"text": clean(b["text"], 360), "url": b["url"] if str(b["url"]).startswith("https://") else ""}
-                        for b in bullets], "actions": [clean(a, 200) for a in actions]}
+    return {"written_at": iso(now), "by": "Automatic summary", "auto": True,
+            "headline": "; ".join(filter(None, [clean(lead, 120), fixes])),
+            "bullets": [{"text": clean(text, 360), "url": url if str(url).startswith("https://") else ""} for text, url in bullets],
+            "actions": [clean(a, 200) for a in actions]}
 
 
 def load_prompt_parts() -> dict:
@@ -1945,12 +1944,12 @@ def build(items: list[dict], packages: list[dict], status: list[dict], cfg: dict
         "sources": status,
     }
     data.update(build_stats(items, packages, status, now, data["first_sweep_at"]))
+    hist = load_json(STATE / "history.json", {})
     if not data["sitrep"] or hours_since(data["sitrep"]["written_at"], now) > AUTO_SITREP_HOURS:
         try:
-            data["sitrep"] = auto_sitrep(data, now) or data["sitrep"]
+            data["sitrep"] = auto_sitrep(data, hist.get("kev_due") or [], now) or data["sitrep"]
         except Exception as e:  # noqa: BLE001 — the board must still publish
             print(f"warning: no automatic briefing: {type(e).__name__}: {e}", file=sys.stderr)
-    hist = load_json(STATE / "history.json", {})
     if meta.get("record_reading"):  # sweeps record the live level; rebuilds don't
         hist.setdefault("sitcon", []).append([iso(now), level["value"], level["heat"]])
         hist["sitcon"] = hist["sitcon"][-6000:]
