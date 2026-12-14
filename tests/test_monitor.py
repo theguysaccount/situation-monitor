@@ -686,5 +686,63 @@ class CveVolume(unittest.TestCase):
         self.assertIsNone(m.cve_volume({}, self.NOW))
 
 
+class AutoSitrep(unittest.TestCase):
+    """The briefing the sweep writes itself when the analyst hasn't for over a day."""
+    NOW = datetime(2026, 12, 9, 12, 0, tzinfo=timezone.utc)
+
+    def data(self):
+        def lead(title):
+            return {"title": title, "url": "https://example.com/" + title[:4], "source": "Example", "published": "2026-12-09T01:00:00Z"}
+
+        def kev(cve, due, ransomware=False, product="IIS"):
+            return {"id": cve, "type": "kev", "severity": "high", "title": cve, "url": "https://nvd.nist.gov/" + cve, "source": "CISA KEV",
+                    "published": "2026-12-08T00:00:00Z", "cves": [cve], "extra": {"vendor": "Microsoft", "product": product, "due": due, "ransomware": ransomware}}
+        return {"situations": [
+            {"id": "a", "name": "NemesIIS", "severity": "critical", "source_count": 6, "items": ["n1"], "lead": lead("NemesIIS spreads")},
+            {"id": "b", "name": "GitHub confirms customer data stolen in May", "severity": "high", "source_count": 4, "items": ["n2"],
+             "lead": lead("GitHub confirms customer data stolen in May")}],
+            "items": [kev("CVE-2026-1", "2026-12-11"), kev("CVE-2026-2", "2026-12-09", product="Microsoft Exchange"),
+                      kev("CVE-2026-3", "2026-12-30"), kev("CVE-2026-4", "2026-12-08")]
+            + [{"id": i, "type": "news", "severity": "critical", "title": t, "url": u, "source": "Example", "cves": [], "extra": {},
+                "published": "2026-12-09T02:00:00Z"} for i, t, u in (("n1", "Already in a story", "https://example.com/n1"),
+                                                                     ("n3", "Fresh zero-day", "javascript:alert(1)"))],
+            "packages": [{"ecosystem": "pip", "name": "evilpkg", "in_news": True}]}
+
+    def test_it_says_only_what_the_board_says(self):
+        sr = m.auto_sitrep(self.data(), self.NOW)
+        self.assertEqual((sr["auto"], sr["by"], sr["written_at"]), (True, "Automatic summary", "2026-12-09T12:00:00Z"))
+        self.assertEqual(sr["headline"], "Most covered: NemesIIS; 2 CISA fixes due by Dec 11")
+        self.assertEqual([b["text"] for b in sr["bullets"]], [
+            'NemesIIS: "NemesIIS spreads" (Example; 6 outlets in the last 72 hours).',
+            '"GitHub confirms customer data stolen in May" (Example; 4 outlets in the last 72 hours).',
+            "CISA fix deadlines: Microsoft Exchange CVE-2026-2 (today); Microsoft IIS CVE-2026-1 (Dec 11).",
+            '"Fresh zero-day" (Example).'])
+        self.assertEqual(sr["bullets"][-1]["url"], "")  # only https links
+        self.assertEqual(sr["actions"][:3], ["Patch Microsoft Exchange (CVE-2026-2) today.", "Patch Microsoft IIS (CVE-2026-1) by Dec 11.",
+                                             "Check your lockfiles for the malicious PyPI package evilpkg."])
+        self.assertIsNone(m.auto_sitrep({"situations": [], "items": [], "packages": []}, self.NOW))
+
+    def test_it_never_counts_as_the_analysts(self):
+        sr = m.auto_sitrep(self.data(), self.NOW)
+        self.assertIsNone(m.analyst_written_at(sr))
+        self.assertIsNone(m.analyst_written_at(None))
+        self.assertEqual(m.analyst_written_at({"written_at": "x", "by": "Claude"}), "x")
+
+    def test_build_uses_it_only_after_a_missed_day(self):
+        import tempfile
+        from unittest import mock
+        item = {"id": "n3", "type": "news", "severity": "critical", "title": "Hackers actively exploit zero-day in FortiGate firewalls",
+                "url": "https://example.com/z", "source": "Example", "cves": [], "extra": {}, "summary": "", "published": "2026-12-09T02:00:00Z", "tags": []}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(m, "STATE", Path(tmp)):
+            for hours, auto in ((25, False), (27, True), (None, True)):  # None: past 36 hours, load_sitrep drops it
+                sr = hours and {"written_at": m.iso(self.NOW - timedelta(hours=hours)), "by": "Claude", "headline": "By hand",
+                                "bullets": [], "actions": []}
+                with mock.patch.object(m, "load_sitrep", lambda now: sr):
+                    data = m.build([dict(item)], [], [], {}, self.NOW, {})
+                self.assertEqual(bool(data["sitrep"].get("auto")), auto, hours)
+                self.assertEqual(m.changes_doc(data)["sitrep_written_at"] is None, auto)
+                self.assertNotIn("Automatic summary", data["prompt_brief"])
+
+
 if __name__ == "__main__":
     unittest.main()

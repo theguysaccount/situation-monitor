@@ -14,7 +14,7 @@ how each fails safely, what to watch, and the keys a human can turn later.
 | **Health** (`health.yml`) | Hourly at :27 | `ops/health.py --heal` reads the live board: page (and the reports written into it), data freshness, `more.json` matching `situation.json`, first-load size, sources answering, item count, SITREP age, RSS feed, master prompt, robots.txt, sitemap, IndexNow key, TLS certificate life. **When the live data is over 75 minutes old and no sweep is queued, it dispatches a sweep itself.** | Read-only towards the site. Fails loudly (`::error::`) when the data is over 12 hours old, a file is broken, fewer than 60% of sources answer, or the certificate has under 10 days left. Warns at 8 hours (when the page's badge turns to Stale), on any failing source, on a missing SITREP, under 21 days of certificate, on fewer than 20 reports in the page's HTML, on a first load over 150 KB and on a `more.json` from another sweep (a deploy landing mid-check). |
 | **Checks** (`checks.yml`) | Every push and pull request; Sundays 08:37 UTC | Unit tests (feed parsing, scoring, rendering, the gate), including severity precision and recall against the hand-labelled headlines, shown in the run summary. On Sundays it is the **weekly self-test**: the tests plus a read-only health check of the live board | Changes nothing. A red run means a code change broke something or the board is unhealthy. |
 | **Checks → keepalive** | Sundays, same workflow | Commits `.github/keepalive` after 30 days without a commit and re-enables any workflow GitHub disabled for inactivity | GitHub disables scheduled workflows in a public repo after 60 days without a commit. The analyst's SITREP commits normally keep the repo active; the heartbeat covers the weeks they stop. |
-| **Analyst SITREP** (not in Actions) | Daily (about 10:30 on the Mac's clock; a missed run happens on wake) | A Claude scheduled task on the owner's Mac starts a sweep here, waits for it to deploy, reads the published data (`monitor.py --from-site`; it never sweeps itself), writes the briefing and commits `sitrep.json`, which triggers another sweep and deploy. If its push is rejected because `main` moved, it pulls with rebase and retries | Optional. The site drops a SITREP older than 36 hours, so stale analysis never lingers, and the board works without one. |
+| **Analyst SITREP** (not in Actions) | Daily (about 10:30 on the Mac's clock; a missed run happens on wake) | A Claude scheduled task on the owner's Mac starts a sweep here, waits for it to deploy, reads the published data (`monitor.py --from-site`; it never sweeps itself), writes the briefing and commits `sitrep.json`, which triggers another sweep and deploy. If its push is rejected because `main` moved, it pulls with rebase and retries | Optional. When the last SITREP is over 26 hours old, the sweep shows an **automatic summary** it writes from the board (`auto_sitrep` in `monitor.py`; labelled as such, refreshed every sweep) until the analyst's next one. Health warns while it is showing. |
 
 ### Why the sweep has a second trigger
 
@@ -24,6 +24,14 @@ starts a sweep whenever the live data is over 75 minutes old. Two independent sc
 before the board goes stale. In practice (November 2026) GitHub fired them 5–8 times a day, with gaps of
 4–9 hours most nights; the owner judged several sweeps and one briefing a day enough, so the page calls
 data Stale only after 8 hours and the health check fails after 12.
+
+### Failed deploys retry themselves
+
+GitHub Pages turned down about one deploy in ten from Nov 23 to Dec 13, 2026 (17 of 150 runs), never because of the
+site: mostly it could not find the artifact uploaded seconds earlier, twice an earlier deployment was still "in
+progress", and the rest were dropped connections or "try again later". With few scheduled runs a day, one lost deploy
+left the board 21 hours old (Dec 2 to 3). The sweep now tries three times: at once, after 45 seconds, and after five
+more minutes with a fresh upload. A red "deploy" step in a green run is a try that a later one made good.
 
 ## What to watch
 

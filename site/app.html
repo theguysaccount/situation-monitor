@@ -1054,7 +1054,7 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
     if (!sr || !sr.headline) { box.hidden = true; return; }
     box.hidden = false;
     $("#sitrep-head").textContent = sr.headline;
-    $("#sitrep-meta").textContent = "Written by " + (sr.by || "Claude") + " · " + fmtDay(sr.written_at) + " " + utcTime(sr.written_at) + (hoursSince(sr.written_at) > 12 ? " · may be out of date" : "");
+    $("#sitrep-meta").textContent = (sr.auto ? sr.by : "Written by " + (sr.by || "Claude")) + " · " + fmtDay(sr.written_at) + " " + utcTime(sr.written_at) + (hoursSince(sr.written_at) > 12 ? " · may be out of date" : "");
     $("#sitrep-points").replaceChildren(...(sr.bullets || []).map((b) => h("li", null, h("p", null, inlineCode(b.text), " ", b.url ? ext(b.url, "src-link", "Source ↗") : null))));
     const key = sr.written_at || "x";
     $("#sitrep-actions").replaceChildren(...(sr.actions || []).map((a, i) => {

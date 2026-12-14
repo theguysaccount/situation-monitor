@@ -179,8 +179,12 @@ pipeline (the GitHub sweep) and one memory (its Actions cache). Each run:
 4. sends the maintainer a push notification when something new is critical or on the watchlist
 
 So every fact in a SITREP is already on the public board when it is written, and every
-timestamp comes from GitHub's or the site's clocks, not the Mac's. A SITREP older than
-36 hours is dropped from the site, so stale analysis never lingers.
+timestamp comes from GitHub's or the site's clocks, not the Mac's.
+
+When there is no SITREP from the last 26 hours (the Mac was off, or Claude could not run), the sweep writes a
+plain one itself: the most covered stories, the CISA fixes due in the next three days and the newest critical
+reports, each quoting a headline with its source link. The page labels it "Automatic summary", every sweep
+refreshes it, and the analyst's next SITREP replaces it. So the briefing is never more than about a day old.
 
 ## The archive
 
