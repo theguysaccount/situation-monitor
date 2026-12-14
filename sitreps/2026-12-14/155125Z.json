@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-14T15:51:25Z",
+ "by": "Claude",
+ "headline": "NemesIIS attacks escalate to ransomware and US government servers; Vite fix due today; official Zotero MCP server release hijacked",
+ "bullets": [
+  {
+   "text": "New: NemesIIS attacks (CVE-2026-142748) have escalated to ransomware and AI-driven intrusions at US government servers. Etherscan also says attackers used ASP.NET and IIS flaws to breach some of its servers. The KEV due date was 12-12.",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
+  },
+  {
+   "text": "New: an official Zotero MCP Server release was hijacked to deliver malware for Windows and macOS. The GitHub Advisory Database lists zotero-mcp-server 0.18.1 on PyPI as malicious.",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+  },
+  {
+   "text": "Still active: the critical Vite flaw CVE-2026-140097 was exploited before its CVE was published. It was added to KEV on 12-11 and the federal due date is today, 12-14.",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+  },
+  {
+   "text": "New: the Avant breach exposed identity data on nearly 11 million people.",
+   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/"
+  },
+  {
+   "text": "Update: the Deloitte breach exposed employees' bank account numbers and compensation details.",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/"
+  },
+  {
+   "text": "New: police disrupted over 300 servers and domains used by Akira ransomware.",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+  }
+ ],
+ "actions": [
+  "Patch IIS and .NET for CVE-2026-142748 and CVE-2026-105519, rotate ASP.NET keys, and check exposed servers for compromise.",
+  "Find Vite in your projects and internet-reachable hosts, and fix CVE-2026-140097 today.",
+  "Search Windows and macOS machines for zotero-mcp-server 0.18.1; remove it, treat any hit as compromised and rotate its credentials.",
+  "Finish overdue FortiManager/FortiAnalyzer (CVE-2026-147577) and TeamCity (CVE-2026-136858) patches; both were due 12-13.",
+  "Finish overdue F5 BIG-IP APM, Cisco Secure Email Gateway and Linux kernel (CVE-2026-52910) patches; all were due 12-12.",
+  "Schedule Acronis Backup CVE-2026-87887 by 12-17 and PAN-OS CVE-2026-0342 by 12-24."
+ ]
+}
