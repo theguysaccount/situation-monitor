@@ -1796,6 +1796,61 @@ def load_sitrep(now: datetime) -> dict | None:
             "actions": [clean(a, 200) for a in raw.get("actions", [])[:6] if isinstance(a, str) and a.strip()]}
 
 
+AUTO_SITREP_HOURS = 26  # a day, plus two hours for an analyst run that starts late
+KEV_CATALOG = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+
+
+def analyst_written_at(sr: dict | None) -> str | None:
+    """When the analyst last wrote a briefing. The automatic one doesn't count: it must never look like the
+    analyst's work, or the analyst would skip a briefing that is due."""
+    return sr["written_at"] if sr and not sr.get("auto") else None
+
+
+def auto_sitrep(data: dict, now: datetime) -> dict | None:
+    """A plain briefing made from the board, for days the analyst (a Claude task on the owner's Mac) didn't run.
+    It only arranges what the sources reported: the most covered stories, the CISA fixes due soon, then the
+    newest critical reports, each with its source link."""
+    day_name = lambda d: "today" if d == today else f"{datetime.strptime(d, '%Y-%m-%d'):%b} {int(d[8:])}"  # noqa: E731
+    today, soon = now.date().isoformat(), (now + timedelta(days=3)).date().isoformat()
+    top = [s for s in data["situations"] if s["severity"] in ("critical", "high")][:4]
+    due = sorted((it for it in data["items"] if it["type"] == "kev" and today <= (it["extra"].get("due") or "") <= soon),
+                 key=lambda it: (it["extra"]["due"], not it["extra"].get("ransomware")))
+
+    def affected(it: dict) -> str:
+        vendor, product = it["extra"].get("vendor") or "", it["extra"].get("product") or ""
+        return product if product.lower().startswith(vendor.lower()) else f"{vendor} {product}".strip()
+
+    # A story without a product or company name goes by its headline; don't say that twice.
+    named = {s["id"] for s in top if len(s["name"]) <= 40 and norm(s["name"]) != norm(s["lead"]["title"])}
+    bullets = [{"text": (f"{s['name']}: " if s["id"] in named else "")
+                        + f"\"{clean(s['lead']['title'], 200)}\" ({s['lead']['source']}; "
+                        f"{s['source_count']} outlets in the last 72 hours).", "url": s["lead"]["url"]} for s in top]
+    if due:
+        more = f"; and {len(due) - 4} more" if len(due) > 4 else ""
+        bullets.append({"text": "CISA fix deadlines: " + "; ".join(
+            f"{affected(it)} {it['cves'][0]} ({day_name(it['extra']['due'])})" for it in due[:4]) + more + ".", "url": KEV_CATALOG})
+    covered = {i for s in data["situations"] for i in s["items"]}
+    latest = [it for it in data["items"] if it["severity"] == "critical" and it["type"] not in ("kev", "ransomware")
+              and it["id"] not in covered and hours_since(it["published"], now) <= 48]
+    bullets += [{"text": f"\"{clean(it['title'], 220)}\" ({it['source']}).", "url": it["url"]} for it in latest[:6 - len(bullets)]]
+    if not bullets:
+        return None
+
+    names = [s["name"] for s in top if s["id"] in named][:3]
+    parts = [f"Most covered: {', '.join(names[:-1]) + ' and ' if names[:-1] else ''}{names[-1]}"] if names else []
+    if due:
+        parts.append(f"{len(due)} CISA fix{'es' if len(due) > 1 else ''} due by {day_name(due[-1]['extra']['due'])}")
+    headline = "; ".join(parts) or (top[0]["lead"] if top else latest[0])["title"]
+    actions = [f"Patch {affected(it)} ({it['cves'][0]}) by {day_name(it['extra']['due'])}." if it["extra"]["due"] != today
+               else f"Patch {affected(it)} ({it['cves'][0]}) today." for it in due[:4]]
+    actions += [f"Check your lockfiles for the malicious {'PyPI' if p['ecosystem'] == 'pip' else p['ecosystem']} package {p['name']}."
+                for p in data["packages"] if p.get("in_news")][:1]
+    actions.append("Check whether you run anything named in these reports, and confirm with the vendor's advisory.")
+    return {"written_at": iso(now), "by": "Automatic summary", "auto": True, "headline": clean(headline, 160),
+            "bullets": [{"text": clean(b["text"], 360), "url": b["url"] if str(b["url"]).startswith("https://") else ""}
+                        for b in bullets], "actions": [clean(a, 200) for a in actions]}
+
+
 def load_prompt_parts() -> dict:
     text = (ROOT / "MASTER_PROMPT.md").read_text(encoding="utf-8")
     parts, current = {}, None
@@ -1820,7 +1875,7 @@ def make_brief(data: dict, now: datetime) -> str:
         lines.append(f"Over time: the last 7 days scored {hs['ratio']}x the 90-day average on the archive-based situation score "
                      "(exploited vulnerabilities, ransomware claims, breach dumps, Hacker News security stories).")
     sr = data.get("sitrep")
-    if sr:
+    if sr and not sr.get("auto"):  # the automatic one only repeats what follows
         lines += ["", f"Analyst summary ({sr['written_at']}): {sr['headline']}"]
         lines += [f"- {b['text']}" + (f" ({b['url']})" if b.get("url") else "") for b in sr["bullets"]]
     if data["situations"]:
@@ -1890,6 +1945,11 @@ def build(items: list[dict], packages: list[dict], status: list[dict], cfg: dict
         "sources": status,
     }
     data.update(build_stats(items, packages, status, now, data["first_sweep_at"]))
+    if not data["sitrep"] or hours_since(data["sitrep"]["written_at"], now) > AUTO_SITREP_HOURS:
+        try:
+            data["sitrep"] = auto_sitrep(data, now) or data["sitrep"]
+        except Exception as e:  # noqa: BLE001 — the board must still publish
+            print(f"warning: no automatic briefing: {type(e).__name__}: {e}", file=sys.stderr)
     hist = load_json(STATE / "history.json", {})
     if meta.get("record_reading"):  # sweeps record the live level; rebuilds don't
         hist.setdefault("sitcon", []).append([iso(now), level["value"], level["heat"]])
@@ -2514,7 +2574,8 @@ class StaticPage:
             stale = " · may be out of date" if hours_since(sr["written_at"], self.now) > 12 else ""
             out["sitrep"] = (None, {"hidden": None})
             out["sitrep-head"] = e(sr["headline"])
-            out["sitrep-meta"] = e(f'Written by {sr.get("by") or "Claude"} · {self.day(sr["written_at"])} {self.utc(sr["written_at"])}{stale}')
+            by = sr["by"] if sr.get("auto") else f'Written by {sr.get("by") or "Claude"}'
+            out["sitrep-meta"] = e(f'{by} · {self.day(sr["written_at"])} {self.utc(sr["written_at"])}{stale}')
             out["sitrep-points"] = "".join(
                 f'<li><p>{self.code(b["text"])} {self.link(b.get("url"), "src-link", "Source ↗") if b.get("url") else ""}</p></li>'
                 for b in sr.get("bullets") or [])
@@ -2748,7 +2809,7 @@ def changes_doc(data: dict) -> dict:
     stats = data.get("stats") or {}
     return {"schema": 1, "generated_at": data["generated_at"], "first_sweep_at": data.get("first_sweep_at"),
             "level": {k: lv.get(k) for k in ("value", "name", "changed_from", "since", "pending", "heat", "reason")},
-            "sitrep_written_at": sr["written_at"] if sr else None,
+            "sitrep_written_at": analyst_written_at(sr),
             "sources_ok": stats.get("sources_ok"), "sources_total": stats.get("sources_total"),
             "items": rows[:400]}
 
@@ -2826,7 +2887,7 @@ def run_from_site(cfg: dict, wait: float = 0, sleep=time.sleep) -> dict:
     apply_sitrep(now)
 
     local = (load_json(STATE / "sitrep.json", None) or {}).get("written_at")
-    written = [w for w in ((data.get("sitrep") or {}).get("written_at"), local) if w]
+    written = [w for w in (analyst_written_at(data.get("sitrep")), local) if w]
     alerts = pick_alerts(new, cfg)
     return {
         "ok": True, "mode": "from-site", "now": iso(now), "clock": clock_note(),
@@ -3095,7 +3156,7 @@ def summary(result: dict) -> dict:
         "alert_items": [dict(summary_row(it), watch=it.get("watch", [])) for it in result["alerts"][:10]],
         "top_new": [summary_row(it) for it in new if it["severity"] in ("critical", "high")][:15],
         "situations": [{"name": s["name"], "outlets": s["source_count"], "severity": s["severity"]} for s in data["situations"][:6]],
-        "sitrep_written_at": sr["written_at"] if sr else None,
+        "sitrep_written_at": analyst_written_at(sr),
         "files": {"live_store_doc": str(DATA / "live.json"), "situation": str(DATA / "situation.json")},
     }
 

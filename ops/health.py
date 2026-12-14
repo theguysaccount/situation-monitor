@@ -142,7 +142,9 @@ def check(heal: bool) -> int:
                 c.ok("data/more.json", f"{len(rest.get('items') or [])} more items")
 
         sitrep = data.get("sitrep")
-        if sitrep and sitrep.get("written_at"):
+        if sitrep and sitrep.get("auto"):
+            c.warn("analyst SITREP", "none for over a day; the sweep's automatic summary is showing (is the Mac's daily task running?)")
+        elif sitrep and sitrep.get("written_at"):
             c.ok("analyst SITREP", f"written {hours_ago(sitrep['written_at'], server_now):.0f} h ago")
         else:  # optional: written by a Claude scheduled task on the owner's Mac
             c.warn("analyst SITREP", f"none from the last {SITREP_WARN_HOURS} h; the board runs without it")

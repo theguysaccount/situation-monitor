@@ -36,10 +36,10 @@ concurrency:
 jobs:
   sweep:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -96,8 +96,43 @@ jobs:
           path: site
           include-hidden-files: true
 
+      # Pages turns down about one deploy in ten for a minute or so: it can't find the artifact uploaded seconds
+      # ago, calls an earlier deploy still in progress, or drops the connection. So wait and try again, the last
+      # time with a fresh upload (under its own name; a run can't reuse one). The run fails only if all three do.
       - id: deploy
+        continue-on-error: true
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          timeout: 240000
+
+      - name: Wait before the second try
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          timeout: 240000
+
+      - name: Wait before the last try
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 300  # a stuck deployment blocked others for over four minutes on Dec 13, 2026
+
+      - if: steps.deploy2.outcome == 'failure'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          name: github-pages-retry
+          path: site
+          include-hidden-files: true
+
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          artifact_name: github-pages-retry
+          timeout: 240000
 
       # The archive job below writes the data branch; this job keeps read-only repository access.
       - name: Hand the sweep's memory to the archive job
