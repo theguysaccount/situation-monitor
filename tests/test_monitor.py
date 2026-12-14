@@ -261,6 +261,16 @@ class Situations(unittest.TestCase):
             for i in s["items"]:
                 self.assertFalse(m.is_bridge(by[i]["title"]), f"{s['name']} holds the roundup {by[i]['title']!r}")
 
+    def test_sharing_the_word_financial_is_not_a_story(self):
+        # Dec 14, 2026: two unrelated companies and a general article showed as one "Financial" story.
+        items = [{"id": str(n), "type": "news", "severity": sev, "title": title, "source": f"Source {n}", "url": f"https://example.com/{n}",
+                  "cves": [], "extra": {}, "tags": [], "summary": "", "published": "2026-12-13T00:00:00Z"} for n, (sev, title) in enumerate((
+                      ("high", "Prudential Financial restores some account access after suspected cyber incident"),
+                      ("medium", "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days"),
+                      ("medium", "Mobile Apps Are on the Front Line of Financial Cybercrime")))]
+        ctx = {"now": m.parse_iso("2026-12-14T00:00:00Z"), "vocab": {"financial"}}
+        self.assertEqual(m.find_situations(items, ctx), [])
+
     def test_november_10(self):
         by, found = self.board("2026-11-10")
         self.check_common(by, found)
@@ -694,36 +704,45 @@ class AutoSitrep(unittest.TestCase):
         def lead(title):
             return {"title": title, "url": "https://example.com/" + title[:4], "source": "Example", "published": "2026-12-09T01:00:00Z"}
 
-        def kev(cve, due, ransomware=False, product="IIS"):
-            return {"id": cve, "type": "kev", "severity": "high", "title": cve, "url": "https://nvd.nist.gov/" + cve, "source": "CISA KEV",
-                    "published": "2026-12-08T00:00:00Z", "cves": [cve], "extra": {"vendor": "Microsoft", "product": product, "due": due, "ransomware": ransomware}}
         return {"situations": [
-            {"id": "a", "name": "NemesIIS", "severity": "critical", "source_count": 6, "items": ["n1"], "lead": lead("NemesIIS spreads")},
-            {"id": "b", "name": "GitHub confirms customer data stolen in May", "severity": "high", "source_count": 4, "items": ["n2"],
-             "lead": lead("GitHub confirms customer data stolen in May")}],
-            "items": [kev("CVE-2026-1", "2026-12-11"), kev("CVE-2026-2", "2026-12-09", product="Microsoft Exchange"),
-                      kev("CVE-2026-3", "2026-12-30"), kev("CVE-2026-4", "2026-12-08")]
-            + [{"id": i, "type": "news", "severity": "critical", "title": t, "url": u, "source": "Example", "cves": [], "extra": {},
-                "published": "2026-12-09T02:00:00Z"} for i, t, u in (("n1", "Already in a story", "https://example.com/n1"),
-                                                                     ("n3", "Fresh zero-day", "javascript:alert(1)"))],
+            {"id": "a", "name": "Financial", "severity": "critical", "source_count": 6, "items": ["n1"], "lead": lead("NemesIIS spreads")},
+            {"id": "b", "name": "GitHub", "severity": "high", "source_count": 4, "items": ["n2"], "lead": lead("GitHub data stolen")}],
+            "items": [{"id": i, "type": "news", "severity": "critical", "title": t, "url": u, "source": "Example", "cves": [], "extra": {},
+                       "published": "2026-12-09T02:00:00Z"} for i, t, u in (("n1", "Already in a story", "https://example.com/n1"),
+                                                                            ("n3", "Fresh zero-day", "javascript:alert(1)"))],
             "packages": [{"ecosystem": "pip", "name": "evilpkg", "in_news": True}]}
 
+    DUE = [["2026-12-11", "CVE-2026-1", "Microsoft", "IIS", 0], ["2026-12-09", "CVE-2026-2", "Microsoft", "Microsoft Exchange", 0],
+           ["2026-12-30", "CVE-2026-3", "Vite", "Vite", 0], ["2026-12-08", "CVE-2026-4", "Vite", "Vite", 0]]
+
     def test_it_says_only_what_the_board_says(self):
-        sr = m.auto_sitrep(self.data(), self.NOW)
+        sr = m.auto_sitrep(self.data(), self.DUE, self.NOW)
         self.assertEqual((sr["auto"], sr["by"], sr["written_at"]), (True, "Automatic summary", "2026-12-09T12:00:00Z"))
-        self.assertEqual(sr["headline"], "Most covered: NemesIIS; 2 CISA fixes due by Dec 11")
+        self.assertEqual(sr["headline"], "NemesIIS spreads; 2 CISA fixes due by Dec 11")
         self.assertEqual([b["text"] for b in sr["bullets"]], [
-            'NemesIIS: "NemesIIS spreads" (Example; 6 outlets in the last 72 hours).',
-            '"GitHub confirms customer data stolen in May" (Example; 4 outlets in the last 72 hours).',
+            '"NemesIIS spreads" (Example; 6 outlets in the last 72 hours).',
+            '"GitHub data stolen" (Example; 4 outlets in the last 72 hours).',
             "CISA fix deadlines: Microsoft Exchange CVE-2026-2 (today); Microsoft IIS CVE-2026-1 (Dec 11).",
             '"Fresh zero-day" (Example).'])
         self.assertEqual(sr["bullets"][-1]["url"], "")  # only https links
         self.assertEqual(sr["actions"][:3], ["Patch Microsoft Exchange (CVE-2026-2) today.", "Patch Microsoft IIS (CVE-2026-1) by Dec 11.",
                                              "Check your lockfiles for the malicious PyPI package evilpkg."])
-        self.assertIsNone(m.auto_sitrep({"situations": [], "items": [], "packages": []}, self.NOW))
+        nothing = {"situations": [], "items": [], "packages": []}
+        self.assertIsNone(m.auto_sitrep(nothing, [], self.NOW))
+        self.assertEqual(m.auto_sitrep(nothing, self.DUE[:1], self.NOW)["headline"], "1 CISA fix due by Dec 11")
+
+    def test_deadlines_outlast_the_board_window(self):
+        import tempfile
+        from unittest import mock
+        rows = [("2026-11-18", "CVE-2026-5", "TYPO3", "TYPO3 CMS", "n", "2026-12-09", 1), ("2026-11-01", "CVE-2026-6", "Old", "Old", "n", "2026-12-08", 0)]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(m, "STATE", Path(tmp)), \
+                mock.patch.object(m, "fetch_claims_month", lambda month: None):
+            (Path(tmp) / "history.json").write_text("{}")
+            m.update_history({"kev_all": rows}, [], self.NOW, [])
+            self.assertEqual(json.loads((Path(tmp) / "history.json").read_text())["kev_due"], [["2026-12-09", "CVE-2026-5", "TYPO3", "TYPO3 CMS", 1]])
 
     def test_it_never_counts_as_the_analysts(self):
-        sr = m.auto_sitrep(self.data(), self.NOW)
+        sr = m.auto_sitrep(self.data(), self.DUE, self.NOW)
         self.assertIsNone(m.analyst_written_at(sr))
         self.assertIsNone(m.analyst_written_at(None))
         self.assertEqual(m.analyst_written_at({"written_at": "x", "by": "Claude"}), "x")
