@@ -1,0 +1,647 @@
+{
+ "schema": 1,
+ "date": "2026-12-13",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-13T01:36:40Z",
+    1,
+    454.4
+   ],
+   [
+    "2026-12-13T06:59:14Z",
+    1,
+    459.4
+   ],
+   [
+    "2026-12-13T15:02:08Z",
+    1,
+    477.8
+   ],
+   [
+    "2026-12-13T18:18:35Z",
+    2,
+    523.0
+   ],
+   [
+    "2026-12-13T18:29:53Z",
+    2,
+    523.0
+   ],
+   [
+    "2026-12-13T22:59:57Z",
+    2,
+    523.6
+   ]
+  ],
+  "hours_at_level": {
+   "1": 3,
+   "2": 3
+  },
+  "highest": 1,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 93,
+  "by_severity": {
+   "medium": 71,
+   "high": 20,
+   "low": 2
+  },
+  "by_type": {
+   "ransomware": 39,
+   "news": 8,
+   "breach": 46
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 8,
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-145705"
+   ],
+   "lead": {
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "source": "Dark Reading",
+    "published": "2026-12-11T18:26:41Z"
+   }
+  },
+  {
+   "name": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-11T13:32:50Z"
+   }
+  },
+  {
+   "name": "Vite",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "source": "The Hacker News",
+    "published": "2026-12-11T16:41:37Z"
+   }
+  },
+  {
+   "name": "HashiCorp",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T10:53:27Z"
+   }
+  },
+  {
+   "name": "Financial",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Prudential Financial restores some account access after suspected cyber incident",
+    "url": "https://dysruptionhub.com/prudential-financial-insurance-retirement-account-outage/",
+    "source": "ransomware.live disclosures",
+    "published": "2026-12-13T00:00:00Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
+   "published": "2026-12-13T18:07:23Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "published": "2026-12-13T06:14:43Z",
+   "first_seen": "2026-12-13T06:59:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "EVE Online data breach exposes players’ real-world identities",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+   "published": "2026-12-13T02:27:54Z",
+   "first_seen": "2026-12-13T06:59:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tbsnews.net/world/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-1631121",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Huntington Bancshares Recently Became Aware Of A Report Of A Cyber Incident Targeting The Bank- Spokesperson",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M15P:0-huntington-bancshares-recently-became-aware-of-a-report-of-a-cyber-incident-targeting-the-bank-spokesperson/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Vestiaire Collective declares cyber-incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack closes Indiana’s Jennings County schools for two days",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/jennings-county-school-corporation-indiana-cyberattack/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Granicus cybersecurity incident disrupted access to local meeting records",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/granicus-meeting-records-cyber-outage/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Nazara Technologies Cyber Incident: EY Investigates Potential Exposure Of Kiddopia Customer Data",
+   "source": "ransomware.live disclosures",
+   "url": "https://sahyadristartups.com/news/nazara-technologies-cyber-incident-kiddopia-data/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber attack on Illinois vendor could delays paychecks for 7,500 workers",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.thecentersquare.com/illinois/article_14222203-903f-4652-9ec5-85ddf91b42f7.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Suspected cyber incident disrupts Worthington City Schools’ internet in Ohio",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/worthington-city-schools-ohio-network-disruption/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Puerto Rico isolates government servers after cyberattack attempt",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/puerto-rico-government-servers-cyberattack-attempt/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Prudential Financial restores some account access after suspected cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/prudential-financial-insurance-retirement-account-outage/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "RSUD Giri Asih Diduga Diserang Ransomware, Dinkes Badung Pastikan Sistem Kembali Normal",
+   "source": "ransomware.live disclosures",
+   "url": "https://balitribune.co.id/content/rsud-giri-asih-diduga-diserang-ransomware-dinkes-badung-pastikan-sistem-kembali-normal",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "HM Hospitales sufre un incidente de ciberseguridad y pide a sus pacientes \"extremar las precauciones\"",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261212/hm-hospitales-sufre-incidente-ciberseguridad-pide-pacientes-extremar-precauciones/1003744492329_0.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber Attack on Some Salzburg Ski Companies - PlanetSKI",
+   "source": "ransomware.live disclosures",
+   "url": "https://planetski.eu/2026/12/12/cyber-attack-on-some-salzburg-ski-companies/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "eDOC Innovations cyber incident disrupts credit union check deposits",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/edoc-innovations-cyber-incident-credit-union-services/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tbsnews.net/world/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-1631121",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Польща розслідує кібератаку на ключовий державний портал для бізнесу • Медіа•Хаб",
+   "source": "ransomware.live disclosures",
+   "url": "https://news.hab.media/262137-poljshcha_rozsliduje_kiberataku_na_kljuchovij_derzhavnij_portal_dlja_biznesu",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Kibernetski napad v Pragi ustavil plačljive parkirne cone",
+   "source": "ransomware.live disclosures",
+   "url": "https://tv3m.si/article/kibernetski-napad-v-pragi-ustavil-placljive-parkirne-cone",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "9 bang tại Mỹ gián đoạn sàn bảo hiểm y tế, nghi bị tấn công mạng",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.digitaltoday.co.kr/vn/view/138476/us-health-insurance-marketplaces-in-9-states-down-suspected-cyberattack",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ultramar confirma ataque cibernético y reporta retrasos en la operación de sus ferris",
+   "source": "ransomware.live disclosures",
+   "url": "https://drvnoticias.com/ultramar-confirma-ataque-cibernetico-y-reporta-retrasos-en-la-operacion-de-sus-ferris/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "サントリーにサイバー攻撃 出荷停止 きょう再開 | 沖縄タイムス＋プラス",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.okinawatimes.co.jp/articles/-/1986905",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Kibertámadás miatt állhatott le Magyarország egyik legnagyobb biztosítója",
+   "source": "ransomware.live disclosures",
+   "url": "https://10perc.hu/hir/belfold/2026/12/11/kibertamadas-miatt-allhatott-le-magyarorszag-egyik-legnagyobb-biztositoja",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "KI-Cyberangriff auch auf Südtiroler IT-Dienste",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/cyberangriff-auf-sudtiroler-it-dienste-0df2d5c0-fea5-40ac-a805-add050a286b4.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Ataque cibernético contra Prodepa causa instabilidade em sistemas do governo do Pará - ZÉ DUDU",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.zedudu.com.br/ataque-cibernetico-contra-prodepa-causa-instabilidade-em-sistemas-do-governo-do-para/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "اختراق بيانات شركة Avant يكشف المعلومات المالية لنحو 11 مليون شخص في هجوم ابتزاز",
+   "source": "ransomware.live disclosures",
+   "url": "https://ceoeconomy.com/ar/article/avant-data-breach-exposes-financial-data-of-nearly-11-million-people-i",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Kontist: Unbekannte erlangen Zugriff auf Kundenkonten",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Huntington Bancshares Recently Became Aware Of A Report Of A Cyber Incident Targeting The Bank- Spokesperson",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M15P:0-huntington-bancshares-recently-became-aware-of-a-report-of-a-cyber-incident-targeting-the-bank-spokesperson/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Sistemas da Fazenda de Feira de Santana voltam a funcionar após ataque cibernético - De Olho na Cidade",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.deolhonacidade.net/sistemas-da-fazenda-de-feira-de-santana-voltam-a-funcionar-apos-ataque-cibernetico",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T15:02:08Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Sorry, you have been blocked",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.independent.ie/business/trinity-college-dublin-hit-by-cyber-attack/a/166075355.html",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Hekerji napadli Univerzo na Primorskem: Ukradli uporabniška imena in gesla, ogroženi bi lahko bili tudi osebni podatki - Telegraf",
+   "source": "ransomware.live disclosures",
+   "url": "https://telegraf.si/hekerji-napadli-univerzo-na-primorskem-ukradli-uporabniska-imena-in-gesla-ogrozeni-bi-lahko-bili-tudi-osebni-podatki/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Vestiaire Collective declares cyber-incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Gumtree confirma ciberataque: copiaron correos, teléfonos y contraseñas de usuarios",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.infobae.com/tecno/2026/12/11/gumtree-confirma-ciberataque-copiaron-correos-telefonos-y-contrasenas-de-usuarios/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyber threat forces Alamogordo, New Mexico, to limit City Hall services",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/alamogordo-new-mexico-city-hall-cyber-incident/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack closes Indiana’s Jennings County schools for two days",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/jennings-county-school-corporation-indiana-cyberattack/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Granicus cybersecurity incident disrupted access to local meeting records",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/granicus-meeting-records-cyber-outage/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Orange Moldova, ținta unui atac cibernetic. Datele a circa 12 000 de clienți, vizate de hackeri - ipn.md",
+   "source": "ransomware.live disclosures",
+   "url": "https://ipn.md/orange-moldova-tinta-unui-atac-cibernetic-datele-a-circa-12-000-de-clienti-vizate-de-hackeri/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Nazara Technologies Cyber Incident: EY Investigates Potential Exposure Of Kiddopia Customer Data",
+   "source": "ransomware.live disclosures",
+   "url": "https://sahyadristartups.com/news/nazara-technologies-cyber-incident-kiddopia-data/",
+   "published": "2026-12-13T00:00:00Z",
+   "first_seen": "2026-12-13T18:18:35Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 41,
+  "groups": [
+   [
+    "Gorgona",
+    8
+   ],
+   [
+    "qilin",
+    5
+   ],
+   [
+    "ven0m",
+    4
+   ],
+   [
+    "pear",
+    4
+   ],
+   [
+    "play",
+    3
+   ],
+   [
+    "Shard",
+    2
+   ],
+   [
+    "scarlettgroup",
+    2
+   ],
+   [
+    "inception",
+    2
+   ],
+   [
+    "Whitearmor",
+    1
+   ],
+   [
+    "inc ransom",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-13",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 41,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "",
+  "top_url": ""
+ },
+ "sitreps": [
+  "sitreps/2026-12-13/182054Z.json"
+ ]
+}

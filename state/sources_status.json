@@ -8,8 +8,8 @@
   "ok": true,
   "count": 15,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 89
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 167
  },
  {
   "id": "thehackernews",
@@ -20,8 +20,8 @@
   "ok": true,
   "count": 50,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 483
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 217
  },
  {
   "id": "therecord",
@@ -32,8 +32,8 @@
   "ok": true,
   "count": 5,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 152
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 157
  },
  {
   "id": "krebs",
@@ -44,8 +44,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 105
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 79
  },
  {
   "id": "databreaches",
@@ -56,8 +56,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 93
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 115
  },
  {
   "id": "securityweek",
@@ -68,8 +68,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 100
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 136
  },
  {
   "id": "darkreading",
@@ -80,8 +80,8 @@
   "ok": true,
   "count": 50,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 485
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 512
  },
  {
   "id": "theregister",
@@ -92,8 +92,8 @@
   "ok": true,
   "count": 50,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 701
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 1513
  },
  {
   "id": "cyberscoop",
@@ -104,8 +104,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 144
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 81
  },
  {
   "id": "techcrunch",
@@ -116,8 +116,8 @@
   "ok": true,
   "count": 20,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 73
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 72
  },
  {
   "id": "helpnetsecurity",
@@ -128,8 +128,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 151
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 55
  },
  {
   "id": "cybersecuritydive",
@@ -140,8 +140,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 85
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 116
  },
  {
   "id": "wired",
@@ -152,8 +152,8 @@
   "ok": true,
   "count": 20,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 121
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 77
  },
  {
   "id": "sans-isc",
@@ -164,8 +164,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 302
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 307
  },
  {
   "id": "cisa-advisories",
@@ -176,8 +176,8 @@
   "ok": true,
   "count": 30,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 108
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 290
  },
  {
   "id": "ncsc-uk",
@@ -188,8 +188,8 @@
   "ok": true,
   "count": 20,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 107
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 110
  },
  {
   "id": "microsoft-security",
@@ -200,8 +200,8 @@
   "ok": true,
   "count": 10,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 431
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 272
  },
  {
   "id": "cisa-kev",
@@ -210,10 +210,10 @@
   "type": "kev",
   "home": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ok": true,
-  "count": 18,
+  "count": 16,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 270
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 326
  },
  {
   "id": "ransomware-live",
@@ -224,8 +224,8 @@
   "ok": true,
   "count": 100,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 1037
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 1060
  },
  {
   "id": "ransomlook",
@@ -236,8 +236,8 @@
   "ok": true,
   "count": 100,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 1042
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 1074
  },
  {
   "id": "ransomware-live-press",
@@ -248,8 +248,8 @@
   "ok": true,
   "count": 100,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 1039
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 999
  },
  {
   "id": "hibp",
@@ -258,10 +258,10 @@
   "type": "breach",
   "home": "https://haveibeenpwned.com",
   "ok": true,
-  "count": 7,
+  "count": 6,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 208
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 252
  },
  {
   "id": "github-malware",
@@ -270,10 +270,10 @@
   "type": "supply-chain",
   "home": "https://github.com/advisories?query=type%3Amalware",
   "ok": true,
-  "count": 179,
+  "count": 176,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 348
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 727
  },
  {
   "id": "github-critical",
@@ -284,8 +284,8 @@
   "ok": true,
   "count": 50,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 749
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 1081
  },
  {
   "id": "hackernews",
@@ -294,9 +294,9 @@
   "type": "community",
   "home": "https://news.ycombinator.com",
   "ok": true,
-  "count": 14,
+  "count": 13,
   "error": null,
-  "fetched_at": "2026-12-13T01:36:40Z",
-  "ms": 2583
+  "fetched_at": "2026-12-14T05:32:28Z",
+  "ms": 2306
  }
 ]

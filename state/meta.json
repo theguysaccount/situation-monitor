@@ -2873,11 +2873,11 @@
   "CVE-2026-97229"
  ],
  "level": {
-  "value": 1,
-  "since": "2026-12-11T15:33:22Z",
+  "value": 2,
+  "since": "2026-12-13T18:18:35Z",
   "pending": null
  },
- "last_sweep_at": "2026-12-13T01:36:40Z",
+ "last_sweep_at": "2026-12-14T05:32:28Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"
