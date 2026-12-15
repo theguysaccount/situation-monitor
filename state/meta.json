@@ -2875,9 +2875,9 @@
  "level": {
   "value": 2,
   "since": "2026-12-13T18:18:35Z",
-  "pending": null
+  "pending": 3
  },
- "last_sweep_at": "2026-12-14T05:32:28Z",
+ "last_sweep_at": "2026-12-15T08:50:14Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"

@@ -1,0 +1,511 @@
+{
+ "schema": 1,
+ "date": "2026-12-14",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-14T05:32:28Z",
+    2,
+    474.2
+   ],
+   [
+    "2026-12-14T05:35:35Z",
+    2,
+    474.2
+   ],
+   [
+    "2026-12-14T05:40:46Z",
+    2,
+    474.2
+   ],
+   [
+    "2026-12-14T10:54:45Z",
+    2,
+    441.0
+   ],
+   [
+    "2026-12-14T15:50:50Z",
+    2,
+    457.1
+   ],
+   [
+    "2026-12-14T15:51:59Z",
+    2,
+    459.6
+   ],
+   [
+    "2026-12-14T23:31:48Z",
+    2,
+    451.0
+   ]
+  ],
+  "hours_at_level": {
+   "2": 7
+  },
+  "highest": 2,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 168,
+  "by_severity": {
+   "low": 20,
+   "medium": 101,
+   "high": 44,
+   "critical": 3
+  },
+  "by_type": {
+   "news": 83,
+   "ransomware": 72,
+   "community": 2,
+   "advisory": 2,
+   "vuln": 2,
+   "breach": 7
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "high",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+    "source": "Dark Reading",
+    "published": "2026-12-14T22:32:08Z"
+   }
+  },
+  {
+   "name": "Akira",
+   "severity": "high",
+   "outlets": 7,
+   "reports": 7,
+   "cves": [],
+   "lead": {
+    "title": "Akira ransomware group disrupted in global sweeping crackdown",
+    "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-14T23:54:00Z"
+   }
+  },
+  {
+   "name": "Energy",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
+    "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-14T15:08:05Z"
+   }
+  },
+  {
+   "name": "EVE",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+    "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+    "source": "Help Net Security",
+    "published": "2026-12-14T12:24:22Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "published": "2026-12-14T13:30:05Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": [
+    "CVE-2026-140097"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "published": "2026-12-14T10:03:00Z",
+   "first_seen": "2026-12-14T10:54:45Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "published": "2026-12-14T07:57:25Z",
+   "first_seen": "2026-12-14T10:54:45Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "published": "2026-12-14T22:32:08Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "published": "2026-12-14T21:56:54Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+   "source": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+   "published": "2026-12-14T21:15:00Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "published": "2026-12-14T20:59:49Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "published": "2026-12-14T19:32:22Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "advisory",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "source": "Microsoft Security Blog",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "published": "2026-12-14T18:45:07Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "published": "2026-12-14T17:49:03Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/",
+   "published": "2026-12-14T17:35:50Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "source": "The Record",
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "published": "2026-12-14T17:09:00Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "published": "2026-12-14T17:01:55Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "published": "2026-12-14T16:38:52Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+   "published": "2026-12-14T16:34:00Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "published": "2026-12-14T15:33:19Z",
+   "first_seen": "2026-12-14T15:51:59Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Principal Financial cyberattack aftermath drags into second week",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
+   "published": "2026-12-14T15:13:15Z",
+   "first_seen": "2026-12-14T23:31:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+   "published": "2026-12-14T15:08:05Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+   "published": "2026-12-14T14:51:36Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "source": "The Record",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "published": "2026-12-14T14:45:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/",
+   "published": "2026-12-14T14:44:32Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Avant breach exposes identity data on nearly 11 million people",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
+   "published": "2026-12-14T14:37:11Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "source": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "published": "2026-12-14T14:31:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "published": "2026-12-14T14:20:20Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+   "published": "2026-12-14T14:12:50Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Atlas Copco pulls internet-facing apps offline amid ongoing cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T10:54:45Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "온라인팜, 외부 사이버 공격으로 고객 개인정보 유출 - 팜뉴스",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.pharmnews.com/news/articleView.html?idxno=308925",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T10:54:45Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "\"On n'est pourtant pas dans un secteur sensible\" : comment une entreprise gersoise a subi une cyberattaque massive et sophistiquée",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ladepeche.fr/2026/12/13/on-nest-pourtant-pas-dans-un-secteur-sensible-comment-une-entreprise-gersoise-a-subi-une-cyberattaque-massive-et-sophistiquee-13696340.php",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Mississippi Transportation Department Investigates Possible Data Breach After Cyber Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://wisevoter.com/world/us/ms/2026/12/13/mississippi-dot-investigates-possible-data-breach",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "‘본죽’ 운영사 본그룹, 랜섬웨어 공격…일부 매장 주문 차질",
+   "source": "ransomware.live disclosures",
+   "url": "http://heraldk.com/article/2026121321520286767",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "證期權",
+   "source": "ransomware.live disclosures",
+   "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2458090002&PU=0010",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "제주도시가스 ‘랜섬웨어’ 추정 접근 확인 - 제주매일",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407735",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-14T15:50:50Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 75,
+  "groups": [
+   [
+    "2027 Dataleaks",
+    13
+   ],
+   [
+    "gargona",
+    10
+   ],
+   [
+    "metaencryptor",
+    6
+   ],
+   [
+    "akira",
+    6
+   ],
+   [
+    "ven0m",
+    5
+   ],
+   [
+    "Gorgona",
+    4
+   ],
+   [
+    "qilin",
+    3
+   ],
+   [
+    "osiris",
+    3
+   ],
+   [
+    "nightspire",
+    3
+   ],
+   [
+    "iah647",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-14",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 1.2,
+  "kev": 0,
+  "claims": 75,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "I got hacked and now treat local security with more care",
+  "top_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+ },
+ "sitreps": [
+  "sitreps/2026-12-14/155125Z.json"
+ ]
+}
