@@ -1,39 +1,39 @@
 {
- "written_at": "2026-12-14T15:51:25Z",
+ "written_at": "2026-12-16T15:31:36Z",
  "by": "Claude",
- "headline": "NemesIIS attacks escalate to ransomware and US government servers; Vite fix due today; official Zotero MCP server release hijacked",
+ "headline": "NemesIIS worm breaches Trend Micro; VMware vCenter and SAP NetWeaver flaws exploited; attack wave hits US insurers",
  "bullets": [
   {
-   "text": "New: NemesIIS attacks (CVE-2026-142748) have escalated to ransomware and AI-driven intrusions at US government servers. Etherscan also says attackers used ASP.NET and IIS flaws to breach some of its servers. The KEV due date was 12-12.",
-   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/"
+   "text": "New: Microsoft confirms a self-spreading worm is exploiting the NemesIIS flaw (CVE-2026-142748) and hunting for vulnerable IIS servers. Trend Micro was breached through it. KEV lists known ransomware use; the federal due date was 12-12.",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
   },
   {
-   "text": "New: an official Zotero MCP Server release was hijacked to deliver malware for Windows and macOS. The GitHub Advisory Database lists zotero-mcp-server 0.18.1 on PyPI as malicious.",
-   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+   "text": "New: CISA says ransomware gangs are now exploiting the VMware vCenter Server auth bypass CVE-2026-123903. It was added to KEV on 12-15 with a federal due date of 12-18.",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
   },
   {
-   "text": "Still active: the critical Vite flaw CVE-2026-140097 was exploited before its CVE was published. It was added to KEV on 12-11 and the federal due date is today, 12-14.",
-   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+   "text": "New: a CVSS 10.0 SAP NetWeaver SAML flaw, CVE-2026-120017, is being exploited to gain super user access and target privileged accounts.",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/"
   },
   {
-   "text": "New: the Avant breach exposed identity data on nearly 11 million people.",
-   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/"
+   "text": "New: CISA urges immediate patching of an ONLYOFFICE Workspace flaw (CVE-2026-142119) exploited as a zero-day. It was added to KEV on 12-15 with a federal due date of 12-18.",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
   },
   {
-   "text": "Update: the Deloitte breach exposed employees' bank account numbers and compensation details.",
-   "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/"
+   "text": "Supply chain: Mailbird found malware in its official downloads and is telling Windows users to reinstall the OS.",
+   "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
   },
   {
-   "text": "New: police disrupted over 300 servers and domains used by Akira ransomware.",
-   "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+   "text": "Breaches: a cyberattack wave hit US insurers, with MetLife, Athene and Allstate disclosing incidents.",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
   }
  ],
  "actions": [
-  "Patch IIS and .NET for CVE-2026-142748 and CVE-2026-105519, rotate ASP.NET keys, and check exposed servers for compromise.",
-  "Find Vite in your projects and internet-reachable hosts, and fix CVE-2026-140097 today.",
-  "Search Windows and macOS machines for zotero-mcp-server 0.18.1; remove it, treat any hit as compromised and rotate its credentials.",
-  "Finish overdue FortiManager/FortiAnalyzer (CVE-2026-147577) and TeamCity (CVE-2026-136858) patches; both were due 12-13.",
-  "Finish overdue F5 BIG-IP APM, Cisco Secure Email Gateway and Linux kernel (CVE-2026-52910) patches; all were due 12-12.",
-  "Schedule Acronis Backup CVE-2026-87887 by 12-17 and PAN-OS CVE-2026-0342 by 12-24."
+  "Patch IIS and .NET for CVE-2026-142748 now (due 12-12) and check internet-facing IIS servers for worm activity.",
+  "Patch VMware vCenter (CVE-2026-123903) and ONLYOFFICE Workspace (CVE-2026-142119) by 12-18; limit vCenter exposure until done.",
+  "Patch SAP NetWeaver for CVE-2026-120017 and review privileged SAP accounts for unexpected changes.",
+  "If Mailbird was installed from its official downloads recently, treat the Windows machine as compromised and follow the vendor's reinstall advice.",
+  "Patch Acronis Backup CVE-2026-87887 by 12-17 and the recently patched FortiWeb flaw CVE-2026-142383, now under attack.",
+  "Finish overdue Vite CVE-2026-140097, TeamCity and FortiManager patches; search for zotero-mcp-server 0.18.1."
  ]
 }
