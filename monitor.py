@@ -2049,6 +2049,7 @@ def page_head(data: dict, cfg: dict) -> str:
             f"<title>{e(PAGE_TITLE)}</title>", f'<meta name="description" content="{e(META_DESCRIPTION)}">',
             '<meta name="theme-color" content="#0a2552">', '<link rel="icon" type="image/png" href="favicon.png">',
             '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
+            '<link rel="alternate" type="text/plain" title="LLMs Guide" href="llms.txt">',
             '<link rel="alternate" type="application/rss+xml" title="The Situation Monitor: critical and high reports" href="data/feed.xml">']
     verification = (os.environ.get("SM_GOOGLE_VERIFICATION") or cfg.get("google_site_verification") or "").strip()
     if verification:
@@ -2171,10 +2172,51 @@ def offer_catalog_ld(site_url: str) -> dict:
     }
 
 
+_AI_CRAWLERS = (
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-Web",
+    "PerplexityBot",
+    "Google-Extended",
+)
+
+
+def robots_txt(site_url: str) -> str:
+    blocks = ["User-agent: *\nAllow: /\nDisallow: /app.html"]
+    for bot in _AI_CRAWLERS:
+        blocks.append(f"User-agent: {bot}\nAllow: /\nDisallow: /app.html")
+    return "\n\n".join(blocks) + f"\n\nSitemap: {site_url}sitemap.xml\n"
+
+
+def breadcrumb_ld(items: list[tuple[str, str]]) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": idx, "name": name, "item": url}
+            for idx, (name, url) in enumerate(items, start=1)
+        ],
+    }
+
+
+def _sticky_dismiss_script(key: str) -> str:
+    return (
+        f'<script>(function(){{var k={json.dumps(key)},b=document.getElementById("sticky-bar"),'
+        'x=document.getElementById("sticky-close");if(!b||!x)return;'
+        'try{if(sessionStorage.getItem(k)==="1"){b.hidden=true;return;}}catch(e){}'
+        'x.addEventListener("click",function(){b.hidden=true;try{sessionStorage.setItem(k,"1");}catch(e){}});})();</script>'
+    )
+
+
 def pricing_page(data: dict, cfg: dict) -> str:
     e = lambda s: html.escape(str(s), quote=True)
     site = (data.get("site_url") or "https://thesituationmonitor.org/").rstrip("/") + "/"
     canonical = site + "pricing"
+    st = data.get("stats") or {}
+    sources_total = int(st.get("sources_total") or 25)
+    sources_ok = int(st.get("sources_ok") or sources_total)
     faqs = (
         ("Does the public Situation Monitor board remain free?",
          "Yes. The live situation dashboard, RSS alert feed, CISA KEV tracker, and public JSON snapshots remain free to read with zero cookies."),
@@ -2200,6 +2242,7 @@ def pricing_page(data: dict, cfg: dict) -> str:
         "url": site,
         "description": SHARE_TEXT,
     }
+    crumbs_ld = breadcrumb_ld([("Live Board", site), ("Pricing", canonical)])
     cards = "".join(
         f'<article class="card">'
         f'<div class="price">{e(o["price_label"])}</div>'
@@ -2209,6 +2252,17 @@ def pricing_page(data: dict, cfg: dict) -> str:
         f'data-vital-event="offer_clicked" data-vital-path="{e(o["url"])}">{e(o["cta"])} →</a>'
         f'</article>'
         for o in PRICING_OFFERS
+    )
+    compare_rows = (
+        ("Live Threat Dashboard, KEV &amp; JSON", "Included", "Included", "Included", "Included"),
+        ("Custom Keyword Watchlists &amp; Alerts", "Manual web check", "Included", "Multi-seat", "Team included"),
+        ("Slack / Teams / Discord &amp; Webhook Routing", "—", "Webhook", "Full team routing", "Full team routing"),
+        ("Daily Structured Analyst SITREP", "Web archive", "Priority feed", "Team delivery", "Executive summary"),
+        ("Editorial Sponsor Placement", "—", "—", "—", "Dashboard + briefings"),
+    )
+    compare_html = "".join(
+        f'<tr><th scope="row">{feat}</th><td>{c0}</td><td>{c1}</td><td>{c2}</td><td>{c3}</td></tr>'
+        for feat, c0, c1, c2, c3 in compare_rows
     )
     faq_html = "".join(
         f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>'
@@ -2220,6 +2274,7 @@ def pricing_page(data: dict, cfg: dict) -> str:
         '<title>Pricing — Pro Threat Feed, SOC License &amp; Sponsors | The Situation Monitor</title>'
         '<meta name="description" content="The Situation Monitor plans via Stripe Checkout: Pro Threat Feed ($19/mo), SOC Team License ($79/mo), and Cybersecurity Partner Sponsor ($399/mo).">'
         f'<link rel="canonical" href="{e(canonical)}">'
+        '<link rel="alternate" type="text/plain" title="LLMs Guide" href="/llms.txt">'
         '<link rel="icon" type="image/png" href="favicon.png">'
         f'<meta property="og:type" content="website"><meta property="og:site_name" content="The Situation Monitor">'
         '<meta property="og:title" content="Pricing — Pro Threat Feed, SOC License &amp; Sponsors | The Situation Monitor">'
@@ -2227,48 +2282,85 @@ def pricing_page(data: dict, cfg: dict) -> str:
         f'<meta property="og:url" content="{e(canonical)}"><meta property="og:image" content="{e(site)}og-card.png">'
         '<meta name="twitter:card" content="summary_large_image">'
         '<script type="application/ld+json">' + json.dumps(web_ld).replace("</", "<\\/") + '</script>'
+        '<script type="application/ld+json">' + json.dumps(crumbs_ld).replace("</", "<\\/") + '</script>'
         '<script type="application/ld+json">' + json.dumps(offer_catalog_ld(site)).replace("</", "<\\/") + '</script>'
         '<script type="application/ld+json">' + json.dumps(faq_ld).replace("</", "<\\/") + '</script>'
         '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
         '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org"></script>'
         '<style>'
         ':root{--bg:#edf0f5;--panel:#ffffff;--ink:#0c1a33;--muted:#5f6c84;--line:#d2d9e4;--brand:#0a2552;--alert:#c8102e}'
-        '*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}'
+        '*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;padding-bottom:72px}'
         'a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}'
         'header{background:var(--brand);color:#fff;border-bottom:3px solid var(--alert)}'
         '.wrap{max-width:1040px;margin:0 auto;padding:0 20px}'
         '.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}'
         '.brand{font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.02em;text-transform:uppercase}'
         '.links{display:flex;gap:16px;font-size:.92rem}.links a{color:#b9c7e2}.links a.active,.links a:hover{color:#fff}'
-        '.hero{padding:42px 0 24px}.kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--alert)}'
+        '.proof{background:#e3e8f1;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--ink)}'
+        '.proof .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;padding:9px 20px;align-items:center}'
+        '.proof strong{color:var(--brand)}'
+        '.hero{padding:36px 0 22px}.kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--alert)}'
         'h1{margin:8px 0 10px;font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.15}.lead{color:var(--muted);max-width:720px;margin:0}'
-        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin:24px 0 36px}'
+        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin:24px 0 28px}'
         '.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}'
         '.price{font-size:1.5rem;font-weight:800;color:var(--brand);margin-bottom:6px}'
         '.card h2{margin:0 0 8px;font-size:1.12rem}.card p{margin:0 0 18px;color:var(--muted);flex:1;font-size:.94rem}'
         '.btn{display:inline-block;text-align:center;background:var(--brand);color:#fff;font-weight:700;padding:11px 16px;border-radius:7px;font-size:.92rem}'
         '.btn:hover{text-decoration:none;background:#153b7a}'
-        '.faq{margin:16px 0 48px}.faq h2{font-size:1.35rem;margin:0 0 14px}'
+        '.btn.secondary{background:#fff;color:var(--brand);border:1px solid var(--brand)}'
+        '.compare{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin:0 0 32px;overflow-x:auto}'
+        '.compare h2{margin:0 0 12px;font-size:1.25rem}'
+        '.compare table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:620px}'
+        '.compare th,.compare td{padding:10px 12px;border-top:1px solid var(--line);text-align:left}'
+        '.compare thead th{border-top:0;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}'
+        '.bridge{background:#0c1a33;color:#e2e8f0;border-radius:10px;padding:20px 22px;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}'
+        '.bridge p{margin:0;font-size:.93rem;max-width:640px}.bridge strong{color:#fff}'
+        '.faq{margin:16px 0 40px}.faq h2{font-size:1.35rem;margin:0 0 14px}'
         'details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:10px}'
         'summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--muted);font-size:.94rem}'
         'footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--muted);font-size:.88rem}'
+        '.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--brand);color:#fff;border-top:2px solid var(--alert);padding:10px 16px}'
+        '.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}'
+        '.sticky-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}'
+        '.sticky-btn{background:#fff;color:var(--brand);font-weight:700;padding:7px 12px;border-radius:6px;font-size:.85rem}'
+        '.sticky-btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}'
+        '.sticky-close{background:transparent;color:#b9c7e2;border:0;font-size:1.1rem;cursor:pointer;padding:4px 8px}'
         '</style></head><body>'
         '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
         '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a href="/lead">Lead a mission</a><a class="active" href="/pricing">Pricing</a></nav></div></header>'
+        f'<div class="proof"><div class="wrap"><span><strong>{sources_ok}/{sources_total} public sources</strong> monitored live · Zero cookies</span><span>Stripe Checkout · Cancel anytime · <a href="/lead">Open Steward Tracks →</a></span></div></div>'
         '<main class="wrap"><section class="hero"><div class="kicker">Transparent Monetization · Independent Scoring</div>'
         '<h1>Pro Threat Feeds, SOC Licenses &amp; Cybersecurity Sponsorships</h1>'
         '<p class="lead">The public live dashboard, RSS feed, and JSON snapshots stay free with zero cookies. Subscribe via direct Stripe Checkout for structured alert feeds, team routing, or a clearly labeled sponsor slot.</p></section>'
         f'<section class="grid" aria-label="Plans">{cards}</section>'
+        '<section class="compare" aria-labelledby="compare-heading"><h2 id="compare-heading">Compare Public Board vs. Paid Threat Feeds</h2>'
+        '<table><thead><tr><th>Capability</th><th>Public Board ($0)</th><th>Pro Feed ($19/mo)</th><th>SOC Team ($79/mo)</th><th>Sponsor ($399/mo)</th></tr></thead>'
+        f'<tbody>{compare_html}</tbody></table></section>'
+        '<section class="bridge"><div><strong>Want to steward open cyber telemetry or co-found a defense product?</strong>'
+        '<p>Compare commercial alert plans above or step forward as a founding mission steward via RSIO Vision and Persist Cofoundathon.</p></div>'
+        '<a class="sticky-btn" href="/lead">View Steward Tracks →</a></section>'
         f'<section class="faq" id="faq"><h2>Pricing &amp; Billing FAQ</h2>{faq_html}</section></main>'
-        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/lead">Lead a mission</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
-        '</body></html>\n'
+        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/lead">Lead a mission</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
+        '<aside class="sticky" id="sticky-bar" aria-label="Quick checkout bar"><div class="wrap">'
+        '<span><strong>Direct Stripe Checkout</strong> · Pro Threat Feed ($19/mo) &amp; SOC Team ($79/mo)</span>'
+        '<div class="sticky-actions">'
+        '<a class="sticky-btn" href="https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e" target="_blank" rel="nofollow noopener noreferrer" data-vital-event="offer_clicked" data-vital-path="https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e">Pro — $19/mo</a>'
+        '<a class="sticky-btn alt" href="https://buy.stripe.com/fZu9AU6D80NC4eEabXd7t0f" target="_blank" rel="nofollow noopener noreferrer" data-vital-event="offer_clicked" data-vital-path="https://buy.stripe.com/fZu9AU6D80NC4eEabXd7t0f">SOC — $79/mo</a>'
+        '<button type="button" class="sticky-close" id="sticky-close" aria-label="Dismiss checkout bar">×</button>'
+        '</div></div></aside>'
+        + _sticky_dismiss_script("sm_pricing_bar_closed")
+        + '</body></html>\n'
     )
 
 
 def lead_page(data: dict, cfg: dict) -> str:
     """Engine B Steward & Operator Recruitment page at /lead."""
     base = (data.get("site_url") or "https://thesituationmonitor.org/").rstrip("/")
+    site = base + "/"
     canonical = f"{base}/lead"
+    st = data.get("stats") or {}
+    sources_total = int(st.get("sources_total") or 25)
+    sources_ok = int(st.get("sources_ok") or sources_total)
     title = "Lead a Mission — Steward Open Security Telemetry | The Situation Monitor"
     desc = "Steward open threat-intelligence parsers, verified CVE/KEV source feeds, and autonomous detection missions on The Situation Monitor."
     ld = json.dumps({
@@ -2277,6 +2369,23 @@ def lead_page(data: dict, cfg: dict) -> str:
         "name": title,
         "description": desc,
         "url": canonical,
+    }).replace("</", "<\\/")
+    crumbs_ld = json.dumps(breadcrumb_ld([("Live Board", site), ("Lead a Mission", canonical)])).replace("</", "<\\/")
+    faqs = (
+        ("What does a Situation Monitor steward do?",
+         "Stewards curate and verify open CVE, CISA KEV, CERT, ransomware, and package-registry parsers with deterministic SITCON scoring and zero cookies."),
+        ("How do operators apply to co-found or lead this mission?",
+         "Use the Apply to Persist Cofoundathon or Join RSIO Vision Steward Network links on this page to submit your background and ship plan."),
+        ("Does public threat telemetry stay free for defenders?",
+         "Yes. The live situation room, RSS feed, and JSON snapshots remain free while optional Pro ($19/mo), SOC ($79/mo), and Sponsor ($399/mo) tiers fund operations."),
+    )
+    faq_ld = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faqs
+        ],
     }).replace("</", "<\\/")
     tracks = [
         (
@@ -2303,19 +2412,28 @@ def lead_page(data: dict, cfg: dict) -> str:
         f'<div class="actions"><a class="btn primary" href="{href}" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="{html.escape(name, quote=True)}">{html.escape(cta)}</a></div></article>'
         for name, summary, href, cta in tracks
     )
+    faq_html = "".join(
+        f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>'
+        for q, a in faqs
+    )
     return (
         '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<title>{html.escape(title)}</title>'
         f'<meta name="description" content="{html.escape(desc, quote=True)}">'
         f'<link rel="canonical" href="{html.escape(canonical, quote=True)}">'
+        '<link rel="alternate" type="text/plain" title="LLMs Guide" href="/llms.txt">'
         f'<meta property="og:title" content="{html.escape(title, quote=True)}">'
         f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
         f'<meta property="og:url" content="{html.escape(canonical, quote=True)}">'
         f'<meta property="og:image" content="{html.escape(base, quote=True)}/og-card.png">'
+        '<meta name="twitter:card" content="summary_large_image">'
         f'<script type="application/ld+json">{ld}</script>'
+        f'<script type="application/ld+json">{crumbs_ld}</script>'
+        f'<script type="application/ld+json">{faq_ld}</script>'
         '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
+        '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org"></script>'
         '<style>'
-        '*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e6edf3;font:15px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}'
+        '*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e6edf3;font:15px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;padding-bottom:72px}'
         '.wrap{max-width:1040px;margin:0 auto;padding:0 20px}'
         'header{border-bottom:1px solid #1e293b;background:#0f172a}'
         '.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}'
@@ -2323,22 +2441,35 @@ def lead_page(data: dict, cfg: dict) -> str:
         '.links{display:flex;gap:16px;flex-wrap:wrap}'
         '.links a{color:#94a3b8;text-decoration:none;font-size:14px}'
         '.links a:hover,.links a.active{color:#38bdf8}'
-        '.hero{padding:48px 0 28px}'
+        '.proof{background:#111827;border-bottom:1px solid #1f2937;font-size:13px;color:#cbd5e1}'
+        '.proof .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;padding:9px 20px;align-items:center}'
+        '.proof a{color:#38bdf8;text-decoration:none}'
+        '.hero{padding:40px 0 24px}'
         '.kicker{color:#38bdf8;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}'
         'h1{margin:10px 0 12px;font-size:clamp(28px,4vw,40px);line-height:1.15;color:#f8fafc}'
         '.lead{max-width:720px;color:#cbd5e1;font-size:17px;margin:0 0 22px}'
         '.hero-cta{display:flex;gap:12px;flex-wrap:wrap}'
-        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;padding:12px 0 42px}'
+        '.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;padding:12px 0 28px}'
         '.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}'
         '.card h2{margin:0;font-size:19px;color:#f8fafc}'
         '.card p{margin:0;color:#94a3b8;font-size:14px}'
         '.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;font-size:14px;border:1px solid #334155;color:#e2e8f0}'
         '.btn.primary{background:#0284c7;border-color:#0284c7;color:#ffffff}'
+        '.bridge{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:20px 22px;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}'
+        '.bridge p{margin:4px 0 0;color:#94a3b8;font-size:14px;max-width:620px}'
+        '.faq{margin:8px 0 36px}.faq h2{font-size:20px;color:#f8fafc;margin:0 0 14px}'
+        'details{background:#111827;border:1px solid #1f2937;border-radius:10px;padding:14px 16px;margin-bottom:10px}'
+        'summary{cursor:pointer;font-weight:600;color:#f8fafc}details p{margin:10px 0 0;color:#94a3b8;font-size:14px}'
         'footer{border-top:1px solid #1e293b;padding:24px 0 36px;color:#94a3b8;font-size:13px}'
         'footer a{color:#38bdf8;text-decoration:none}'
+        '.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0f172a;border-top:2px solid #0284c7;padding:10px 16px;color:#f8fafc}'
+        '.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}'
+        '.sticky-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}'
+        '.sticky-close{background:transparent;color:#94a3b8;border:0;font-size:18px;cursor:pointer;padding:4px 8px}'
         '</style></head><body>'
         '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
         '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a class="active" href="/lead">Lead a mission</a><a href="/pricing">Pricing</a></nav></div></header>'
+        f'<div class="proof"><div class="wrap"><span><strong>{sources_ok}/{sources_total} open sources</strong> tracked live · CISA KEV + ransomware + package alerts</span><span>Need commercial team feeds? <a href="/pricing">View Pro ($19/mo) &amp; SOC ($79/mo) →</a></span></div></div>'
         '<main class="wrap"><section class="hero"><div class="kicker">Engine B Mission Stewardship · Open Security Telemetry</div>'
         '<h1>Lead an Open Cyber Telemetry Mission</h1>'
         '<p class="lead">The Situation Monitor keeps real-time threat tracking free and public. If you build threat parsers, analyze zero-day advisories, or want to launch an AI-native defense startup, step in as a mission steward.</p>'
@@ -2346,9 +2477,21 @@ def lead_page(data: dict, cfg: dict) -> str:
         '<a class="btn primary" href="https://rsio.org/vision#join" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="vision">Join RSIO Vision Steward Network</a>'
         '<a class="btn" href="https://persist.org/apply-to-cofoundathon" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="cofoundathon">Apply to Persist Cofoundathon</a>'
         '</div></section>'
-        f'<section class="grid" aria-label="Steward Tracks">{cards}</section></main>'
-        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/pricing">Pricing</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
-        '</body></html>\n'
+        f'<section class="grid" aria-label="Steward Tracks">{cards}</section>'
+        '<section class="bridge"><div><strong>Commercial Threat Feeds &amp; Team Alerts</strong>'
+        '<p>Already protecting a security team? Subscribe via Stripe Checkout for Pro watchlists ($19/mo) or SOC Slack/Teams routing ($79/mo).</p></div>'
+        '<div class="hero-cta"><a class="btn primary" href="https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e" target="_blank" rel="nofollow noopener noreferrer" data-vital-event="offer_clicked" data-vital-path="https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e">Pro Feed ($19/mo)</a><a class="btn" href="/pricing">Compare Plans →</a></div></section>'
+        f'<section class="faq" id="faq"><h2>Steward &amp; Operator FAQ</h2>{faq_html}</section></main>'
+        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/pricing">Pricing</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
+        '<aside class="sticky" id="sticky-bar" aria-label="Steward application bar"><div class="wrap">'
+        '<span><strong>Steward The Situation Monitor</strong> · Open security parsers &amp; co-founder tracks</span>'
+        '<div class="sticky-actions">'
+        '<a class="btn primary" href="https://rsio.org/vision#join" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="sticky-vision">Join RSIO Vision</a>'
+        '<a class="btn" href="https://persist.org/apply-to-cofoundathon" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="sticky-cofoundathon">Apply Cofoundathon</a>'
+        '<button type="button" class="sticky-close" id="sticky-close" aria-label="Dismiss steward bar">×</button>'
+        '</div></div></aside>'
+        + _sticky_dismiss_script("sm_lead_bar_closed")
+        + '</body></html>\n'
     )
 
 
@@ -2770,7 +2913,7 @@ def write_outputs(data: dict, new_items: list[dict], alert_items: list[dict]) ->
     save_json(DATA / "more.json", rest, compact=True)
     if data.get("site_url"):
         save_text(SITE / "sitemap.xml", sitemap(data))
-        save_text(SITE / "robots.txt", f"User-agent: *\nAllow: /\nDisallow: /app.html\n\nSitemap: {data['site_url']}sitemap.xml\n")
+        save_text(SITE / "robots.txt", robots_txt(data["site_url"]))
         save_text(SITE / "llms.txt", (
             "# The Situation Monitor\n\n"
             "> Live public-source cybersecurity and geopolitical incident monitor aggregating hacks, breaches, exploited vulnerabilities, and supply-chain attacks.\n\n"
