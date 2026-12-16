@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-16T15:31:36Z",
+ "by": "Claude",
+ "headline": "NemesIIS worm breaches Trend Micro; VMware vCenter and SAP NetWeaver flaws exploited; attack wave hits US insurers",
+ "bullets": [
+  {
+   "text": "New: Microsoft confirms a self-spreading worm is exploiting the NemesIIS flaw (CVE-2026-142748) and hunting for vulnerable IIS servers. Trend Micro was breached through it. KEV lists known ransomware use; the federal due date was 12-12.",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+  },
+  {
+   "text": "New: CISA says ransomware gangs are now exploiting the VMware vCenter Server auth bypass CVE-2026-123903. It was added to KEV on 12-15 with a federal due date of 12-18.",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  {
+   "text": "New: a CVSS 10.0 SAP NetWeaver SAML flaw, CVE-2026-120017, is being exploited to gain super user access and target privileged accounts.",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/"
+  },
+  {
+   "text": "New: CISA urges immediate patching of an ONLYOFFICE Workspace flaw (CVE-2026-142119) exploited as a zero-day. It was added to KEV on 12-15 with a federal due date of 12-18.",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+  },
+  {
+   "text": "Supply chain: Mailbird found malware in its official downloads and is telling Windows users to reinstall the OS.",
+   "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
+  },
+  {
+   "text": "Breaches: a cyberattack wave hit US insurers, with MetLife, Athene and Allstate disclosing incidents.",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+  }
+ ],
+ "actions": [
+  "Patch IIS and .NET for CVE-2026-142748 now (due 12-12) and check internet-facing IIS servers for worm activity.",
+  "Patch VMware vCenter (CVE-2026-123903) and ONLYOFFICE Workspace (CVE-2026-142119) by 12-18; limit vCenter exposure until done.",
+  "Patch SAP NetWeaver for CVE-2026-120017 and review privileged SAP accounts for unexpected changes.",
+  "If Mailbird was installed from its official downloads recently, treat the Windows machine as compromised and follow the vendor's reinstall advice.",
+  "Patch Acronis Backup CVE-2026-87887 by 12-17 and the recently patched FortiWeb flaw CVE-2026-142383, now under attack.",
+  "Finish overdue Vite CVE-2026-140097, TeamCity and FortiManager patches; search for zotero-mcp-server 0.18.1."
+ ]
+}
