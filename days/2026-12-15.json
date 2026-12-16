@@ -1,0 +1,544 @@
+{
+ "schema": 1,
+ "date": "2026-12-15",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-15T08:50:14Z",
+    2,
+    391.5
+   ],
+   [
+    "2026-12-15T17:03:41Z",
+    2,
+    412.1
+   ]
+  ],
+  "hours_at_level": {
+   "2": 2
+  },
+  "highest": 2,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 120,
+  "by_severity": {
+   "medium": 47,
+   "low": 42,
+   "high": 26,
+   "critical": 5
+  },
+  "by_type": {
+   "ransomware": 36,
+   "news": 59,
+   "community": 2,
+   "advisory": 19,
+   "breach": 4
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 9,
+   "reports": 12,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+    "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+    "source": "The Register",
+    "published": "2026-12-15T19:44:59Z"
+   }
+  },
+  {
+   "name": "Akira",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "Akira ransomware group disrupted in sweeping global crackdown",
+    "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-14T23:54:00Z"
+   }
+  },
+  {
+   "name": "Vite",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "lead": {
+    "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+    "source": "Help Net Security",
+    "published": "2026-12-15T13:14:58Z"
+   }
+  },
+  {
+   "name": "VMware vCenter",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "lead": {
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+    "source": "The Register",
+    "published": "2026-12-15T22:21:04Z"
+   }
+  },
+  {
+   "name": "Mailbird",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+    "source": "The Register",
+    "published": "2026-12-15T17:33:00Z"
+   }
+  },
+  {
+   "name": "Energy",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
+    "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-14T15:08:05Z"
+   }
+  },
+  {
+   "name": "MetLife",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+    "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+    "source": "The Record",
+    "published": "2026-12-15T18:26:00Z"
+   }
+  },
+  {
+   "name": "Multiple",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+    "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-15T16:31:06Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+   "published": "2026-12-15T13:14:58Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": [
+    "CVE-2026-140097"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "published": "2026-12-15T12:54:33Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "published": "2026-12-15T12:35:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": [
+    "CVE-2026-141110"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "published": "2026-12-15T09:27:30Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "published": "2026-12-15T08:55:30Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "published": "2026-12-15T16:18:25Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "source": "The Record",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "published": "2026-12-15T16:11:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "community",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "source": "Hacker News",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "published": "2026-12-15T16:03:32Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "published": "2026-12-15T16:00:30Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "published": "2026-12-15T14:51:57Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "MetLife confirms data breach after November cyberattack",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+   "published": "2026-12-15T14:28:43Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "published": "2026-12-15T14:27:17Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "IT impersonators hack Austin Health and other key Victorian health services",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
+   "published": "2026-12-15T13:49:44Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Suspected cyber incident disrupts Bothwell patient portal in Missouri",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/suspected-cyber-incident-disrupts-bothwell-patient-portal-in-missouri/",
+   "published": "2026-12-15T13:49:37Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+   "published": "2026-12-15T13:49:30Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/",
+   "published": "2026-12-15T13:49:17Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
+   "published": "2026-12-15T13:49:07Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "published": "2026-12-15T13:24:51Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+   "published": "2026-12-15T12:31:29Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "published": "2026-12-15T12:28:46Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "published": "2026-12-15T11:14:19Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Malware slipped into official Mailbird installers and updates for Windows",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+   "published": "2026-12-15T10:38:47Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "published": "2026-12-15T08:46:42Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "published": "2026-12-15T07:29:12Z",
+   "first_seen": "2026-12-15T08:50:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
+   "published": "2026-12-15T01:09:54Z",
+   "first_seen": "2026-12-15T08:50:14Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "title": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "due": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "due": "2026-12-18",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Incheon Airport Subsidiary Server Infected with Ransomware, Raising Concerns Over Employee Data Exposure - The Asia Business Daily",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.asiae.co.kr/en/article/2026121521563054760",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Athene Holding Reports Cyber Incident, Says Operations Continue",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/tradingview:9a6eb51fe5e3c:0-athene-holding-reports-cyber-incident-says-operations-continue/",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "ISA customers warning as AJ Bell hit by cyber attack - AOL",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.aol.co.uk/articles/isa-customers-warning-aj-bell-115800000.html",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "New Look pauses website amid cyber-incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.drapersonline.com/news/new-look-pauses-website-amid-cyber-incident",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-15T17:03:41Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T00:01:40Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 68,
+  "groups": [
+   [
+    "BrainCipher",
+    22
+   ],
+   [
+    "emperador",
+    5
+   ],
+   [
+    "play",
+    4
+   ],
+   [
+    "sanguis",
+    4
+   ],
+   [
+    "genesis",
+    3
+   ],
+   [
+    "osiris2026",
+    3
+   ],
+   [
+    "Handsome Boy Hacking Club",
+    3
+   ],
+   [
+    "EndZone",
+    3
+   ],
+   [
+    "barracuda",
+    2
+   ],
+   [
+    "qilin",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-15",
+  "exploited": 8.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 2.5,
+  "kev": 2,
+  "claims": 68,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "Researcher releases iOS zero-day after no response from Apple",
+  "top_url": "https://github.com/lostfnm/hotd0g"
+ },
+ "sitreps": []
+}
