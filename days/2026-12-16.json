@@ -1,0 +1,973 @@
+{
+ "schema": 1,
+ "date": "2026-12-16",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-16T00:01:40Z",
+    2,
+    329.7
+   ],
+   [
+    "2026-12-16T04:29:16Z",
+    3,
+    333.4
+   ],
+   [
+    "2026-12-16T08:03:52Z",
+    3,
+    333.7
+   ],
+   [
+    "2026-12-16T15:31:15Z",
+    3,
+    429.3
+   ],
+   [
+    "2026-12-16T15:32:40Z",
+    2,
+    429.3
+   ],
+   [
+    "2026-12-16T18:56:41Z",
+    2,
+    528.8
+   ],
+   [
+    "2026-12-16T23:09:41Z",
+    1,
+    571.3
+   ]
+  ],
+  "hours_at_level": {
+   "2": 3,
+   "3": 3,
+   "1": 1
+  },
+  "highest": 1,
+  "lowest": 3
+ },
+ "first_seen": {
+  "count": 390,
+  "by_severity": {
+   "medium": 239,
+   "high": 65,
+   "critical": 48,
+   "low": 38
+  },
+  "by_type": {
+   "ransomware": 202,
+   "news": 122,
+   "vuln": 2,
+   "community": 2,
+   "advisory": 4,
+   "breach": 34,
+   "kev": 24
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 11,
+   "reports": 23,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+    "source": "Help Net Security",
+    "published": "2026-12-16T11:04:57Z"
+   }
+  },
+  {
+   "name": "VMware vCenter",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "lead": {
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-16T15:28:51Z"
+   }
+  },
+  {
+   "name": "RandReaper",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+    "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+    "source": "CyberScoop",
+    "published": "2026-12-16T21:09:31Z"
+   }
+  },
+  {
+   "name": "SAP NetWeaver",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "lead": {
+    "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+    "source": "Help Net Security",
+    "published": "2026-12-16T15:05:35Z"
+   }
+  },
+  {
+   "name": "Multiple",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 6,
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793"
+   ],
+   "lead": {
+    "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+    "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-15T16:31:06Z"
+   }
+  },
+  {
+   "name": "FortiWeb",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "lead": {
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "source": "BleepingComputer",
+    "published": "2026-12-16T20:42:34Z"
+   }
+  },
+  {
+   "name": "Akira",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "Akira ransomware group disrupted in sweeping global crackdown",
+    "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-14T23:54:00Z"
+   }
+  },
+  {
+   "name": "ASA",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "lead": {
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-16T19:04:36Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "vuln",
+   "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+   "source": "GitHub Advisory DB (critical)",
+   "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+   "published": "2026-12-16T21:47:55Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": [
+    "CVE-2026-133968"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+   "published": "2026-12-16T21:09:31Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "published": "2026-12-16T20:42:34Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "published": "2026-12-16T20:38:20Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "published": "2026-12-16T19:04:36Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "published": "2026-12-16T18:49:03Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "vuln",
+   "title": "Vite: Network-exposed development server permits remote code execution",
+   "source": "GitHub Advisory DB (critical)",
+   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+   "published": "2026-12-16T17:26:37Z",
+   "first_seen": "2026-12-16T18:56:41Z",
+   "cves": [
+    "CVE-2026-140097"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "published": "2026-12-16T15:28:51Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+   "published": "2026-12-16T15:05:35Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": [
+    "CVE-2026-120017"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+   "published": "2026-12-16T11:40:32Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-16T11:18:31Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": [
+    "CVE-2026-120017"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+   "published": "2026-12-16T11:04:57Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "source": "The Record",
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "published": "2026-12-16T11:02:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "published": "2026-12-16T10:24:02Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": [
+    "CVE-2026-120017"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "published": "2026-12-16T09:30:43Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "published": "2026-12-16T08:29:14Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "published": "2026-12-16T08:18:44Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "published": "2026-12-16T07:14:09Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "IT impersonators hack the Austin Hospital and key Victorian health services",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "Cybersecurity incident disrupts email at Dosher Memorial Hospital in North Carolina",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/dosher-memorial-hospital-north-carolina-cybersecurity-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "published": "2026-12-15T22:21:04Z",
+   "first_seen": "2026-12-16T00:01:40Z",
+   "cves": [
+    "CVE-2026-123903"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "published": "2026-12-15T22:06:45Z",
+   "first_seen": "2026-12-16T00:01:40Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "published": "2026-12-15T19:44:59Z",
+   "first_seen": "2026-12-16T00:01:40Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "published": "2026-12-15T17:46:26Z",
+   "first_seen": "2026-12-16T00:01:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+   "published": "2026-12-16T22:54:34Z",
+   "first_seen": "2026-12-16T23:09:41Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "due": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "title": "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "title": "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "title": "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "title": "CVE-2025-54249: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+   "due": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "title": "CVE-2025-4576: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "title": "CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+   "due": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "title": "CVE-2025-4388: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "title": "CVE-2025-46337: ADOdb SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "title": "CVE-2024-38474: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+   "due": "2026-12-30",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "title": "CVE-2024-37152: Argo Project Argo CD Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "title": "CVE-2026-142383: Fortinet FortiWeb Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "due": "2026-12-19",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "title": "CVE-2026-145705: Microsoft Windows Out-of-bounds Read Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "due": "2026-12-19",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=172043&spoke_date=20261214&co_id=1760",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Exclusive: MEAA confirms cyber incident impacting technology provider, ‘some member details’ affected",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "NSW jail system hacked as key vulnerabilities identified",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.theage.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Allstate admite ataque cibernético com IA",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/allstate-admite-ataque-cibernetico-com-ia",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "IT impersonators hack the Austin Hospital and key Victorian health services",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "breach",
+   "title": "Cybersecurity incident disrupts email at Dosher Memorial Hospital in North Carolina",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/dosher-memorial-hospital-north-carolina-cybersecurity-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Hospital chief confirms data breached in cyber hack as new building revealed",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bordermail.com.au/story/9409290/albury-wodonga-health-confirms-staff-data-breach-in-cyber-attack/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Hong Kong schools hit as eClass app suspends service after cyber attack | China Labour Bulletin Board",
+   "source": "ransomware.live disclosures",
+   "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-schools-hit-as-eClass-app-suspends-service-after-c-06797c",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Port Nelson suspends some online services after cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.thepress.co.nz/nz-news/361135288/port-nelson-suspends-some-online-services-after-cyber-attack",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Sainsbury’s’te siber saldırı: Müşteri bilgilerine erişilmiş olabilir",
+   "source": "ransomware.live disclosures",
+   "url": "https://t.co/gUHquEtAHj",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Biznet Gio Cloud Ungkap Gangguan 14 Desember 2026 Diduga Akibat Serangan Ransomware",
+   "source": "ransomware.live disclosures",
+   "url": "https://baliportalnews.com/2026/12/biznet-gio-cloud-ungkap-gangguan-14-desember-2026-diduga-akibat-serangan-ransomware/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque chez Cegedim : ce que le groupe a confirmé",
+   "source": "ransomware.live disclosures",
+   "url": "https://business-times.fr/cyberattaque-cegedim-outil-assistance-ivanti-donnees/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Orange confirme une cyberattaque sur sa filiale Globecast",
+   "source": "ransomware.live disclosures",
+   "url": "https://fr.tradingview.com/news/afp:01f6233c07ced:0/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyber incident disrupts San Diego Superior Court’s online services",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/san-diego-superior-court-california-online-services-cyber-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident disrupts websites and phones at Spokane Colleges in Washington",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/spokane-colleges-washington-cyber-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "MetLife confirma vazamento em ataque cibernético",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ativovirtual.com.br/avnews/artigos/metlife-confirma-vazamento-em-ataque-cibernetico",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf die Fenaco",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Hacker-Attacke | Regierung meldet Cyberangriff auf staatliche Systeme nach Microsoft-Patch",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tageblatt.lu/Nachrichten/Regierung-meldet-Cyberangriff-auf-staatliche-Systeme-nach-Microsoft-Patch-115633.html",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff bei Peakwork legt Sabre Vacations lahm | Reise vor9",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.reisevor9.de/marketing-digitales/cyberangriff-bei-peakwork-legt-sabre-vacations-lahm",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Services affected by 'cyber incident' in Omaha, Douglas County could take weeks to restore",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.3newsnow.com/news/local-news/services-affected-by-cyber-incident-in-omaha-douglas-county-could-take-weeks-to-restore",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Barnes & Noble Press takes publishing site offline after cyber incident at partner",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/barnes-noble-press-author-portal-cyber-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Queensland maritime GIS caught up in cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.spatialsource.com.au/queensland-gis-system-caught-up-in-cyber-incident/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "La CNRT sufrió un ciberataque que complicó la entrega de pasajes a personas con discapacidad",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cadena3.com/noticia/juntos/la-cnrt-sufrio-un-ciberataque-que-complico-la-entrega-de-pasajes-a-personas-con-discapacidad_622155",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "S. Indiana school district goes remote for 2nd day after cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.courier-journal.com/story/news/local/indiana/2026/12/15/s-indiana-school-district-moves-online-for-second-day-after-cyber-attack/93243070007/",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "樟宜机场集团遭网络攻击，170万乘客护照数据泄露",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.straitstimes.com/zh-hans/singapore/changi-airport-group-probing-cyberattack-passport-info-of-1-7m-passengers-exposed",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T15:31:15Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 167,
+  "groups": [
+   [
+    "2027 dataleaks",
+    69
+   ],
+   [
+    "n0n",
+    24
+   ],
+   [
+    "memory hole",
+    20
+   ],
+   [
+    "tempest",
+    11
+   ],
+   [
+    "sanguis",
+    7
+   ],
+   [
+    "genesis",
+    6
+   ],
+   [
+    "vortex",
+    5
+   ],
+   [
+    "rhysida",
+    3
+   ],
+   [
+    "anubis",
+    3
+   ],
+   [
+    "inc ransom",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-16",
+  "exploited": 88.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 1.2,
+  "kev": 22,
+  "claims": 167,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "top_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+ },
+ "sitreps": [
+  "sitreps/2026-12-16/153136Z.json"
+ ]
+}
