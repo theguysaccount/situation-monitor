@@ -1,39 +1,39 @@
 {
- "written_at": "2026-12-17T15:32:03Z",
+ "written_at": "2026-12-18T15:31:36Z",
  "by": "Claude",
- "headline": "Cisco ASA/FTD and Windows IIS2Bleed flaws exploited; NemesIIS reportedly hits US Justice Department; FortiWeb backdoors survive patching",
+ "headline": "Barracuda ESG zero-day exploited for root; Ping Identity PingAM and SonicWall SMA1000 under attack; critical LiteLLM Proxy flaws",
  "bullets": [
   {
-   "text": "New: a maximum-severity Cisco ASA and FTD firewall flaw, CVE-2026-131524, is under active attack. CISA added it to KEV on 12-16 with a federal due date of 12-19.",
-   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+   "text": "New: Barracuda ESG CVE-2026-151754 is exploited as a zero-day to gain root and delete log entries, the third exploited ESG flaw since November. CISA added it to KEV on 12-17 with a federal due date of 12-20.",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
   },
   {
-   "text": "New: Microsoft flags in-the-wild exploitation of the Windows IIS2Bleed flaw, CVE-2026-145705. It was added to KEV on 12-16 with a federal due date of 12-19.",
-   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+   "text": "New: a critical Ping Identity PingAM flaw, CVE-2026-133146, is exploited in attacks. It was added to KEV on 12-17 with a federal due date of 12-20.",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
   },
   {
-   "text": "Still active: NemesIIS (CVE-2026-142748) remains the top story across 10 outlets, with attacks running from reconnaissance to ransomware. The US Justice Department was reportedly hacked through it.",
-   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+   "text": "New: SonicWall warns a critical SMA1000 flaw is targeted in attacks and has released a fix. A second Anthropic-found Drupal core flaw, CVE-2026-154269, is also under attack (KEV 12-17, due 12-20).",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
   },
   {
-   "text": "Escalated: attackers are exploiting FortiWeb CVE-2026-142383 to plant admin backdoors that survive patching. It was added to KEV on 12-16 with a federal due date of 12-19.",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+   "text": "New: critical LiteLLM Proxy flaws allow admin takeover and theft of the AI provider API keys the proxy holds.",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
   {
-   "text": "Escalated: the max-severity SAP NetWeaver flaw CVE-2026-120017 is now exploited in attacks and was added to KEV on 12-16 with a federal due date of 12-19.",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+   "text": "Still active: NemesIIS (CVE-2026-142748) remains the top story across 10 outlets, from reconnaissance to ransomware. Cisco ASA/FTD CVE-2026-131524, FortiWeb CVE-2026-142383 and SAP NetWeaver CVE-2026-120017 stay exploited, KEV due 12-19.",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
   },
   {
-   "text": "Breaches: Abbott's data breach reportedly affects 14.5 million people.",
-   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+   "text": "Breaches: 1Password traced its November breach to a fake job interview and will drop corporate Linux devices. The US State Department took some systems offline after a potential security incident.",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
   }
  ],
  "actions": [
-  "Patch Cisco ASA/FTD (CVE-2026-131524) and Windows IIS2Bleed (CVE-2026-145705) by 12-19; limit firewall management exposure until done.",
-  "Patch IIS for NemesIIS CVE-2026-142748 (overdue since 12-12) and hunt internet-facing IIS servers for signs of compromise.",
-  "Patch FortiWeb CVE-2026-142383, then audit admin accounts: backdoors planted before patching survive the update.",
-  "Patch SAP NetWeaver CVE-2026-120017 by 12-19, and VMware vCenter CVE-2026-123903 and ONLYOFFICE CVE-2026-142119 by 12-18.",
-  "Patch Drupal sites for the exploited JSON:API flaw and work through the 12-16 KEV batch (Veeam SPC, F5 BIG-IP, Next.js), due 12-19.",
-  "Search dependencies for zotero-mcp-server 0.18.1 and the other malicious packages listed in the advisory database this week."
+  "Patch Barracuda ESG (CVE-2026-151754) and check appliance logs for gaps; attackers delete log entries. Federal due date 12-20.",
+  "Patch Ping Identity PingAM (CVE-2026-133146) and Drupal core (CVE-2026-154269) by 12-20.",
+  "Apply SonicWall's SMA1000 fix now and restrict management access to the appliance.",
+  "Update LiteLLM Proxy, lock down its admin interface, and rotate the AI provider API keys it stores.",
+  "Finish the 12-16 KEV batch due 12-19: Cisco ASA/FTD, Windows IIS2Bleed, FortiWeb (audit admin accounts), SAP NetWeaver, Veeam SPC, F5 BIG-IP.",
+  "Warn engineers about fake job interviews delivering malware, the route into 1Password, and do not run take-home code on work machines."
  ]
 }
