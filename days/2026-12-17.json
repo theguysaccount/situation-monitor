@@ -1,0 +1,804 @@
+{
+ "schema": 1,
+ "date": "2026-12-17",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-17T00:56:39Z",
+    1,
+    558.2
+   ],
+   [
+    "2026-12-17T03:23:41Z",
+    1,
+    555.7
+   ],
+   [
+    "2026-12-17T07:18:12Z",
+    1,
+    579.0
+   ],
+   [
+    "2026-12-17T10:18:23Z",
+    1,
+    584.3
+   ],
+   [
+    "2026-12-17T14:38:16Z",
+    1,
+    626.5
+   ],
+   [
+    "2026-12-17T15:31:32Z",
+    1,
+    651.6
+   ],
+   [
+    "2026-12-17T15:33:05Z",
+    1,
+    651.6
+   ],
+   [
+    "2026-12-17T19:21:23Z",
+    1,
+    656.8
+   ],
+   [
+    "2026-12-17T21:25:16Z",
+    1,
+    659.8
+   ],
+   [
+    "2026-12-17T23:06:02Z",
+    1,
+    646.5
+   ]
+  ],
+  "hours_at_level": {
+   "1": 10
+  },
+  "highest": 1,
+  "lowest": 1
+ },
+ "first_seen": {
+  "count": 281,
+  "by_severity": {
+   "high": 46,
+   "medium": 182,
+   "low": 38,
+   "critical": 15
+  },
+  "by_type": {
+   "news": 88,
+   "ransomware": 148,
+   "advisory": 13,
+   "community": 2,
+   "breach": 27,
+   "kev": 3
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 10,
+   "reports": 20,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T15:01:11Z"
+   }
+  },
+  {
+   "name": "ASA",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "lead": {
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+    "source": "Help Net Security",
+    "published": "2026-12-17T12:30:04Z"
+   }
+  },
+  {
+   "name": "SAP NetWeaver",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "lead": {
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T14:27:54Z"
+   }
+  },
+  {
+   "name": "FortiWeb",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "The Hacker News",
+    "published": "2026-12-17T05:16:22Z"
+   }
+  },
+  {
+   "name": "RandReaper",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+    "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+    "source": "CyberScoop",
+    "published": "2026-12-16T21:09:31Z"
+   }
+  },
+  {
+   "name": "VMware vCenter",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "lead": {
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-16T15:28:51Z"
+   }
+  },
+  {
+   "name": "Multiple",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 4,
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793"
+   ],
+   "lead": {
+    "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+    "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-15T16:31:06Z"
+   }
+  },
+  {
+   "name": "Redis",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T19:24:00Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Oracle squashes critical database bug that's been lurking since 2002",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+   "published": "2026-12-17T17:35:00Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "published": "2026-12-17T16:38:25Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "published": "2026-12-17T15:01:11Z",
+   "first_seen": "2026-12-17T15:31:32Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "published": "2026-12-17T14:49:19Z",
+   "first_seen": "2026-12-17T15:31:32Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "published": "2026-12-17T14:27:54Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+   "published": "2026-12-17T12:30:04Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "published": "2026-12-17T11:53:15Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": [
+    "CVE-2026-145705"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "published": "2026-12-17T10:37:49Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "published": "2026-12-17T08:36:28Z",
+   "first_seen": "2026-12-17T10:18:23Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T07:14:15Z",
+   "first_seen": "2026-12-17T07:18:12Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published": "2026-12-17T05:16:22Z",
+   "first_seen": "2026-12-17T07:18:12Z",
+   "cves": [
+    "CVE-2026-142383"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "source": "The Record",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "published": "2026-12-17T22:35:32Z",
+   "first_seen": "2026-12-17T23:06:02Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published": "2026-12-17T20:19:23Z",
+   "first_seen": "2026-12-17T21:25:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published": "2026-12-17T19:48:21Z",
+   "first_seen": "2026-12-17T21:25:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+   "published": "2026-12-17T19:41:41Z",
+   "first_seen": "2026-12-17T21:25:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "source": "The Record",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "published": "2026-12-17T19:33:00Z",
+   "first_seen": "2026-12-17T21:25:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "published": "2026-12-17T19:24:00Z",
+   "first_seen": "2026-12-17T21:25:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "published": "2026-12-17T18:35:51Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data",
+   "published": "2026-12-17T17:45:00Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "published": "2026-12-17T17:32:37Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+   "published": "2026-12-17T16:44:00Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "published": "2026-12-17T15:34:00Z",
+   "first_seen": "2026-12-17T19:21:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Finland sounds alarm over Russian spies targeting Signal users",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "published": "2026-12-17T15:09:11Z",
+   "first_seen": "2026-12-17T15:31:32Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "published": "2026-12-17T14:55:00Z",
+   "first_seen": "2026-12-17T15:31:32Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "title": "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "due": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+   "due": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+   "due": "2026-12-20",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "IBAN, mails ou encore dépenses : une cyberattaque a frappé une filiale du Crédit Agricole, 400 000 personnes volées",
+   "source": "ransomware.live disclosures",
+   "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Dr. Güldener | APOTHEKE ADHOC",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/cyberangriff-auf-dr-gueldener/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Axpo, plus grand énergéticien suisse, victime d’une cyberattaque",
+   "source": "ransomware.live disclosures",
+   "url": "https://latele.ch/articles/axpo-victime-d-une-cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Vienna Lifeへのサイバー攻撃、ポーランド顧客のデータが不正な手に渡った可能性 — BigGo ファイナンス",
+   "source": "ransomware.live disclosures",
+   "url": "https://finance.biggo.jp/news/e9fc5a97-e236-438f-b1c6-4011f8ce55c1",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Red de aeropuertos de España emitió alerta tras sufrir ciberataque: gestor se pronunció y confirmó que hubo 'filtración de información'; esto se sabe",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.eltiempo.com/mundo/europa/red-de-aeropuertos-de-espana-emitio-alerta-tras-sufrir-ciberataque-gestor-se-pronuncio-y-confirmo-que-hubo-filtracion-de-informacion-esto-se-sabe-3609863",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Wonju disability center hit by ransomware",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029173",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "low",
+   "type": "breach",
+   "title": "Anthropic suspende colaboração com startup de dados de IA Mercor após ataque cibernético, diz Forbes",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S04J:0/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Dieppe-Maritime : après une cyberattaque, des données d’usagers exposées",
+   "source": "ransomware.live disclosures",
+   "url": "https://actu.fr/normandie/dieppe_76217/dieppe-maritime-apres-une-cyberattaque-des-donnees-dusagers-exposees_65192394.html",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "팸텍 자회사 티아이에스, 랜섬웨어 공격···과거 임직원 유출 가능성 - 내외경제TV",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029228",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "ランサムウェア感染の疑い 防災情報システムなど停止 情報漏えいの有無を確認中 香川・さぬき市 (2026年12月17日掲載) - ライブドアニュース",
+   "source": "ransomware.live disclosures",
+   "url": "https://news.livedoor.com/topics/detail/33083465/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/asnieres-sur-seine-la-mairie-coupe-son-site-internet-apres-une-cyberattaque/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Attacco informatico a emporio di mobili di Mestre: rubati i dati degli ordini di camere e salotti. Cosa sapere",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lavocedivenezia.it/attacco-informatico-emporio-di-mobili-di-mestre-rubati-i-dati-degli-ordini-di-camere-e-salotti-cosa-sapere/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "PSG latest to report cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.enca.com/business/psg-latest-report-cyber-attack",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Terre des hommes victime d'une cyberattaque: des données de donateurs volées",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lematin.ch/story/lausanne-terre-des-hommes-a-ete-victime-d-une-cyberattaque-103686236",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Three huge retailers hit by cyber attack - 'card details may have been accessed'",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.express.co.uk/finance/personalfinance/2274596/the-range-wilko-homebase-cyber-attack",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Une cyberattaque frappe les transports lausannois",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.blick.ch/fr/suisse/romande/lausanne-une-panne-informatique-perturbe-les-tl/tsfvj1j",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Universidade da Madeira alvo de ataque informático",
+   "source": "ransomware.live disclosures",
+   "url": "https://sapo.pt/artigo/universidade-da-madeira-alvo-de-ataque-informatico-6b22702dcbea75d6edad83f1",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "BAI EUROPA ALVO DE ATAQUE INFORMÁTICO",
+   "source": "ransomware.live disclosures",
+   "url": "https://24horas.pt/noticia/bai-europa-alvo-de-ataque-informatico",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Titlisbahnen bestätigen Cyberangriff",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.watson.ch/digital/datenschutz/191617342-titlisbahnen-von-cybervorfall-betroffen-online-ticketverkauf-offline",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Doppelmayr: Was bisher bekannt ist",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.vol.at/doppelmayr-bestaetigt-cyberangriff-website-vorsorglich-offline/11673656",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf IT-Dienstleister Matrix 42 (Dez. 2026)",
+   "source": "ransomware.live disclosures",
+   "url": "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "australianaviation.com.au",
+   "source": "ransomware.live disclosures",
+   "url": "https://australianaviation.com.au/2026/12/alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Suomalaisten energiayhtiöiden käyttämä alihankkija joutui tietomurron kohteeksi",
+   "source": "ransomware.live disclosures",
+   "url": "https://yle.fi/a/74-20262697",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "जयपुर में साइबर हमला; सिनेमाघर का सर्वर हैक: हैकरों ने बुकिंग-स्क्रीनिंग का डाटा डिलीट किया, रिकवरी के बदले क्रिप्टो करेंसी में फिरौती मांगी - Jaipur News",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bhaskar.com/g/local/rajasthan/jaipur/news/cyber-attack-in-jaipur-cinema-server-hacked-dbp-139990251.html",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T14:38:16Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Alberta responding to cyber attack that exposed residents' information",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ctvnews.ca/edmonton/video/2026/12/17/alberta-responding-to-cyber-attack-that-exposed-residents-information/",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T15:31:32Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 152,
+  "groups": [
+   [
+    "bavacai",
+    82
+   ],
+   [
+    "n0n",
+    24
+   ],
+   [
+    "thegentlemen",
+    5
+   ],
+   [
+    "qilin",
+    4
+   ],
+   [
+    "play",
+    4
+   ],
+   [
+    "emperador",
+    4
+   ],
+   [
+    "lockbit5",
+    3
+   ],
+   [
+    "ailock",
+    2
+   ],
+   [
+    "endzone",
+    2
+   ],
+   [
+    "vortex",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-17",
+  "exploited": 12.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 1.8,
+  "kev": 3,
+  "claims": 152,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 3,
+  "top": "1Password autofill leaked name, email and partial card numbers",
+  "top_url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+ },
+ "sitreps": [
+  "sitreps/2026-12-17/153203Z.json"
+ ]
+}
