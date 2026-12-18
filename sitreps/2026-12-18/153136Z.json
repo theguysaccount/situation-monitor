@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-18T15:31:36Z",
+ "by": "Claude",
+ "headline": "Barracuda ESG zero-day exploited for root; Ping Identity PingAM and SonicWall SMA1000 under attack; critical LiteLLM Proxy flaws",
+ "bullets": [
+  {
+   "text": "New: Barracuda ESG CVE-2026-151754 is exploited as a zero-day to gain root and delete log entries, the third exploited ESG flaw since November. CISA added it to KEV on 12-17 with a federal due date of 12-20.",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+  },
+  {
+   "text": "New: a critical Ping Identity PingAM flaw, CVE-2026-133146, is exploited in attacks. It was added to KEV on 12-17 with a federal due date of 12-20.",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "text": "New: SonicWall warns a critical SMA1000 flaw is targeted in attacks and has released a fix. A second Anthropic-found Drupal core flaw, CVE-2026-154269, is also under attack (KEV 12-17, due 12-20).",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  {
+   "text": "New: critical LiteLLM Proxy flaws allow admin takeover and theft of the AI provider API keys the proxy holds.",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
+  {
+   "text": "Still active: NemesIIS (CVE-2026-142748) remains the top story across 10 outlets, from reconnaissance to ransomware. Cisco ASA/FTD CVE-2026-131524, FortiWeb CVE-2026-142383 and SAP NetWeaver CVE-2026-120017 stay exploited, KEV due 12-19.",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+  },
+  {
+   "text": "Breaches: 1Password traced its November breach to a fake job interview and will drop corporate Linux devices. The US State Department took some systems offline after a potential security incident.",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+  }
+ ],
+ "actions": [
+  "Patch Barracuda ESG (CVE-2026-151754) and check appliance logs for gaps; attackers delete log entries. Federal due date 12-20.",
+  "Patch Ping Identity PingAM (CVE-2026-133146) and Drupal core (CVE-2026-154269) by 12-20.",
+  "Apply SonicWall's SMA1000 fix now and restrict management access to the appliance.",
+  "Update LiteLLM Proxy, lock down its admin interface, and rotate the AI provider API keys it stores.",
+  "Finish the 12-16 KEV batch due 12-19: Cisco ASA/FTD, Windows IIS2Bleed, FortiWeb (audit admin accounts), SAP NetWeaver, Veeam SPC, F5 BIG-IP.",
+  "Warn engineers about fake job interviews delivering malware, the route into 1Password, and do not run take-home code on work machines."
+ ]
+}
