@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-19T15:51:07Z",
+ "by": "Claude",
+ "headline": "Eight Mitel MiCollab/MiVoice flaws exploited; Acronis cPanel backup plugin flaws under attack; Barracuda ESG zero-day still active",
+ "bullets": [
+  {
+   "text": "New: attackers are exploiting eight Mitel MiCollab and MiVoice flaws, including critical RCE bugs. CISA added them to KEV on 12-18 (CVE-2026-146888, -146879, -146868, -146859, -146857, -155117, -155111, -155112) with a federal due date of 12-21.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+  },
+  {
+   "text": "New: two Acronis Backup plugin flaws for cPanel are exploited against Linux hosting servers: CVE-2026-152070 (improper authorization) and CVE-2026-152079 (OS command injection). Added to KEV 12-18, federal due date 2027-01-01.",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
+  {
+   "text": "New: fake 'fixes' posted in GitHub bug reports for OpenAI Codex and Claude Code push malware to developers who run them.",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+  },
+  {
+   "text": "Still active: Barracuda ESG CVE-2026-151754 (root, log deletion), Ping Identity PingAM CVE-2026-133146 and Drupal core CVE-2026-154269 are due 12-20. SAP NetWeaver exploitation is confirmed within weeks of disclosure; NemesIIS, Cisco ASA/FTD and FortiWeb stay on the board.",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+  },
+  {
+   "text": "Redis confirmed a GitHub breach in which hijacked accounts reached a package signing key.",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+  },
+  {
+   "text": "Breaches: Quest Diagnostics (2.45M patients), Konami (up to 2.24M accounts), Deloitte (about 390,000 employees). Polish energy firms Orlen and Tauron report disruptive attacks; AdvancedMD took its healthcare software offline.",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+  }
+ ],
+ "actions": [
+  "Patch or isolate Mitel MiCollab and MiVoice now; restrict internet access to them and check for compromise. Federal due date 12-21.",
+  "Update the Acronis Backup cPanel plugin on hosting servers (CVE-2026-152070, CVE-2026-152079) and review those hosts for unexpected commands.",
+  "Patch Barracuda ESG, PingAM and Drupal core by 12-20; check ESG logs for gaps since attackers delete entries.",
+  "Tell engineers not to run 'fix' scripts or binaries posted in GitHub issue threads for AI coding tools; use official releases only.",
+  "If you consume Redis packages, verify signatures and watch for Redis guidance on the affected signing key.",
+  "Close out overdue 12-19 KEV items: SAP NetWeaver, Next.js CVE-2025-29927, Veeam SPC, F5 BIG-IP, Claris FileMaker, Liferay."
+ ]
+}
