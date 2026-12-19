@@ -1,0 +1,879 @@
+{
+ "schema": 1,
+ "date": "2026-12-18",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-18T00:54:20Z",
+    1,
+    576.3
+   ],
+   [
+    "2026-12-18T02:19:52Z",
+    1,
+    578.2
+   ],
+   [
+    "2026-12-18T06:55:21Z",
+    1,
+    597.5
+   ],
+   [
+    "2026-12-18T08:49:57Z",
+    1,
+    580.1
+   ],
+   [
+    "2026-12-18T14:12:06Z",
+    1,
+    615.4
+   ],
+   [
+    "2026-12-18T15:31:19Z",
+    1,
+    596.5
+   ],
+   [
+    "2026-12-18T15:32:30Z",
+    1,
+    612.0
+   ],
+   [
+    "2026-12-18T15:46:19Z",
+    1,
+    612.0
+   ],
+   [
+    "2026-12-18T19:09:17Z",
+    1,
+    586.6
+   ],
+   [
+    "2026-12-18T20:31:25Z",
+    2,
+    634.1
+   ],
+   [
+    "2026-12-18T22:57:42Z",
+    2,
+    602.6
+   ],
+   [
+    "2026-12-18T23:54:39Z",
+    2,
+    602.6
+   ]
+  ],
+  "hours_at_level": {
+   "1": 9,
+   "2": 3
+  },
+  "highest": 1,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 298,
+  "by_severity": {
+   "low": 26,
+   "medium": 204,
+   "high": 46,
+   "critical": 22
+  },
+  "by_type": {
+   "news": 78,
+   "ransomware": 180,
+   "community": 2,
+   "advisory": 3,
+   "breach": 24,
+   "kev": 10,
+   "vuln": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 9,
+   "reports": 15,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "lead": {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T15:01:11Z"
+   }
+  },
+  {
+   "name": "MiCollab",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 9,
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-155111"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18T17:44:35Z"
+   }
+  },
+  {
+   "name": "SAP NetWeaver",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "lead": {
+    "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
+    "url": "https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/",
+    "source": "Cybersecurity Dive",
+    "published": "2026-12-18T16:04:20Z"
+   }
+  },
+  {
+   "name": "Barracuda ESG",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "lead": {
+    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+    "source": "Help Net Security",
+    "published": "2026-12-18T13:02:58Z"
+   }
+  },
+  {
+   "name": "ASA",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "lead": {
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+    "source": "Help Net Security",
+    "published": "2026-12-17T12:30:04Z"
+   }
+  },
+  {
+   "name": "RandReaper",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+    "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+    "source": "CyberScoop",
+    "published": "2026-12-16T21:09:31Z"
+   }
+  },
+  {
+   "name": "FortiWeb",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "The Hacker News",
+    "published": "2026-12-17T05:16:22Z"
+   }
+  },
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18T06:00:54Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published": "2026-12-18T17:44:35Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": [
+    "CVE-2026-146888"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/",
+   "published": "2026-12-18T16:04:20Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+   "published": "2026-12-18T13:02:58Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": [
+    "CVE-2026-151754"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "published": "2026-12-18T12:02:23Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-18T11:41:57Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-18T11:24:48Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "published": "2026-12-18T09:16:32Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "published": "2026-12-18T09:12:30Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": [
+    "CVE-2026-151754"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "published": "2026-12-18T06:00:54Z",
+   "first_seen": "2026-12-18T06:55:21Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "published": "2026-12-18T05:21:43Z",
+   "first_seen": "2026-12-18T06:55:21Z",
+   "cves": [
+    "CVE-2026-138442"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "published": "2026-12-18T05:21:26Z",
+   "first_seen": "2026-12-18T06:55:21Z",
+   "cves": [
+    "CVE-2026-152654"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
+   "published": "2026-12-17T15:35:06Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "published": "2026-12-18T22:41:27Z",
+   "first_seen": "2026-12-18T22:57:42Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "published": "2026-12-18T21:36:22Z",
+   "first_seen": "2026-12-18T22:57:42Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "published": "2026-12-18T20:12:09Z",
+   "first_seen": "2026-12-18T20:31:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "published": "2026-12-18T19:54:51Z",
+   "first_seen": "2026-12-18T20:31:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "published": "2026-12-18T18:38:26Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published": "2026-12-18T17:45:31Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "published": "2026-12-18T17:04:15Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "source": "The Record",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-18T15:22:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": [
+    "CVE-2017-10271"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "source": "The Record",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "published": "2026-12-18T15:21:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "published": "2026-12-18T14:31:09Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "published": "2026-12-18T14:27:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "source": "The Record",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "published": "2026-12-18T14:20:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/",
+   "published": "2026-12-18T14:07:54Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "title": "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "title": "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-146857: Mitel MiCollab SQL Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-155111: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "title": "CVE-2026-155112: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+   "due": "2026-12-21",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Хостинг-провайдер AdminVPS в России стал жертвой кибератаки",
+   "source": "ransomware.live disclosures",
+   "url": "https://togliatti24.ru/technologies/view/hosting-provajder-adminvps-v-rossii-stal-zertvoj-kiberataki",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T08:49:57Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Empresa responsável pela Bimby alvo de ataque informático em Portugal. Dados de clientes divulgados - 24 Notícias",
+   "source": "ransomware.live disclosures",
+   "url": "https://24noticias.sapo.pt/atualidade/artigos/empresa-responsavel-pela-bimby-alvo-de-ataque-informatico-em-portugal-dados-de-clientes-divulgados",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T08:49:57Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Misstänkt ransomwareattack hos en av polisens systemleverantörer | Polisen",
+   "source": "ransomware.live disclosures",
+   "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Hackers stelen onderzoeksdata TU Delft, vermoedelijk in opdracht van een land",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.stadindex.nl/delft/3647529-hackers-van-ander-land-maakten-onderzoeksgegevens-tu-delft-buit",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberaanval treft Solidaris Brabant, gegevens gestolen: klanten na drie dagen nog niet persoonlijk verwittigd",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.hln.be/binnenland/solidaris-brabant-getroffen-door-cyberaanval-klanten-na-drie-dagen-nog-niet-persoonlijk-verwittigd~aa8305f5/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "'Hackeo' a la Agencia Tributaria: Hacienda confirma el robo de datos de contribuyentes",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.expansion.com/fiscal/2026/12/17/agencia-tributaria-sufrio-ciberataque-principios-diciembre.html",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "MRI Software cyber incident disrupts Colorado real estate transactions",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/ctm-econtracts-colorado-closing-delays/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "MCPS working to resolve isolated cybersecurity incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.kpax.com/news/missoula-county/mcps-working-to-resolve-isolated-cybersecurity-incident?ref=dysruptionhub.com",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T14:12:06Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "About 100,000 Énergir customers affected by cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ctvnews.ca/montreal/article/about-100000-energir-customers-affected-by-cyberattack/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Major loan platform used by brokers taken down in cyber incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.mpamag.com/au/news/general/major-loan-platform-used-by-brokers-taken-down-in-cyber-incident/601568",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=175003&spoke_date=20261217&co_id=2207",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:31:19Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Gefährliche Phishing-Welle betrifft Gastrobetriebe und ihre Kunden",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.watson.ch/digital/analyse/877245601-gefaehrliche-phishing-welle-betrifft-schweizer-gastrobetriebe-und-kunden",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Platonus после кибератаки: Миннауки не подтверждает утечку данных",
+   "source": "ransomware.live disclosures",
+   "url": "https://airpress.kz/technology/platonus-minnauki-utechka-ne-podtverzhdena/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Tullin kuvapankkeihin tehtiin tekoälyavusteinen tietomurto",
+   "source": "ransomware.live disclosures",
+   "url": "https://yle.fi/uutiset/lyhyesti/74-20262221",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberangriff auf Happe in Rheda legt IT-Systeme lahm",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.die-glocke.de/kreis-guetersloh/rheda-wiedenbrueck/artikel/cyberangriff-auf-happe-in-rheda-legt-it-systeme-lahm-1797504489",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Moraine investigating cybersecurity incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://dayton247now.com/news/local/moraine-investigating-cybersecurity-incident",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Province says 17,007 files taken in cyber incident involving Nova Scotia Health",
+   "source": "ransomware.live disclosures",
+   "url": "https://haligonia.ca/province-17007-files-taken-cyber-incident-nova-scotia-health-325488/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "蓝十字保险遭网络攻击 所有电子平台及应用程式暂停服务",
+   "source": "ransomware.live disclosures",
+   "url": "https://news.tvb.com/sc/1212479-%E8%93%9D%E5%8D%81%E5%AD%97%E4%BF%9D%E9%99%A9%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%89%80%E6%9C%89%E7%94%B5%E5%AD%90%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%9A%82%E5%81%9C%E6%9C%8D%E5%8A%A1",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Gli hacker bucano il sistema informatico dell’Air Campania: gestione interna in tilt per alcune ore",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ilmattino.it/avellino/hacker_bucano_sistema_informatico_air_campania-9957817.html",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Leon's Furniture Limited (LNF) Says Cyber Incident Impacted Black Friday Sales",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/tradingview:367f27015966a:0-leon-s-furniture-limited-lnf-says-cyber-incident-impacted-black-friday-sales/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Booking piraté : les données de vos pièces d'identité entre les mains de hackers ? Le mail qui alerte des clients",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.capital.fr/economie-politique/booking-pirate-les-donnees-de-vos-pieces-d-identite-entre-les-mains-de-hackers-le-mail-qui-alerte-des-clients-1532760",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T15:32:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack disrupts California’s Orange County Fire Authority website",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/orange-county-fire-authority-cyberattack/",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberangriff auf den Staatsschutz: Hacker hatten es wohl auf Spionagedaten abgesehen",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.sn.at/panorama/oesterreich/cyberangriff-auf-den-staatsschutz-hacker-hatten-es-wohl-auf-spionagedaten-abgesehen-art-689828",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T19:09:17Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 174,
+  "groups": [
+   [
+    "bavacai",
+    129
+   ],
+   [
+    "medusalocker",
+    10
+   ],
+   [
+    "nightspire",
+    6
+   ],
+   [
+    "rhysida",
+    4
+   ],
+   [
+    "2027 Dataleaks",
+    3
+   ],
+   [
+    "ransomhouse",
+    2
+   ],
+   [
+    "Sub-Rosa",
+    2
+   ],
+   [
+    "inc ransom",
+    2
+   ],
+   [
+    "climax",
+    2
+   ],
+   [
+    "vortex",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-18",
+  "exploited": 40.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 3.1,
+  "kev": 10,
+  "claims": 174,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "British tax agency was hacked and never told 8.5M people their data was stolen",
+  "top_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+ },
+ "sitreps": [
+  "sitreps/2026-12-18/153136Z.json"
+ ]
+}
