@@ -1,0 +1,472 @@
+{
+ "schema": 1,
+ "date": "2026-12-19",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-19T02:26:11Z",
+    2,
+    597.6
+   ],
+   [
+    "2026-12-19T05:12:32Z",
+    2,
+    598.2
+   ],
+   [
+    "2026-12-19T08:23:35Z",
+    2,
+    609.8
+   ],
+   [
+    "2026-12-19T10:51:05Z",
+    2,
+    611.0
+   ],
+   [
+    "2026-12-19T14:27:39Z",
+    2,
+    620.1
+   ],
+   [
+    "2026-12-19T15:40:25Z",
+    2,
+    625.7
+   ],
+   [
+    "2026-12-19T15:52:08Z",
+    2,
+    625.7
+   ],
+   [
+    "2026-12-19T15:54:16Z",
+    2,
+    625.7
+   ],
+   [
+    "2026-12-19T18:43:04Z",
+    2,
+    631.3
+   ],
+   [
+    "2026-12-19T19:50:17Z",
+    2,
+    630.7
+   ],
+   [
+    "2026-12-19T22:25:47Z",
+    2,
+    633.8
+   ],
+   [
+    "2026-12-19T23:01:14Z",
+    2,
+    633.8
+   ]
+  ],
+  "hours_at_level": {
+   "2": 12
+  },
+  "highest": 2,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 75,
+  "by_severity": {
+   "high": 11,
+   "medium": 59,
+   "low": 3,
+   "critical": 2
+  },
+  "by_type": {
+   "news": 17,
+   "ransomware": 51,
+   "community": 1,
+   "breach": 6
+  }
+ },
+ "situations": [
+  {
+   "name": "MiCollab",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 9,
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-155111"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18T17:44:35Z"
+   }
+  },
+  {
+   "name": "Barracuda ESG",
+   "severity": "critical",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "lead": {
+    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+    "source": "Help Net Security",
+    "published": "2026-12-18T13:02:58Z"
+   }
+  },
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "lead": {
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-19T12:58:06Z"
+   }
+  },
+  {
+   "name": "NemesIIS",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 7,
+   "cves": [],
+   "lead": {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T15:01:11Z"
+   }
+  },
+  {
+   "name": "1Password",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18T19:54:51Z"
+   }
+  },
+  {
+   "name": "Maximum-severity RCE flaw in Cisco firewalls under active attack…",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "lead": {
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+    "source": "Help Net Security",
+    "published": "2026-12-17T12:30:04Z"
+   }
+  },
+  {
+   "name": "SMA",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "lead": {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18T09:16:32Z"
+   }
+  },
+  {
+   "name": "PHP",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "source": "BleepingComputer",
+    "published": "2026-12-17T16:38:25Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "published": "2026-12-19T12:58:06Z",
+   "first_seen": "2026-12-19T14:27:39Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "published": "2026-12-19T06:49:06Z",
+   "first_seen": "2026-12-19T08:23:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+   "published": "2026-12-19T20:38:37Z",
+   "first_seen": "2026-12-19T22:25:47Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+   "published": "2026-12-19T16:15:43Z",
+   "first_seen": "2026-12-19T18:43:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "published": "2026-12-19T15:26:32Z",
+   "first_seen": "2026-12-19T15:40:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "published": "2026-12-19T15:26:32Z",
+   "first_seen": "2026-12-19T18:43:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-19T15:17:34Z",
+   "first_seen": "2026-12-19T15:40:25Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Never-before-seen cyberweapon used in US water system attacks",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+   "published": "2026-12-19T13:11:30Z",
+   "first_seen": "2026-12-19T14:27:39Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+   "published": "2026-12-19T13:11:13Z",
+   "first_seen": "2026-12-19T14:27:39Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "published": "2026-12-19T07:23:54Z",
+   "first_seen": "2026-12-19T08:23:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "published": "2026-12-19T06:57:04Z",
+   "first_seen": "2026-12-19T08:23:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Southold online tax and recreation payments down after cyber incident - The Suffolk Times",
+   "source": "ransomware.live disclosures",
+   "url": "https://suffolktimes.timesreview.com/2026/12/southold-online-tax-and-recreation-payments-down-after-cyber-incident/",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T10:51:05Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Įsilaužta į vienos poliklinikos serverį: siunčia žinią apie pacientų duomenys",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tv3.lt/naujiena/lietuva/isilauzta-i-vienos-poliklinikos-serveri-siuncia-zinia-apie-pacientu-duomenys-n1578278",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T10:51:05Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "రాష్ట్ర గిడ్డంగుల సంస్థ సాఫ్ట్వేర్పై సైబర్ దాడి",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.eenadu.net/telugu-news/crime/general/0399/126230975",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T08:23:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Southold online tax and recreation payments down after cyber incident - The Suffolk Times",
+   "source": "ransomware.live disclosures",
+   "url": "https://suffolktimes.timesreview.com/2026/12/southold-online-tax-and-recreation-payments-down-after-cyber-incident/",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T10:51:05Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Įsilaužta į vienos poliklinikos serverį: siunčia žinią apie pacientų duomenys",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tv3.lt/naujiena/lietuva/isilauzta-i-vienos-poliklinikos-serveri-siuncia-zinia-apie-pacientu-duomenys-n1578278",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T10:51:05Z",
+   "cves": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Центральная поликлиника столкнулась с кибератакой: выясняют, каких данных это коснулось",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.delfi.lt/ru/news/lithuania/centralnaya-poliklinika-stolknulas-s-kiberatakoy-vyyasnyayut-kakih-dannyh-eto-kosnulos-120350350",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T10:51:05Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque chez alwaysdata : toutes les données hébergées exposées",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T15:40:25Z",
+   "cves": []
+  },
+  {
+   "severity": "low",
+   "type": "breach",
+   "title": "Banking News: सरकारी बैंक के सिस्टम पर साइबर हमले की आशंका, ग्राहकों के पैसे पर क्या होगा असर?",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.punjabkesari.in/business/news/bank-of-maharashtra-cyber-threat-to-public-sector-bank-s-2410892",
+   "published": "2026-12-19T00:00:00Z",
+   "first_seen": "2026-12-19T15:40:25Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 52,
+  "groups": [
+   [
+    "bavacai",
+    34
+   ],
+   [
+    "metaencryptor",
+    5
+   ],
+   [
+    "ven0m",
+    2
+   ],
+   [
+    "endzone",
+    2
+   ],
+   [
+    "Sub-Rosa",
+    1
+   ],
+   [
+    "ransomhouse",
+    1
+   ],
+   [
+    "qilin",
+    1
+   ],
+   [
+    "barracuda",
+    1
+   ],
+   [
+    "black nevas",
+    1
+   ],
+   [
+    "falcon",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-19",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 1.2,
+  "kev": 0,
+  "claims": 52,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "1Password to stop using Linux devices after fake job interview led to breach",
+  "top_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+ },
+ "sitreps": [
+  "sitreps/2026-12-19/155107Z.json"
+ ]
+}
