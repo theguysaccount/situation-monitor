@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-20T15:31:41Z",
+ "by": "Claude",
+ "headline": "Mitel MiCollab KEV deadline is tomorrow; Barracuda ESG, PingAM and Drupal due today; Nestlé and Alberta breaches disclosed",
+ "bullets": [
+  {
+   "text": "Mitel has published details on the eight exploited MiCollab and MiVoice flaws as CISA warns. All eight are in KEV (including CVE-2026-146888, -146879, -146868) with a federal due date of 12-21, tomorrow.",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+  },
+  {
+   "text": "Due today (12-20): Barracuda ESG CVE-2026-151754 (attackers gain root and delete log entries), Ping Identity PingAM CVE-2026-133146 and Drupal core CVE-2026-154269. SonicWall also warns its SMA1000 flaw CVE-2026-152654 is targeted.",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+  },
+  {
+   "text": "Still active: two exploited Acronis Backup cPanel plugin flaws, CVE-2026-152070 and CVE-2026-152079, hit Linux hosting servers. KEV due date 2027-01-01.",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
+  {
+   "text": "New: a researcher writeup describes a zero-day RCE in Zoom's custom video codec. The brief gives no CVE or fixed version yet.",
+   "url": "https://mrbruh.com/zoom/#exploitation"
+  },
+  {
+   "text": "Developer supply chain: fake 'fixes' in GitHub issues for OpenAI Codex and Claude Code push malware, and Redis confirmed hijacked GitHub accounts reached a package signing key.",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+  },
+  {
+   "text": "Breaches: Nestlé (1,048,287 accounts added to Have I Been Pwned), about 350,000 Albertans possibly affected by a provincial cyberattack, and Oxnard Union confirmed a breach. Quest Diagnostics, Konami and Deloitte remain on the board.",
+   "url": "https://haveibeenpwned.com/Breach/Nestle"
+  }
+ ],
+ "actions": [
+  "Patch or isolate Mitel MiCollab and MiVoice before the 12-21 KEV deadline; block internet exposure and check for compromise.",
+  "Finish Barracuda ESG, PingAM and Drupal core patching today; check ESG logs for gaps, since attackers delete entries.",
+  "Patch SonicWall SMA1000 (CVE-2026-152654) and the Acronis Backup cPanel plugin (CVE-2026-152070, -152079).",
+  "Watch for a Zoom advisory on the video codec RCE and update Zoom clients as soon as a fixed release ships.",
+  "Tell engineers to run only official releases of AI coding tools, never 'fix' scripts from GitHub issues; verify Redis package signatures.",
+  "If staff use Nestlé accounts, expect related phishing and push password resets where the same credentials are reused."
+ ]
+}
