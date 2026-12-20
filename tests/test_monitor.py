@@ -328,16 +328,14 @@ class Rendering(unittest.TestCase):
         self.assertIn('href="llms.txt"', head)
         self.assertIn('property="og:image"', head)
 
-    def test_robots_pricing_and_lead_outputs(self):
+    def test_robots_and_lead_outputs(self):
         robots = m.robots_txt("https://thesituationmonitor.org/")
         for bot in ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "PerplexityBot", "Google-Extended"):
             self.assertIn(f"User-agent: {bot}", robots)
         self.assertIn("Disallow: /app.html", robots)
-        pricing = m.pricing_page(self.data, {})
-        self.assertIn("Compare Public Board vs. Paid Threat Feeds", pricing)
-        self.assertIn('"@type": "BreadcrumbList"', pricing)
-        self.assertIn("https://buy.stripe.com/eVq8wQ1iOfIwaD21Frd7t0e", pricing)
-        self.assertIn('id="sticky-bar"', pricing)
+        head = m.page_head(self.data, {})
+        self.assertNotIn("OfferCatalog", head)
+        self.assertNotIn("buy.stripe.com", head)
         lead = m.lead_page(self.data, {})
         self.assertIn("rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org", lead)
         self.assertIn('"@type": "FAQPage"', lead)
@@ -345,6 +343,8 @@ class Rendering(unittest.TestCase):
         self.assertIn("https://rsio.org/vision#join", lead)
         self.assertIn("https://persist.org/apply-to-cofoundathon", lead)
         self.assertIn('data-vital-event="operator_applied"', lead)
+        self.assertNotIn("buy.stripe.com", lead)
+        self.assertNotIn("/pricing", lead)
 
     def test_master_prompt_template_has_its_parts(self):
         parts = m.load_prompt_parts()
