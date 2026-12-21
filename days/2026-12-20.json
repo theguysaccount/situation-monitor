@@ -1,0 +1,446 @@
+{
+ "schema": 1,
+ "date": "2026-12-20",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-20T01:18:27Z",
+    2,
+    633.8
+   ],
+   [
+    "2026-12-20T01:55:50Z",
+    2,
+    634.4
+   ],
+   [
+    "2026-12-20T05:08:14Z",
+    2,
+    634.4
+   ],
+   [
+    "2026-12-20T06:49:01Z",
+    2,
+    634.4
+   ],
+   [
+    "2026-12-20T08:10:30Z",
+    2,
+    631.9
+   ],
+   [
+    "2026-12-20T13:37:27Z",
+    2,
+    634.4
+   ],
+   [
+    "2026-12-20T14:36:16Z",
+    2,
+    634.4
+   ],
+   [
+    "2026-12-20T15:31:22Z",
+    2,
+    643.0
+   ],
+   [
+    "2026-12-20T15:32:27Z",
+    2,
+    643.0
+   ],
+   [
+    "2026-12-20T18:41:35Z",
+    2,
+    644.8
+   ],
+   [
+    "2026-12-20T18:51:41Z",
+    2,
+    644.8
+   ],
+   [
+    "2026-12-20T22:24:02Z",
+    2,
+    644.6
+   ]
+  ],
+  "hours_at_level": {
+   "2": 12
+  },
+  "highest": 2,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 50,
+  "by_severity": {
+   "low": 5,
+   "medium": 37,
+   "high": 8
+  },
+  "by_type": {
+   "news": 8,
+   "ransomware": 27,
+   "breach": 14,
+   "community": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "MiCollab",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 10,
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-155111"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18T17:44:35Z"
+   }
+  },
+  {
+   "name": "Acronis Backup",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "lead": {
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-19T12:58:06Z"
+   }
+  },
+  {
+   "name": "Barracuda ESG",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "lead": {
+    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+    "source": "Help Net Security",
+    "published": "2026-12-18T13:02:58Z"
+   }
+  },
+  {
+   "name": "SMA",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "lead": {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18T09:16:32Z"
+   }
+  },
+  {
+   "name": "1Password",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18T19:54:51Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "published": "2026-12-20T11:00:00Z",
+   "first_seen": "2026-12-20T13:37:27Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Nestlé: 1,048,287 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/Nestle",
+   "published": "2026-12-20T07:18:08Z",
+   "first_seen": "2026-12-20T08:10:30Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Home Affairs hit by cyber incident as Woolies reveals stock shortages",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.dailymail.com/news/article-16382981/department-home-affairs-cyber-incident-online-services-offline.html",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack disrupts Parchment transcript ordering and credential services",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/parchment-transcript-services-cyberattack/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity incident at Michigan Department of Education disrupts testing preparations",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/michigan-education-cyber-incident-testing/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident disrupts victim alerts, email at White County Sheriff's Office in Illinois",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/white-county-illinois-cyber-incident/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Solar power scheme used by 850,000 taken offline by cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.telegraph.co.uk/business/2026/12/20/solar-power-scheme-used-850000-taken-offline-cyber-attack/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "community",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "source": "Hacker News",
+   "url": "https://mrbruh.com/zoom/#exploitation",
+   "published": "2026-12-19T23:40:53Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Nestlé: 1,048,287 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/Nestle",
+   "published": "2026-12-20T07:18:08Z",
+   "first_seen": "2026-12-20T08:10:30Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Bpost cyberbeveiligingsincident: verschillende postpunten en webshops kunnen geen nieuwe verzendingen aanmaken",
+   "source": "ransomware.live disclosures",
+   "url": "https://nnieuws.be/artikel/bpost-cyberbeveiligingsincident-verschillende-postpunten-en-webshops-kunnen-geen-nieuwe",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "證期權",
+   "source": "ransomware.live disclosures",
+   "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6396814001&PU=0010",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Home Affairs hit by cyber incident as Woolies reveals stock shortages",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.dailymail.com/news/article-16382981/department-home-affairs-cyber-incident-online-services-offline.html",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Κυβερνοεπίθεση στον Σκλαβενίτη – Οι χάκερς απέσπασαν στοιχεία εργαζομένων",
+   "source": "ransomware.live disclosures",
+   "url": "https://slpress.gr/koinonia/kivernoepithesi-ston-sklaveniti-oi-xakers-apespasan-stoixeia-ergazomenon/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Retro Gamer: ciberataque, datos de clientes y phishing",
+   "source": "ransomware.live disclosures",
+   "url": "https://karlobag.eu/es/tecnologia/ciberataque-a-retro-gamer-datos-de-clientes-en-riesgo-y-alerta-por-phishing-y-ca-pi9n6/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T15:31:22Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Cyberattaque: données de fonctionnaires valaisans dérobées",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.swissinfo.ch/fre/cyberattaque%3A-donn%C3%A9es-de-fonctionnaires-valaisans-d%C3%A9rob%C3%A9es/92573708",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Users Unable to Access AdvancedMD Services",
+   "source": "ransomware.live disclosures",
+   "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattack disrupts Parchment transcript ordering and credential services",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/parchment-transcript-services-cyberattack/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity incident at Michigan Department of Education disrupts testing preparations",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/michigan-education-cyber-incident-testing/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyber incident disrupts victim alerts, email at White County Sheriff's Office in Illinois",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/white-county-illinois-cyber-incident/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Solar power scheme used by 850,000 taken offline by cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.telegraph.co.uk/business/2026/12/20/solar-power-scheme-used-850000-taken-offline-cyber-attack/",
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T18:41:35Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 26,
+  "groups": [
+   [
+    "ven0m",
+    5
+   ],
+   [
+    "rhysida",
+    3
+   ],
+   [
+    "Barracuda",
+    3
+   ],
+   [
+    "sanguis",
+    3
+   ],
+   [
+    "Wallstreet",
+    2
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "Eclipse",
+    1
+   ],
+   [
+    "Alduin",
+    1
+   ],
+   [
+    "kazu",
+    1
+   ],
+   [
+    "lockbit5",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-20",
+  "exploited": 0.0,
+  "ransomware": 6.5,
+  "breaches": 2.5,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 26,
+  "breach_count": 1,
+  "accounts": 1048287,
+  "stories": 0,
+  "top": "Nestlé: 1,048,287 accounts",
+  "top_url": "https://haveibeenpwned.com/Breach/Nestle"
+ },
+ "sitreps": [
+  "sitreps/2026-12-20/153141Z.json"
+ ]
+}
