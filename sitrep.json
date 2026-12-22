@@ -1,39 +1,39 @@
 {
- "written_at": "2026-12-22T05:07:09Z",
+ "written_at": "2026-12-22T15:25:06Z",
  "by": "Claude",
- "headline": "Apple patches exploited iPhone zero-day; SonicWall SMA 1000 exploitation attempts; Ivanti and ClickDimensions take SaaS offline",
+ "headline": "Exploited iPhone zero-day patched; Yodeck cloud breach pushes malware to customer screens; Ivanti ITSM cloud offline",
  "bullets": [
   {
-   "text": "New: Apple patched an iPhone zero-day, CVE-2026-145459, suspected of exploitation in targeted attacks. The brief gives no fixed iOS version.",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+   "text": "Apple's iPhone zero-day, CVE-2026-145459, is now reported as exploited in a highly targeted attack; BleepingComputer describes it as a MobileBackup flaw. The brief gives no fixed iOS version.",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
   },
   {
-   "text": "SonicWall flags attempted exploitation of a critical SMA 1000 flaw; this is the second SonicWall SMA warning on the board in a week.",
+   "text": "New: attackers breached Yodeck's cloud and pushed malware to devices running customers' screens. Customer data was also exposed.",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+  },
+  {
+   "text": "Ivanti shut down its ITSM cloud services after an attack now described as AI-driven. Earlier reporting said attackers used stolen credentials to access Microsoft 365.",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+  },
+  {
+   "text": "New: a hacking campaign using AI agents is targeting US and European defense industries.",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+  },
+  {
+   "text": "New: a cyberattack disrupted a healthcare platform used by 65,000 US practitioners.",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+  },
+  {
+   "text": "Still active: SonicWall SMA 1000, where a critical flaw has drawn exploitation attempts.",
    "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/"
-  },
-  {
-   "text": "SaaS compromises: Ivanti took Cloud ITSM offline after attackers used stolen credentials to reach Microsoft 365, and ClickDimensions took its platform offline as hackers abused app secrets across 18 tenants.",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-  },
-  {
-   "text": "Still active: Mitel MiCollab and MiVoice (eight KEV entries, due date 12-21 has now passed) and the Acronis Backup cPanel plugin flaws CVE-2026-152070 and CVE-2026-152079 (due 2027-01-01).",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
-  },
-  {
-   "text": "Supply chain: nearly 5,000 fake AI agent skills flooded skills.sh rankings to spread a Windows infostealer. Apache Traffic Server also patched max-severity flaws.",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-  },
-  {
-   "text": "Breaches: Yazio (26.5 million users), Quest Diagnostics (2.45 million people), a Coinbase vendor breach exposing KYC data, and Eurostar via a third-party software provider.",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
   }
  ],
  "actions": [
-  "Push the latest iOS update to managed iPhones today for CVE-2026-145459.",
-  "Patch SonicWall SMA 1000 now and review its logs for exploitation attempts.",
-  "If you use Ivanti Cloud ITSM or ClickDimensions, rotate integration secrets and review Microsoft 365 sign-ins and app consents.",
-  "Confirm Mitel MiCollab/MiVoice is patched or offline; the KEV deadline has passed. Patch the Acronis cPanel plugin.",
-  "Install AI agent skills only from publishers you trust; do not rely on skills.sh rankings.",
-  "Upgrade Apache Traffic Server to a release that fixes the max-severity flaws."
+  "Push Apple's latest iOS update to managed iPhones today for CVE-2026-145459.",
+  "If you use Yodeck, isolate its player devices, check them for malware and rotate any credentials they hold.",
+  "If you use Ivanti Cloud ITSM, rotate integration secrets and review Microsoft 365 sign-ins.",
+  "Patch SonicWall SMA 1000 and review its logs for exploitation attempts.",
+  "Confirm Mitel MiCollab and MiVoice are patched or offline; the CISA KEV due date was 2026-12-21.",
+  "Search Python environments and lockfiles for pymilvus 3.0.6, listed as malicious in the GitHub Advisory Database."
  ]
 }
