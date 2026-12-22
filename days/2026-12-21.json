@@ -1,0 +1,440 @@
+{
+ "schema": 1,
+ "date": "2026-12-21",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-21T01:33:54Z",
+    2,
+    525.5
+   ],
+   [
+    "2026-12-21T07:55:14Z",
+    2,
+    510.3
+   ],
+   [
+    "2026-12-21T09:28:04Z",
+    2,
+    498.7
+   ],
+   [
+    "2026-12-21T17:55:03Z",
+    2,
+    448.8
+   ],
+   [
+    "2026-12-21T19:53:22Z",
+    2,
+    448.2
+   ]
+  ],
+  "hours_at_level": {
+   "2": 5
+  },
+  "highest": 2,
+  "lowest": 2
+ },
+ "first_seen": {
+  "count": 139,
+  "by_severity": {
+   "medium": 84,
+   "high": 33,
+   "low": 20,
+   "critical": 2
+  },
+  "by_type": {
+   "ransomware": 74,
+   "news": 57,
+   "advisory": 1,
+   "breach": 7
+  }
+ },
+ "situations": [],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "SonicWall flags attempted exploitation of critical SMA 1000 flaw",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/",
+   "published": "2026-12-21T15:36:08Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "published": "2026-12-21T03:53:54Z",
+   "first_seen": "2026-12-21T07:55:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published": "2026-12-21T19:02:59Z",
+   "first_seen": "2026-12-21T19:53:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21T18:53:31Z",
+   "first_seen": "2026-12-21T19:53:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published": "2026-12-21T18:09:44Z",
+   "first_seen": "2026-12-21T19:53:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published": "2026-12-21T17:56:57Z",
+   "first_seen": "2026-12-21T19:53:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "source": "The Record",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "published": "2026-12-21T16:15:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "published": "2026-12-21T16:01:21Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "published": "2026-12-21T15:26:55Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "published": "2026-12-21T15:26:55Z",
+   "first_seen": "2026-12-21T19:53:22Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "source": "The Record",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "published": "2026-12-21T15:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+   "published": "2026-12-21T14:56:40Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+   "published": "2026-12-21T14:34:12Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "published": "2026-12-21T13:45:35Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "source": "The Record",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "published": "2026-12-21T13:15:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "published": "2026-12-21T13:10:55Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/",
+   "published": "2026-12-21T13:07:07Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+   "published": "2026-12-21T12:59:31Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "published": "2026-12-21T12:56:24Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published": "2026-12-21T12:29:54Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "published": "2026-12-21T12:21:36Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "European railway operator Eurostar discloses data breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "published": "2026-12-21T11:38:02Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "published": "2026-12-21T11:30:25Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+   "source": "WIRED Security",
+   "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+   "published": "2026-12-21T11:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "published": "2026-12-21T10:40:10Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Portugal’s largest bank latest victim in string of cyber attacks across Europe",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.independent.co.uk/news/world/europe/portugal-caixa-geral-de-depositos-cyber-attack-b3106426.html",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Direction Générale du Trafic (DGT) en Espagne discloses a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://x.com/DGTes/status/2135038574185623824",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Shree Renuka Sugars Hit by Ransomware Attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://money.rediff.com/news/market/shree-renuka-sugars-hit-by-ransomware-attack/60513320261221",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Security Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://status.cloud.scylladb.com/incidents/8fs1nfq141x0",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Argenta victime d’une cyberattaque",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.lecho.be/entreprises/banques/argenta-victime-d-une-cyberattaque/10710149.html",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Λιβύη: Κυβερνοεπίθεση διέκοψε εν μέρει την πρόσβαση σε κυβερνητικούς ιστότοπους",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.ethnos.gr/World/article/439210/libyhkybernoepitheshdiekopseenmereithnprosbashsekybernhtikoysistotopoys",
+   "published": "2026-12-21T00:00:00Z",
+   "first_seen": "2026-12-21T17:55:03Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 85,
+  "groups": [
+   [
+    "2027 dataleaks",
+    30
+   ],
+   [
+    "N0n",
+    20
+   ],
+   [
+    "space bears",
+    4
+   ],
+   [
+    "dark project",
+    4
+   ],
+   [
+    "global secret group",
+    3
+   ],
+   [
+    "aoqin leaks",
+    2
+   ],
+   [
+    "rhysida",
+    2
+   ],
+   [
+    "Aoqin",
+    2
+   ],
+   [
+    "payoutsking",
+    2
+   ],
+   [
+    "moneymessage",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-21",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 85,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "",
+  "top_url": ""
+ },
+ "sitreps": []
+}
