@@ -1,39 +1,39 @@
 {
- "written_at": "2026-12-22T15:25:06Z",
+ "written_at": "2026-12-23T15:31:52Z",
  "by": "Claude",
- "headline": "Exploited iPhone zero-day patched; Yodeck cloud breach pushes malware to customer screens; Ivanti ITSM cloud offline",
+ "headline": "ServiceNow AI Platform zero-day exploited; critical Trellix flaws linked to zero-day attacks; Ivanti ITSM cloud shut down after attack",
  "bullets": [
   {
-   "text": "Apple's iPhone zero-day, CVE-2026-145459, is now reported as exploited in a highly targeted attack; BleepingComputer describes it as a MobileBackup flaw. The brief gives no fixed iOS version.",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   "text": "New: ServiceNow warns that an AI Platform zero-day is being exploited. CISA added CVE-2026-138442, an unsafe reflection flaw, to KEV on 2026-12-22 with a federal due date of 2026-12-25.",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
   },
   {
-   "text": "New: attackers breached Yodeck's cloud and pushed malware to devices running customers' screens. Customer data was also exposed.",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/"
+   "text": "New: critical Trellix vulnerabilities have been linked to zero-day attacks. The brief gives no CVEs, affected products or fixed versions.",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
   },
   {
-   "text": "Ivanti shut down its ITSM cloud services after an attack now described as AI-driven. Earlier reporting said attackers used stolen credentials to access Microsoft 365.",
-   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+   "text": "New: Redis confirmed that stolen credentials were used to gain unauthorized access after a breach.",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
   },
   {
-   "text": "New: a hacking campaign using AI agents is targeting US and European defense industries.",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+   "text": "Ivanti's ITSM cloud shutdown remains the most widely covered story. New reporting says the attackers signed in to Microsoft tenants using app secrets they created themselves.",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   },
   {
-   "text": "New: a cyberattack disrupted a healthcare platform used by 65,000 US practitioners.",
-   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+   "text": "Still active: Apple's exploited iOS and iPadOS zero-day, CVE-2026-145459, is now in CISA KEV with a federal due date of 2026-12-25. The brief gives no fixed version.",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
   },
   {
-   "text": "Still active: SonicWall SMA 1000, where a critical flaw has drawn exploitation attempts.",
-   "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/"
+   "text": "New: Microsoft published defensive guidance for a critical JSON.parse vulnerability in Node.js, CVE-2026-143945.",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
   }
  ],
  "actions": [
-  "Push Apple's latest iOS update to managed iPhones today for CVE-2026-145459.",
-  "If you use Yodeck, isolate its player devices, check them for malware and rotate any credentials they hold.",
-  "If you use Ivanti Cloud ITSM, rotate integration secrets and review Microsoft 365 sign-ins.",
-  "Patch SonicWall SMA 1000 and review its logs for exploitation attempts.",
-  "Confirm Mitel MiCollab and MiVoice are patched or offline; the CISA KEV due date was 2026-12-21.",
-  "Search Python environments and lockfiles for pymilvus 3.0.6, listed as malicious in the GitHub Advisory Database."
+  "Confirm your ServiceNow instances are patched for CVE-2026-138442 and review them for signs of exploitation.",
+  "If you run Trellix products, check the vendor's advisories and apply the available fixes.",
+  "Search Python environments, images and lockfiles for pymilvus 3.0.6, listed as malicious; where found, remove it and rotate exposed credentials.",
+  "If you use Ivanti Cloud ITSM, audit Microsoft Entra app registrations for secrets you did not create, and rotate integration credentials.",
+  "Push Apple's latest iOS and iPadOS updates to managed devices for CVE-2026-145459.",
+  "Inventory Node.js services and follow Microsoft's guidance for CVE-2026-143945."
  ]
 }
