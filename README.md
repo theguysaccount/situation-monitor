@@ -42,7 +42,7 @@ python3 -m http.server 8765 --directory site
 Then open http://localhost:8765. Other modes: `--summary` (JSON summary for
 automation), `--brief` (the current situation as text), `--rebuild` (re-render
 from the last sweep without fetching), `--no-alerts`, `--test-alert`, and the
-analyst's `--from-site [--wait SECONDS]` and `--apply-sitrep` (below).
+analyst's `--from-site [--wait SECONDS]` (below).
 
 Each sweep writes:
 
@@ -175,8 +175,7 @@ pipeline (the GitHub sweep) and one memory (its Actions cache). Each run:
 
 1. starts the GitHub sweep, then runs `monitor.py --from-site --wait 150`, which waits for that sweep to go live, downloads the published `changes.json`, `situation.json` with `more.json` (joined back into the whole board) and `live.json`, and reports as JSON what was first seen since the analyst last looked (its only memory is `state/analyst.json`)
 2. rewrites the SITREP from `monitor.py --brief` (the published board as text) when there are new critical or high reports, the level changes, or the SITREP is over 6 hours old, and commits it here as `sitrep.json` (the push redeploys the site)
-3. runs `monitor.py --apply-sitrep` and pushes the published `live.json`, carrying the new SITREP, into a private live copy of the site on claude.ai
-4. sends the maintainer a push notification when something new is critical or on the watchlist
+3. sends the maintainer a push notification when something new is critical or on the watchlist
 
 So every fact in a SITREP is already on the public board when it is written, and every
 timestamp comes from GitHub's or the site's clocks, not the Mac's.
