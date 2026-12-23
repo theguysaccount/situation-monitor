@@ -96,8 +96,8 @@ owner's Mac that fast-forwards its checkout to `main`, starts the GitHub sweep, 
 `monitor.py --from-site --wait 150`. That waits for the sweep to deploy and reads what the site published;
 the Mac sweeps nothing and keeps no board of its own (only `state/analyst.json`: the newest first-seen
 time and level it has reported). It rewrites the SITREP from the published board when something new is
-critical or high, the level changes or the SITREP is over 6 hours old, commits `sitrep.json`, syncs the
-private claude.ai live copy from the published `live.json` (`--apply-sitrep` adds the new SITREP), and
-sends the owner a push notification for new critical or watchlisted items. If GitHub's memory is reset
-(an evicted cache), the analyst treats the next look as a baseline instead of alerting on everything. If
-it is ever moved to a cloud routine, keep its one rule: it commits only `sitrep.json`.
+critical or high, the level changes or the SITREP is over 6 hours old, commits `sitrep.json`, and sends
+the owner a push notification for new critical or watchlisted items. If GitHub's memory is reset (an
+evicted cache), the analyst treats the next look as a baseline instead of alerting on everything. If it is
+ever moved to a cloud routine, keep its one rule: it commits only `sitrep.json`. It no longer syncs the
+private claude.ai copy (dropped Dec 14, 2026), so `--apply-sitrep` and `--save-db-version` are unused.
