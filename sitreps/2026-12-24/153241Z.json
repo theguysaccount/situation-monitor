@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-24T15:32:41Z",
+ "by": "Claude",
+ "headline": "PaperCut NG and MF hit by zero-day attacks; Trellix HX, Quantum CatDV and Movable Type flaws also exploited",
+ "bullets": [
+  {
+   "text": "New: PaperCut NG and MF servers are being targeted in AI-assisted zero-day attacks. The brief gives no CVE or fixed version.",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+  },
+  {
+   "text": "Update: the exploited Trellix flaws are now identified as three critical bugs in Trellix HX, including a CVSS 10.0 command execution flaw. The report is tagged CVE-2026-107101.",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+  },
+  {
+   "text": "New: attackers are using two Quantum CatDV zero-days, CVE-2026-156441 and CVE-2026-156442, to create admin accounts and write files. CISA added both to KEV on 2026-12-23 with a federal due date of 2026-12-26.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+  },
+  {
+   "text": "New: three Movable Type vulnerabilities are being exploited. CISA KEV lists two Movable Type flaws, CVE-2026-125615 (OS command injection) and CVE-2026-144980, both due 2026-12-26.",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+  },
+  {
+   "text": "New: a critical MongoDB Ops Manager flaw, CVE-2026-155101, lets unauthenticated attackers reset admin passwords. The brief does not report exploitation.",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  },
+  {
+   "text": "Still active: the exploited ServiceNow AI Platform zero-day, CVE-2026-138442, has a federal due date of 2026-12-25.",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  }
+ ],
+ "actions": [
+  "Find PaperCut NG and MF servers, restrict network access to them, and follow PaperCut's advisory.",
+  "Apply Trellix's fixes for HX and review HX servers for signs of compromise.",
+  "Patch or isolate Quantum CatDV servers, then check them for unknown admin accounts and unexpected files.",
+  "Update or take offline exposed Movable Type installations and inspect them for signs of compromise.",
+  "Restrict access to MongoDB Ops Manager, apply the vendor's fix for CVE-2026-155101, and review admin password resets.",
+  "Confirm ServiceNow instances are patched for CVE-2026-138442, and Apple devices for CVE-2026-145459; both are due 2026-12-25."
+ ]
+}
