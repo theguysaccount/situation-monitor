@@ -1,0 +1,581 @@
+{
+ "schema": 1,
+ "date": "2026-12-23",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-23T01:24:05Z",
+    3,
+    242.2
+   ],
+   [
+    "2026-12-23T02:41:35Z",
+    5,
+    242.8
+   ],
+   [
+    "2026-12-23T07:52:20Z",
+    5,
+    254.7
+   ],
+   [
+    "2026-12-23T10:38:02Z",
+    4,
+    267.3
+   ],
+   [
+    "2026-12-23T15:31:21Z",
+    4,
+    265.2
+   ],
+   [
+    "2026-12-23T15:33:27Z",
+    4,
+    265.2
+   ],
+   [
+    "2026-12-23T15:48:15Z",
+    4,
+    264.2
+   ],
+   [
+    "2026-12-23T18:02:10Z",
+    4,
+    268.0
+   ],
+   [
+    "2026-12-23T21:19:48Z",
+    4,
+    286.4
+   ],
+   [
+    "2026-12-23T23:21:51Z",
+    4,
+    281.4
+   ]
+  ],
+  "hours_at_level": {
+   "3": 1,
+   "5": 2,
+   "4": 7
+  },
+  "highest": 3,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 171,
+  "by_severity": {
+   "low": 24,
+   "medium": 104,
+   "high": 35,
+   "critical": 8
+  },
+  "by_type": {
+   "news": 67,
+   "ransomware": 93,
+   "breach": 3,
+   "advisory": 3,
+   "kev": 4,
+   "community": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "ITSM",
+   "severity": "critical",
+   "outlets": 8,
+   "reports": 8,
+   "cves": [],
+   "lead": {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-23T12:29:14Z"
+   }
+  },
+  {
+   "name": "Apple CVE-2026-145459",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "lead": {
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-22T07:06:58Z"
+   }
+  },
+  {
+   "name": "ServiceNow",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "lead": {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-23T09:34:17Z"
+   }
+  },
+  {
+   "name": "iPhone",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "lead": {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "published": "2026-12-22T02:39:40Z"
+   }
+  },
+  {
+   "name": "AI-powered",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-23T15:00:10Z"
+   }
+  },
+  {
+   "name": "USPS",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+    "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+    "source": "CyberScoop",
+    "published": "2026-12-22T17:49:30Z"
+   }
+  },
+  {
+   "name": "Sompo",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+    "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-23T12:29:46Z"
+   }
+  },
+  {
+   "name": "AI-Assisted",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+    "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "source": "SecurityWeek",
+    "published": "2026-12-23T13:49:52Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "published": "2026-12-23T15:00:10Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "published": "2026-12-23T09:34:17Z",
+   "first_seen": "2026-12-23T10:38:02Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published": "2026-12-23T09:22:29Z",
+   "first_seen": "2026-12-23T10:38:02Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "published": "2026-12-23T06:47:22Z",
+   "first_seen": "2026-12-23T07:52:20Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "published": "2026-12-23T20:56:29Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-23T20:00:00Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
+   "published": "2026-12-23T18:48:06Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Stanley Black & Decker: 4,571,203 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+   "published": "2026-12-23T18:38:13Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "published": "2026-12-23T18:33:14Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-23T17:40:49Z",
+   "first_seen": "2026-12-23T18:02:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "published": "2026-12-23T16:50:51Z",
+   "first_seen": "2026-12-23T18:02:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "source": "The Record",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "published": "2026-12-23T16:30:00Z",
+   "first_seen": "2026-12-23T18:02:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "published": "2026-12-23T16:09:00Z",
+   "first_seen": "2026-12-23T18:02:10Z",
+   "cves": [
+    "CVE-2026-155101"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
+   "published": "2026-12-23T16:00:00Z",
+   "first_seen": "2026-12-23T18:02:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "published": "2026-12-23T15:43:25Z",
+   "first_seen": "2026-12-23T15:48:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "published": "2026-12-23T15:29:06Z",
+   "first_seen": "2026-12-23T15:48:15Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "source": "The Record",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "published": "2026-12-23T14:33:00Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published": "2026-12-23T13:54:39Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "published": "2026-12-23T13:49:52Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+   "published": "2026-12-23T12:56:50Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23T12:56:04Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+   "published": "2026-12-23T12:31:05Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
+   "published": "2026-12-23T12:30:05Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+   "published": "2026-12-23T12:29:46Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+   "published": "2026-12-23T12:29:35Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "due": "2026-12-26",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Stanley Black & Decker: 4,571,203 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+   "published": "2026-12-23T18:38:13Z",
+   "first_seen": "2026-12-23T21:19:48Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=62030&spoke_date=20261222&co_id=2327",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=65028&spoke_date=20261221&co_id=2882",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-23T15:31:21Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 74,
+  "groups": [
+   [
+    "n0n",
+    22
+   ],
+   [
+    "the gentlemen",
+    10
+   ],
+   [
+    "x corp",
+    5
+   ],
+   [
+    "play",
+    4
+   ],
+   [
+    "Vexy Ransomware",
+    4
+   ],
+   [
+    "vexy",
+    4
+   ],
+   [
+    "qilin",
+    4
+   ],
+   [
+    "ransomhouse",
+    3
+   ],
+   [
+    "rhysida",
+    2
+   ],
+   [
+    "paradox",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-23",
+  "exploited": 16.0,
+  "ransomware": 10.0,
+  "breaches": 2.5,
+  "community": 0.0,
+  "kev": 4,
+  "claims": 74,
+  "breach_count": 1,
+  "accounts": 4571203,
+  "stories": 0,
+  "top": "CVE-2026-156442: Quantum CatDV",
+  "top_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+ },
+ "sitreps": [
+  "sitreps/2026-12-23/153152Z.json"
+ ]
+}
