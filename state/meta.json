@@ -2927,11 +2927,11 @@
   "CVE-2026-97229"
  ],
  "level": {
-  "value": 4,
-  "since": "2026-12-23T10:38:02Z",
+  "value": 5,
+  "since": "2026-12-24T21:34:46Z",
   "pending": null
  },
- "last_sweep_at": "2026-12-24T01:56:03Z",
+ "last_sweep_at": "2026-12-25T01:51:59Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"

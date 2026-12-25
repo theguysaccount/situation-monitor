@@ -1,0 +1,489 @@
+{
+ "schema": 1,
+ "date": "2026-12-24",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-24T01:56:03Z",
+    4,
+    282.0
+   ],
+   [
+    "2026-12-24T03:34:04Z",
+    4,
+    272.9
+   ],
+   [
+    "2026-12-24T08:51:43Z",
+    4,
+    272.9
+   ],
+   [
+    "2026-12-24T11:48:48Z",
+    4,
+    274.6
+   ],
+   [
+    "2026-12-24T15:31:54Z",
+    4,
+    268.3
+   ],
+   [
+    "2026-12-24T15:33:33Z",
+    4,
+    260.8
+   ],
+   [
+    "2026-12-24T16:30:12Z",
+    4,
+    256.4
+   ],
+   [
+    "2026-12-24T19:03:35Z",
+    4,
+    241.1
+   ],
+   [
+    "2026-12-24T21:34:46Z",
+    5,
+    242.8
+   ],
+   [
+    "2026-12-24T23:39:51Z",
+    5,
+    239.7
+   ]
+  ],
+  "hours_at_level": {
+   "4": 8,
+   "5": 2
+  },
+  "highest": 4,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 102,
+  "by_severity": {
+   "medium": 73,
+   "high": 14,
+   "low": 9,
+   "critical": 6
+  },
+  "by_type": {
+   "ransomware": 61,
+   "news": 38,
+   "breach": 2,
+   "advisory": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Quantum CatDV",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "published": "2026-12-24T05:48:28Z"
+   }
+  },
+  {
+   "name": "iPhone",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "lead": {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "published": "2026-12-22T02:39:40Z"
+   }
+  },
+  {
+   "name": "ITSM",
+   "severity": "high",
+   "outlets": 6,
+   "reports": 6,
+   "cves": [],
+   "lead": {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-23T12:29:14Z"
+   }
+  },
+  {
+   "name": "Movable Type",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "lead": {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-24T12:25:47Z"
+   }
+  },
+  {
+   "name": "Apple CVE-2026-145459",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "lead": {
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-22T07:06:58Z"
+   }
+  },
+  {
+   "name": "ServiceNow",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "lead": {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-23T09:34:17Z"
+   }
+  },
+  {
+   "name": "AI-Assisted",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24T13:02:50Z"
+   }
+  },
+  {
+   "name": "USPS",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+    "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+    "source": "CyberScoop",
+    "published": "2026-12-22T17:49:30Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "published": "2026-12-24T16:02:30Z",
+   "first_seen": "2026-12-24T16:30:12Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "published": "2026-12-24T13:02:50Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-24T12:25:47Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "published": "2026-12-24T09:49:51Z",
+   "first_seen": "2026-12-24T11:48:48Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "published": "2026-12-24T09:24:16Z",
+   "first_seen": "2026-12-24T11:48:48Z",
+   "cves": [
+    "CVE-2026-107101"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "published": "2026-12-24T05:48:28Z",
+   "first_seen": "2026-12-24T08:51:43Z",
+   "cves": [
+    "CVE-2026-156441"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "published": "2026-12-24T20:35:45Z",
+   "first_seen": "2026-12-24T21:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "published": "2026-12-24T18:55:23Z",
+   "first_seen": "2026-12-24T19:03:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Singapore Health Group Investigates Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+   "published": "2026-12-24T16:30:18Z",
+   "first_seen": "2026-12-24T19:03:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
+   "published": "2026-12-24T16:27:50Z",
+   "first_seen": "2026-12-24T19:03:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "published": "2026-12-24T14:09:37Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "published": "2026-12-24T14:00:43Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+   "published": "2026-12-24T13:30:00Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "published": "2026-12-24T12:34:14Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "published": "2026-12-24T12:19:04Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "published": "2026-12-24T10:50:25Z",
+   "first_seen": "2026-12-24T11:48:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "published": "2026-12-24T09:24:19Z",
+   "first_seen": "2026-12-24T11:48:48Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "published": "2026-12-24T06:00:09Z",
+   "first_seen": "2026-12-24T08:51:43Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "NAM-CSIRT investigates cyberattack on NamWater",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nampa.org/text/23097253",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+   "source": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+   "published": "2026-12-23T14:44:00Z",
+   "first_seen": "2026-12-24T19:03:35Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "CCIJP: 84,944 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/CCIJP",
+   "published": "2026-12-24T16:26:38Z",
+   "first_seen": "2026-12-24T16:30:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "NAM-CSIRT investigates cyberattack on NamWater",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.nampa.org/text/23097253",
+   "published": "2026-12-24T00:00:00Z",
+   "first_seen": "2026-12-24T15:31:54Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 55,
+  "groups": [
+   [
+    "everest",
+    16
+   ],
+   [
+    "eclipse",
+    5
+   ],
+   [
+    "booba team",
+    5
+   ],
+   [
+    "Booba Project",
+    4
+   ],
+   [
+    "Redwire",
+    3
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "vexy",
+    2
+   ],
+   [
+    "Vexy Ransomware",
+    2
+   ],
+   [
+    "interlock",
+    2
+   ],
+   [
+    "bavacai",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-24",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.6,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 55,
+  "breach_count": 1,
+  "accounts": 84944,
+  "stories": 0,
+  "top": "CCIJP: 84,944 accounts",
+  "top_url": "https://haveibeenpwned.com/Breach/CCIJP"
+ },
+ "sitreps": [
+  "sitreps/2026-12-24/153241Z.json"
+ ]
+}
