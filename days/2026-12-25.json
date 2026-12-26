@@ -1,0 +1,377 @@
+{
+ "schema": 1,
+ "date": "2026-12-25",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-25T01:51:59Z",
+    5,
+    230.5
+   ],
+   [
+    "2026-12-25T06:41:52Z",
+    5,
+    228.6
+   ],
+   [
+    "2026-12-25T09:00:03Z",
+    5,
+    220.1
+   ],
+   [
+    "2026-12-25T14:59:04Z",
+    5,
+    169.3
+   ],
+   [
+    "2026-12-25T16:35:34Z",
+    5,
+    159.5
+   ],
+   [
+    "2026-12-25T20:44:29Z",
+    5,
+    151.9
+   ],
+   [
+    "2026-12-25T21:37:48Z",
+    5,
+    148.8
+   ]
+  ],
+  "hours_at_level": {
+   "5": 7
+  },
+  "highest": 5,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 66,
+  "by_severity": {
+   "medium": 52,
+   "high": 11,
+   "critical": 1,
+   "low": 2
+  },
+  "by_type": {
+   "ransomware": 45,
+   "news": 14,
+   "community": 3,
+   "breach": 4
+  }
+ },
+ "situations": [
+  {
+   "name": "Quantum CatDV",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-156441",
+    "CVE-2026-156442"
+   ],
+   "lead": {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "published": "2026-12-24T05:48:28Z"
+   }
+  },
+  {
+   "name": "AI-driven",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+    "source": "DataBreaches.net",
+    "published": "2026-12-23T12:29:14Z"
+   }
+  },
+  {
+   "name": "Movable Type",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "lead": {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "published": "2026-12-24T12:25:47Z"
+   }
+  },
+  {
+   "name": "AI-Assisted",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24T13:02:50Z"
+   }
+  },
+  {
+   "name": "KFC Japan",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24T14:00:43Z"
+   }
+  },
+  {
+   "name": "Windows SMB",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24T10:50:25Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "published": "2026-12-25T17:19:21Z",
+   "first_seen": "2026-12-25T20:44:29Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "published": "2026-12-25T18:28:52Z",
+   "first_seen": "2026-12-25T20:44:29Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "published": "2026-12-25T15:53:47Z",
+   "first_seen": "2026-12-25T20:44:29Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+   "published": "2026-12-25T15:39:06Z",
+   "first_seen": "2026-12-25T16:35:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "published": "2026-12-25T15:21:32Z",
+   "first_seen": "2026-12-25T16:35:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
+   "published": "2026-12-25T13:57:11Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "published": "2026-12-25T10:01:01Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "published": "2026-12-25T06:53:34Z",
+   "first_seen": "2026-12-25T09:00:03Z",
+   "cves": [
+    "CVE-2026-114015"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T06:09:38Z",
+   "first_seen": "2026-12-25T06:41:52Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Invasão de sistema computacional no CAISM-Unicamp - DETIC - Diretoria Executiva de Tecnologia de Informação e Comunicação",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.detic.unicamp.br/2026/12/23/invasao-de-sistema-computacional-no-caism-unicamp/",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/tradingview:c1b101eea51b3:0-southgobi-resources-ltd-sgq-reports-ransomware-incident-mine-operations-continue/",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Kraków discloses a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://x.com/krakow_pl/status/2136115814172430720",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T16:35:34Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Invasão de sistema computacional no CAISM-Unicamp - DETIC - Diretoria Executiva de Tecnologia de Informação e Comunicação",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.detic.unicamp.br/2026/12/23/invasao-de-sistema-computacional-no-caism-unicamp/",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tradingview.com/news/tradingview:c1b101eea51b3:0-southgobi-resources-ltd-sgq-reports-ransomware-incident-mine-operations-continue/",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T14:59:04Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Kraków discloses a cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://x.com/krakow_pl/status/2136115814172430720",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T16:35:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=201824&spoke_date=20261223&co_id=2395",
+   "published": "2026-12-25T00:00:00Z",
+   "first_seen": "2026-12-25T16:35:34Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 50,
+  "groups": [
+   [
+    "the gentlemen",
+    12
+   ],
+   [
+    "qilin",
+    7
+   ],
+   [
+    "x corp",
+    6
+   ],
+   [
+    "memory hole",
+    5
+   ],
+   [
+    "rhysida",
+    3
+   ],
+   [
+    "inc ransom",
+    3
+   ],
+   [
+    "ammit",
+    2
+   ],
+   [
+    "rooklocker",
+    2
+   ],
+   [
+    "doommageddon",
+    2
+   ],
+   [
+    "pear",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-25",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 1.8,
+  "kev": 0,
+  "claims": 78,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 3,
+  "top": "KFC Japan breach exposes up to 17.45M app accounts",
+  "top_url": "https://japan.kfc.co.jp/news_release/8208"
+ },
+ "sitreps": []
+}
