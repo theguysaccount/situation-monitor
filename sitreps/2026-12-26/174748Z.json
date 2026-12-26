@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-12-26T17:47:48Z",
+ "by": "Claude",
+ "headline": "Coinbase confirms Christmas Day exploit; PaperCut warns of active NG/MF exploitation and Microsoft shares Windows SMB mitigations",
+ "bullets": [
+  {
+   "text": "New: hackers exploited a Coinbase deposit processing bug to steal corporate funds; Coinbase confirmed the Christmas Day exploit after $80 million in crypto withdrawals.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+  },
+  {
+   "text": "Update: PaperCut warns of active exploitation of multiple unpatched flaws in internet-facing NG and MF servers. The brief lists no CVEs or fixed versions.",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
+  {
+   "text": "New developing situation (3 outlets): Microsoft shared mitigations for an unpatched Windows SMB flaw. The brief gives no CVE or patch release.",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  },
+  {
+   "text": "New: Adminer fixed a critical pre-auth RCE flaw, but its official Docker image still ships a vulnerable version. The brief gives no CVE or fixed version number.",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+  },
+  {
+   "text": "New: Google found a year-old Anacron backdoor affecting Debian, Ubuntu, and Kali Linux. The brief gives no CVE or fixed package version.",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+  },
+  {
+   "text": "New: a leaked Adoptium key was used to sign a Temurin 17 marketplace listing with an altered download URL.",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+  }
+ ],
+ "actions": [
+  "Remove PaperCut NG and MF servers from direct internet exposure, follow PaperCut's advisory, and check exposed hosts for compromise.",
+  "Review and apply Microsoft's mitigations for the unpatched Windows SMB flaw across Windows fleets.",
+  "Do not rely on the official Adminer Docker image yet; restrict Adminer exposure and update directly from the fixed release.",
+  "Audit Debian, Ubuntu, and Kali Linux hosts and Anacron packages or jobs against Google's backdoor report.",
+  "Verify Temurin 17 download URLs and checksums if pulled from marketplace listings, and check Python environments for malicious pymilvus 3.0.6.",
+  "Confirm Quantum CatDV (CVE-2026-156441, CVE-2026-156442) and Movable Type (CVE-2026-125615, CVE-2026-144980) fixes are done; federal due date is 2026-12-26."
+ ]
+}
