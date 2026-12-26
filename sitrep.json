@@ -1,39 +1,39 @@
 {
- "written_at": "2026-12-24T15:32:41Z",
+ "written_at": "2026-12-26T17:47:48Z",
  "by": "Claude",
- "headline": "PaperCut NG and MF hit by zero-day attacks; Trellix HX, Quantum CatDV and Movable Type flaws also exploited",
+ "headline": "Coinbase confirms Christmas Day exploit; PaperCut warns of active NG/MF exploitation and Microsoft shares Windows SMB mitigations",
  "bullets": [
   {
-   "text": "New: PaperCut NG and MF servers are being targeted in AI-assisted zero-day attacks. The brief gives no CVE or fixed version.",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   "text": "New: hackers exploited a Coinbase deposit processing bug to steal corporate funds; Coinbase confirmed the Christmas Day exploit after $80 million in crypto withdrawals.",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   },
   {
-   "text": "Update: the exploited Trellix flaws are now identified as three critical bugs in Trellix HX, including a CVSS 10.0 command execution flaw. The report is tagged CVE-2026-107101.",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   "text": "Update: PaperCut warns of active exploitation of multiple unpatched flaws in internet-facing NG and MF servers. The brief lists no CVEs or fixed versions.",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   },
   {
-   "text": "New: attackers are using two Quantum CatDV zero-days, CVE-2026-156441 and CVE-2026-156442, to create admin accounts and write files. CISA added both to KEV on 2026-12-23 with a federal due date of 2026-12-26.",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+   "text": "New developing situation (3 outlets): Microsoft shared mitigations for an unpatched Windows SMB flaw. The brief gives no CVE or patch release.",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
   },
   {
-   "text": "New: three Movable Type vulnerabilities are being exploited. CISA KEV lists two Movable Type flaws, CVE-2026-125615 (OS command injection) and CVE-2026-144980, both due 2026-12-26.",
-   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+   "text": "New: Adminer fixed a critical pre-auth RCE flaw, but its official Docker image still ships a vulnerable version. The brief gives no CVE or fixed version number.",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
   },
   {
-   "text": "New: a critical MongoDB Ops Manager flaw, CVE-2026-155101, lets unauthenticated attackers reset admin passwords. The brief does not report exploitation.",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+   "text": "New: Google found a year-old Anacron backdoor affecting Debian, Ubuntu, and Kali Linux. The brief gives no CVE or fixed package version.",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   },
   {
-   "text": "Still active: the exploited ServiceNow AI Platform zero-day, CVE-2026-138442, has a federal due date of 2026-12-25.",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+   "text": "New: a leaked Adoptium key was used to sign a Temurin 17 marketplace listing with an altered download URL.",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   }
  ],
  "actions": [
-  "Find PaperCut NG and MF servers, restrict network access to them, and follow PaperCut's advisory.",
-  "Apply Trellix's fixes for HX and review HX servers for signs of compromise.",
-  "Patch or isolate Quantum CatDV servers, then check them for unknown admin accounts and unexpected files.",
-  "Update or take offline exposed Movable Type installations and inspect them for signs of compromise.",
-  "Restrict access to MongoDB Ops Manager, apply the vendor's fix for CVE-2026-155101, and review admin password resets.",
-  "Confirm ServiceNow instances are patched for CVE-2026-138442, and Apple devices for CVE-2026-145459; both are due 2026-12-25."
+  "Remove PaperCut NG and MF servers from direct internet exposure, follow PaperCut's advisory, and check exposed hosts for compromise.",
+  "Review and apply Microsoft's mitigations for the unpatched Windows SMB flaw across Windows fleets.",
+  "Do not rely on the official Adminer Docker image yet; restrict Adminer exposure and update directly from the fixed release.",
+  "Audit Debian, Ubuntu, and Kali Linux hosts and Anacron packages or jobs against Google's backdoor report.",
+  "Verify Temurin 17 download URLs and checksums if pulled from marketplace listings, and check Python environments for malicious pymilvus 3.0.6.",
+  "Confirm Quantum CatDV (CVE-2026-156441, CVE-2026-156442) and Movable Type (CVE-2026-125615, CVE-2026-144980) fixes are done; federal due date is 2026-12-26."
  ]
 }
