@@ -1,0 +1,260 @@
+{
+ "schema": 1,
+ "date": "2026-12-26",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-26T01:27:44Z",
+    5,
+    147.6
+   ],
+   [
+    "2026-12-26T01:47:20Z",
+    5,
+    147.6
+   ],
+   [
+    "2026-12-26T08:39:05Z",
+    5,
+    150.1
+   ],
+   [
+    "2026-12-26T15:18:11Z",
+    5,
+    158.8
+   ],
+   [
+    "2026-12-26T17:47:12Z",
+    5,
+    168.8
+   ],
+   [
+    "2026-12-26T17:49:50Z",
+    5,
+    168.8
+   ],
+   [
+    "2026-12-26T19:43:33Z",
+    5,
+    168.8
+   ],
+   [
+    "2026-12-26T23:40:18Z",
+    5,
+    171.3
+   ]
+  ],
+  "hours_at_level": {
+   "5": 8
+  },
+  "highest": 5,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 101,
+  "by_severity": {
+   "medium": 88,
+   "high": 9,
+   "low": 4
+  },
+  "by_type": {
+   "ransomware": 86,
+   "news": 12,
+   "community": 1,
+   "breach": 2
+  }
+ },
+ "situations": [
+  {
+   "name": "Windows SMB",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "source": "BleepingComputer",
+    "published": "2026-12-24T10:50:25Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "2026-12-26T21:30:32Z",
+   "first_seen": "2026-12-26T23:40:18Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+   "published": "2026-12-26T17:13:17Z",
+   "first_seen": "2026-12-26T17:47:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+   "published": "2026-12-26T17:08:16Z",
+   "first_seen": "2026-12-26T17:47:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published": "2026-12-26T16:49:38Z",
+   "first_seen": "2026-12-26T17:47:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "published": "2026-12-26T15:32:34Z",
+   "first_seen": "2026-12-26T17:47:12Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+   "published": "2026-12-26T13:17:20Z",
+   "first_seen": "2026-12-26T15:18:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "The 2026 Public Breach Census",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+   "published": "2026-12-26T13:06:03Z",
+   "first_seen": "2026-12-26T15:18:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26T08:47:44Z",
+   "first_seen": "2026-12-26T15:18:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published": "2026-12-26T06:46:11Z",
+   "first_seen": "2026-12-26T08:39:05Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=151904&spoke_date=20261226&co_id=3006",
+   "published": "2026-12-26T00:00:00Z",
+   "first_seen": "2026-12-26T15:18:11Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=1&spoke_time=133154&spoke_date=20261226&co_id=2731",
+   "published": "2026-12-26T00:00:00Z",
+   "first_seen": "2026-12-26T15:18:11Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 98,
+  "groups": [
+   [
+    "exodus",
+    11
+   ],
+   [
+    "qilin",
+    10
+   ],
+   [
+    "gunra",
+    10
+   ],
+   [
+    "safepay",
+    9
+   ],
+   [
+    "silentvault",
+    9
+   ],
+   [
+    "vantacore",
+    7
+   ],
+   [
+    "lockbit5",
+    7
+   ],
+   [
+    "team13",
+    4
+   ],
+   [
+    "nitrogen",
+    4
+   ],
+   [
+    "redwire",
+    3
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-26",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.6,
+  "kev": 0,
+  "claims": 98,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 1,
+  "top": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+  "top_url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
+ },
+ "sitreps": [
+  "sitreps/2026-12-26/174748Z.json"
+ ]
+}
