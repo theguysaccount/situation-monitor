@@ -1,0 +1,284 @@
+{
+ "schema": 1,
+ "date": "2026-12-27",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-27T02:53:10Z",
+    5,
+    171.3
+   ],
+   [
+    "2026-12-27T06:15:58Z",
+    5,
+    171.3
+   ],
+   [
+    "2026-12-27T10:16:34Z",
+    5,
+    171.3
+   ],
+   [
+    "2026-12-27T13:47:31Z",
+    5,
+    189.4
+   ],
+   [
+    "2026-12-27T17:07:11Z",
+    5,
+    198.1
+   ],
+   [
+    "2026-12-27T19:00:09Z",
+    5,
+    201.2
+   ],
+   [
+    "2026-12-27T21:26:50Z",
+    5,
+    202.4
+   ],
+   [
+    "2026-12-27T23:04:58Z",
+    5,
+    202.4
+   ]
+  ],
+  "hours_at_level": {
+   "5": 8
+  },
+  "highest": 5,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 42,
+  "by_severity": {
+   "medium": 28,
+   "high": 11,
+   "low": 3
+  },
+  "by_type": {
+   "news": 14,
+   "ransomware": 22,
+   "community": 2,
+   "breach": 4
+  }
+ },
+ "situations": [],
+ "top_reports": [
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "published": "2026-12-27T17:18:49Z",
+   "first_seen": "2026-12-27T19:00:09Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "FreakHosting LTD security breach: entire customer database copied (1)",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+   "published": "2026-12-27T16:55:49Z",
+   "first_seen": "2026-12-27T17:07:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published": "2026-12-27T16:40:59Z",
+   "first_seen": "2026-12-27T17:07:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published": "2026-12-27T15:37:46Z",
+   "first_seen": "2026-12-27T17:07:11Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+   "published": "2026-12-27T13:04:41Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+   "published": "2026-12-27T13:04:12Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Rajasthan: More than 120 government websites shut over cyber attack threat",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
+   "published": "2026-12-27T13:03:45Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
+   "published": "2026-12-27T13:03:30Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Trellix cybersecurity incident under investigation | UCnet",
+   "source": "ransomware.live disclosures",
+   "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity Incident Updates",
+   "source": "ransomware.live disclosures",
+   "url": "https://it.arizona.edu/incident",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Trellix cybersecurity incident under investigation | UCnet",
+   "source": "ransomware.live disclosures",
+   "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity Incident Updates",
+   "source": "ransomware.live disclosures",
+   "url": "https://it.arizona.edu/incident",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T13:47:31Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "adesso informiert über Sicherheitsvorfall im Zusammenhang mit Projekt-Tools",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+   "published": "2026-12-27T00:00:00Z",
+   "first_seen": "2026-12-27T19:00:09Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 35,
+  "groups": [
+   [
+    "Wasp",
+    14
+   ],
+   [
+    "mimori",
+    8
+   ],
+   [
+    "rhysida",
+    3
+   ],
+   [
+    "qilin",
+    2
+   ],
+   [
+    "gunra",
+    2
+   ],
+   [
+    "bravox",
+    1
+   ],
+   [
+    "m3rx",
+    1
+   ],
+   [
+    "emperador",
+    1
+   ],
+   [
+    "everstake",
+    1
+   ],
+   [
+    "Paradox",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-27",
+  "exploited": 0.0,
+  "ransomware": 8.75,
+  "breaches": 0.0,
+  "community": 1.2,
+  "kev": 0,
+  "claims": 35,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 2,
+  "top": "Windows 3.1 source code leaked",
+  "top_url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/"
+ },
+ "sitreps": []
+}
