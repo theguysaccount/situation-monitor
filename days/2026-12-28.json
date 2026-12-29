@@ -1,0 +1,483 @@
+{
+ "schema": 1,
+ "date": "2026-12-28",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-28T01:42:56Z",
+    5,
+    183.9
+   ],
+   [
+    "2026-12-28T03:03:17Z",
+    5,
+    183.9
+   ],
+   [
+    "2026-12-28T08:53:10Z",
+    5,
+    200.9
+   ],
+   [
+    "2026-12-28T12:03:24Z",
+    5,
+    189.5
+   ],
+   [
+    "2026-12-28T20:01:23Z",
+    5,
+    204.8
+   ],
+   [
+    "2026-12-28T22:50:40Z",
+    5,
+    209.8
+   ]
+  ],
+  "hours_at_level": {
+   "5": 6
+  },
+  "highest": 5,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 124,
+  "by_severity": {
+   "medium": 83,
+   "low": 15,
+   "high": 19,
+   "critical": 7
+  },
+  "by_type": {
+   "ransomware": 70,
+   "news": 41,
+   "vuln": 1,
+   "community": 1,
+   "breach": 7,
+   "advisory": 1,
+   "kev": 3
+  }
+ },
+ "situations": [
+  {
+   "name": "Mistral",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28T15:45:22Z"
+   }
+  },
+  {
+   "name": "Springer Nature",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28T12:23:41Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "published": "2026-12-28T19:59:35Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "published": "2026-12-28T07:27:09Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published": "2026-12-28T05:46:55Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published": "2026-12-28T04:16:20Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "published": "2026-12-28T21:37:41Z",
+   "first_seen": "2026-12-28T22:50:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "published": "2026-12-28T20:40:38Z",
+   "first_seen": "2026-12-28T22:50:40Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "University of Arizona delays classes after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "published": "2026-12-28T19:15:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "published": "2026-12-28T18:59:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "community",
+   "title": "Major breach of Ansible's official registry",
+   "source": "Hacker News",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "published": "2026-12-28T17:00:54Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "source": "The Record",
+   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "published": "2026-12-28T16:45:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "published": "2026-12-28T16:27:40Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "published": "2026-12-28T16:09:24Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published": "2026-12-28T15:45:22Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+   "published": "2026-12-28T12:56:44Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "published": "2026-12-28T12:23:41Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "published": "2026-12-28T12:15:22Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "published": "2026-12-28T09:57:23Z",
+   "first_seen": "2026-12-28T12:03:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "published": "2026-12-28T09:04:53Z",
+   "first_seen": "2026-12-28T12:03:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published": "2026-12-28T05:41:08Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published": "2026-12-28T04:34:56Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published": "2026-12-28T03:49:24Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-power-utilitys-server-hit-by-lockbit-30-ransomware-attack-fir-filed-4268484",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "due": "2026-12-31",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "due": "2026-12-31",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "due": "2026-12-31",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Leaked.cx: 327,296 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+   "published": "2026-12-28T14:36:58Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Mouvement Réformateur: 57,678 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/MR",
+   "published": "2026-12-28T12:28:49Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Dataiku Cloudへの不正アクセスに関するお詫びとお知らせ",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T08:53:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Comunicado - H-E-B México",
+   "source": "ransomware.live disclosures",
+   "url": "https://hebmexico.com.mx/2026/12/27/comuniado-oficial-plataforma-de-compras-en-linea/",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Centrum Usług Logistycznych",
+   "source": "ransomware.live disclosures",
+   "url": "https://cul.com.pl",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-power-utilitys-server-hit-by-lockbit-30-ransomware-attack-fir-filed-4268484",
+   "published": "2026-12-28T00:00:00Z",
+   "first_seen": "2026-12-28T20:01:23Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 57,
+  "groups": [
+   [
+    "n0n",
+    15
+   ],
+   [
+    "the gentlemen",
+    13
+   ],
+   [
+    "wasp",
+    5
+   ],
+   [
+    "play",
+    5
+   ],
+   [
+    "payload",
+    5
+   ],
+   [
+    "atlas",
+    2
+   ],
+   [
+    "brain cipher",
+    1
+   ],
+   [
+    "bavacai",
+    1
+   ],
+   [
+    "Ivy Glimmer",
+    1
+   ],
+   [
+    "hyflock",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-28",
+  "exploited": 12.0,
+  "ransomware": 10.0,
+  "breaches": 1.2,
+  "community": 3.1,
+  "kev": 3,
+  "claims": 57,
+  "breach_count": 2,
+  "accounts": 384974,
+  "stories": 2,
+  "top": "Major breach of Ansible's official registry",
+  "top_url": "https://lava.security/blog/ansible-galaxy-compromise"
+ },
+ "sitreps": []
+}
