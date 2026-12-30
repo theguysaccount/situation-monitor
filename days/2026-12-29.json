@@ -1,0 +1,609 @@
+{
+ "schema": 1,
+ "date": "2026-12-29",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-29T02:57:24Z",
+    5,
+    198.2
+   ],
+   [
+    "2026-12-29T05:27:35Z",
+    5,
+    216.1
+   ],
+   [
+    "2026-12-29T10:58:10Z",
+    5,
+    235.0
+   ],
+   [
+    "2026-12-29T13:49:14Z",
+    5,
+    266.0
+   ],
+   [
+    "2026-12-29T18:50:24Z",
+    5,
+    306.2
+   ],
+   [
+    "2026-12-29T21:26:06Z",
+    3,
+    318.2
+   ]
+  ],
+  "hours_at_level": {
+   "5": 5,
+   "3": 1
+  },
+  "highest": 3,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 123,
+  "by_severity": {
+   "medium": 61,
+   "critical": 10,
+   "low": 19,
+   "high": 33
+  },
+  "by_type": {
+   "ransomware": 49,
+   "news": 58,
+   "advisory": 1,
+   "breach": 11,
+   "kev": 4
+  }
+ },
+ "situations": [
+  {
+   "name": "HaloPSA",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T10:25:43Z"
+   }
+  },
+  {
+   "name": "PaperCut",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T20:36:45Z"
+   }
+  },
+  {
+   "name": "Hackers breached Citrix’s cloud service for managing work devices",
+   "severity": "high",
+   "outlets": 5,
+   "reports": 5,
+   "cves": [],
+   "lead": {
+    "title": "Hackers breached Citrix’s cloud service for managing work devices",
+    "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+    "source": "CyberScoop",
+    "published": "2026-12-29T15:34:59Z"
+   }
+  },
+  {
+   "name": "Ansible Galaxy",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T13:00:19Z"
+   }
+  },
+  {
+   "name": "Mistral",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28T15:45:22Z"
+   }
+  },
+  {
+   "name": "Springer Nature",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28T12:23:41Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T20:36:45Z",
+   "first_seen": "2026-12-29T21:26:06Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published": "2026-12-29T19:17:32Z",
+   "first_seen": "2026-12-29T21:26:06Z",
+   "cves": [
+    "CVE-2026-81735"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "published": "2026-12-29T12:31:15Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "published": "2026-12-29T10:25:43Z",
+   "first_seen": "2026-12-29T10:58:10Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "published": "2026-12-29T07:50:25Z",
+   "first_seen": "2026-12-29T10:58:10Z",
+   "cves": [
+    "CVE-2026-81735"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "published": "2026-12-29T04:18:04Z",
+   "first_seen": "2026-12-29T05:27:35Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published": "2026-12-29T17:58:28Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "published": "2026-12-29T17:37:06Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "published": "2026-12-29T16:11:48Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "published": "2026-12-29T16:07:53Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "source": "The Record",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "published": "2026-12-29T15:45:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Hackers breached Citrix’s cloud service for managing work devices",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+   "published": "2026-12-29T15:34:59Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "published": "2026-12-29T15:00:16Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "source": "The Record",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "published": "2026-12-29T13:30:00Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "source": "The Record",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "published": "2026-12-29T13:27:00Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "published": "2026-12-29T13:00:19Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "published": "2026-12-29T12:46:39Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": [
+    "CVE-2026-157642"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "HK: Matilda hospital hit by data breach, investigation under way",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+   "published": "2026-12-29T12:39:59Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+   "published": "2026-12-29T12:37:33Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "published": "2026-12-29T12:28:42Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "published": "2026-12-29T12:03:05Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "source": "SANS Internet Storm Center",
+   "url": "https://isc.sans.edu/diary/rss/33658",
+   "published": "2026-12-29T11:22:43Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "published": "2026-12-29T10:50:00Z",
+   "first_seen": "2026-12-29T10:58:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "The Worst Hacks of 2026",
+   "source": "WIRED Security",
+   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+   "published": "2026-12-29T10:00:00Z",
+   "first_seen": "2026-12-29T10:58:10Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "published": "2026-12-29T09:16:32Z",
+   "first_seen": "2026-12-29T10:58:10Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "due": "2027-01-01",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Notice of Data Security Incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.uhhospitals.org/cybernotice",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T13:49:14Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Zahnarzt-Rechenzentrum meldet Cyberangriff",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "La Ville de Lausanne visée à son tour par une cyberattaque - Le Temps",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.letemps.ch/cyber/cybersecurite/la-ville-de-lausanne-visee-a-son-tour-par-une-cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Carnegie Mellon University hit by AI-assisted cyber attack",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.audacy.com/kdkaradio/news/local/carnegie-mellon-cyber-attack",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "IT staff, cybersecurity specialists stop cyberattack on Erie County network",
+   "source": "ransomware.live disclosures",
+   "url": "https://spectrumlocalnews.com/nys/buffalo/technology/2026/12/21/it-staff--cybersecurity-specialists-stop-cyberattack-on-erie-county-network",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Rocky View County affected by cybersecurity incident",
+   "source": "ransomware.live disclosures",
+   "url": "https://cjwe.ca/2026/12/21/rocky-view-county-hit-by-ransomware-attack-services-still-disrupted/",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Nordrhein-Westfalen: Datenklau: DAAD in Bonn schaltet nach Cyberangriff Plattformen ab",
+   "source": "ransomware.live disclosures",
+   "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-datenklau-daad-in-bonn-schaltet-nach-cyberangriff-plattformen-ab-100.html",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "source": "ransomware.live disclosures",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "frenchbreaches.com",
+   "source": "ransomware.live disclosures",
+   "url": "https://frenchbreaches.com/blog/basware-cyberattaque-facturation-electronique-france",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=2&spoke_time=190654&spoke_date=20261228&co_id=2945",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "Today's Information",
+   "source": "ransomware.live disclosures",
+   "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?isNew=Y&seq_no=2&spoke_time=5738&spoke_date=20261228&co_id=2344",
+   "published": "2026-12-29T00:00:00Z",
+   "first_seen": "2026-12-29T18:50:24Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 50,
+  "groups": [
+   [
+    "n0n",
+    12
+   ],
+   [
+    "qilin",
+    6
+   ],
+   [
+    "booba team",
+    6
+   ],
+   [
+    "Booba Project",
+    6
+   ],
+   [
+    "rhysida",
+    3
+   ],
+   [
+    "dark project",
+    2
+   ],
+   [
+    "Wasp",
+    2
+   ],
+   [
+    "m3rx",
+    1
+   ],
+   [
+    "insomnia",
+    1
+   ],
+   [
+    "obsoft",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-29",
+  "exploited": 16.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 4,
+  "claims": 50,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "CVE-2026-161211: Validator Nu.Validator",
+  "top_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+ },
+ "sitreps": []
+}
