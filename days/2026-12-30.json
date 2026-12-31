@@ -1,0 +1,595 @@
+{
+ "schema": 1,
+ "date": "2026-12-30",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-30T00:37:49Z",
+    3,
+    271.1
+   ],
+   [
+    "2026-12-30T02:05:08Z",
+    4,
+    271.1
+   ],
+   [
+    "2026-12-30T07:20:01Z",
+    4,
+    260.7
+   ],
+   [
+    "2026-12-30T09:41:00Z",
+    4,
+    267.8
+   ],
+   [
+    "2026-12-30T15:34:46Z",
+    4,
+    279.1
+   ],
+   [
+    "2026-12-30T17:52:27Z",
+    4,
+    316.3
+   ],
+   [
+    "2026-12-30T21:41:05Z",
+    3,
+    298.6
+   ],
+   [
+    "2026-12-30T23:52:57Z",
+    3,
+    298.5
+   ]
+  ],
+  "hours_at_level": {
+   "3": 3,
+   "4": 5
+  },
+  "highest": 3,
+  "lowest": 4
+ },
+ "first_seen": {
+  "count": 109,
+  "by_severity": {
+   "medium": 63,
+   "low": 12,
+   "high": 21,
+   "critical": 13
+  },
+  "by_type": {
+   "ransomware": 50,
+   "news": 41,
+   "vuln": 6,
+   "advisory": 3,
+   "breach": 1,
+   "kev": 8
+  }
+ },
+ "situations": [
+  {
+   "name": "Apache",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 9,
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "lead": {
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T15:18:58Z"
+   }
+  },
+  {
+   "name": "PaperCut",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 6,
+   "cves": [
+    "CVE-2026-160616",
+    "CVE-2026-94182"
+   ],
+   "lead": {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T20:36:45Z"
+   }
+  },
+  {
+   "name": "HaloPSA",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T10:25:43Z"
+   }
+  },
+  {
+   "name": "ByteDance",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "lead": {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T19:17:32Z"
+   }
+  },
+  {
+   "name": "Ansible Galaxy",
+   "severity": "high",
+   "outlets": 4,
+   "reports": 4,
+   "cves": [],
+   "lead": {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T13:00:19Z"
+   }
+  },
+  {
+   "name": "GLPI",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "lead": {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T05:18:45Z"
+   }
+  },
+  {
+   "name": "Nu.Validator",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "lead": {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T05:18:45Z"
+   }
+  },
+  {
+   "name": "Christmas",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "source": "BleepingComputer",
+    "published": "2026-12-30T09:16:32Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "published": "2026-12-30T15:18:58Z",
+   "first_seen": "2026-12-30T17:52:27Z",
+   "cves": [
+    "CVE-2026-19490"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "published": "2026-12-30T15:07:26Z",
+   "first_seen": "2026-12-30T17:52:27Z",
+   "cves": [
+    "CVE-2026-162355"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "published": "2026-12-30T05:18:45Z",
+   "first_seen": "2026-12-30T07:20:01Z",
+   "cves": []
+  },
+  {
+   "severity": "critical",
+   "type": "vuln",
+   "title": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+   "source": "GitHub Advisory DB (critical)",
+   "url": "https://github.com/advisories/GHSA-764j-84wf-2r33",
+   "published": "2026-12-29T23:28:34Z",
+   "first_seen": "2026-12-30T00:37:49Z",
+   "cves": [
+    "CVE-2026-111497"
+   ]
+  },
+  {
+   "severity": "critical",
+   "type": "vuln",
+   "title": "com.aayushatharva.brotli4j:brotli4j (maven): Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+   "source": "GitHub Advisory DB (critical)",
+   "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6",
+   "published": "2026-12-29T23:20:38Z",
+   "first_seen": "2026-12-30T00:37:49Z",
+   "cves": [
+    "CVE-2026-111497"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "source": "The Record",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30T18:30:00Z",
+   "first_seen": "2026-12-30T21:41:05Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "published": "2026-12-30T17:34:33Z",
+   "first_seen": "2026-12-30T17:52:27Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+   "published": "2026-12-30T17:28:22Z",
+   "first_seen": "2026-12-30T17:52:27Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "source": "TechCrunch Security",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "published": "2026-12-30T17:05:00Z",
+   "first_seen": "2026-12-30T17:52:27Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "published": "2026-12-30T15:26:18Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Vail Resorts: 8,945,406 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/Vail",
+   "published": "2026-12-30T14:30:42Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+   "published": "2026-12-30T14:30:11Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "published": "2026-12-30T13:58:29Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Google reports theft of two AI models to SEC",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/",
+   "published": "2026-12-30T13:43:55Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "source": "The Record",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "published": "2026-12-30T13:15:00Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "published": "2026-12-30T13:00:00Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "published": "2026-12-30T12:51:52Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "published": "2026-12-30T11:42:48Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "published": "2026-12-30T09:16:32Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30T09:06:43Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-30T08:22:42Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "published": "2026-12-30T08:14:11Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "published": "2026-12-30T07:57:59Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30T07:23:20Z",
+   "first_seen": "2026-12-30T09:41:00Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "published": "2026-12-30T02:38:42Z",
+   "first_seen": "2026-12-30T07:20:01Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "title": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "title": "CVE-2026-160616: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "due": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "title": "CVE-2026-160618: PaperCut MF External Control of File Name or Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "due": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "title": "CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "due": "2027-01-02",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Vail Resorts: 8,945,406 accounts added to Have I Been Pwned",
+   "source": "Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/Breach/Vail",
+   "published": "2026-12-30T14:30:42Z",
+   "first_seen": "2026-12-30T15:34:46Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 46,
+  "groups": [
+   [
+    "red john",
+    10
+   ],
+   [
+    "Red John",
+    6
+   ],
+   [
+    "qilin",
+    5
+   ],
+   [
+    "kodot",
+    3
+   ],
+   [
+    "N0n",
+    3
+   ],
+   [
+    "nullset",
+    2
+   ],
+   [
+    "cuckleaks",
+    2
+   ],
+   [
+    "rhysida",
+    2
+   ],
+   [
+    "n0n",
+    2
+   ],
+   [
+    "2027 dataleaks",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-30",
+  "exploited": 32.0,
+  "ransomware": 10.0,
+  "breaches": 2.5,
+  "community": 0.0,
+  "kev": 8,
+  "claims": 46,
+  "breach_count": 1,
+  "accounts": 8945406,
+  "stories": 0,
+  "top": "CVE-2026-107105: Trellix Trellix HX Console",
+  "top_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+ },
+ "sitreps": []
+}
