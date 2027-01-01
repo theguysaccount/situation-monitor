@@ -1,0 +1,505 @@
+{
+ "schema": 1,
+ "date": "2026-12-31",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2026-12-31T01:58:55Z",
+    3,
+    271.0
+   ],
+   [
+    "2026-12-31T07:00:08Z",
+    4,
+    255.6
+   ],
+   [
+    "2026-12-31T09:26:01Z",
+    4,
+    249.6
+   ],
+   [
+    "2026-12-31T15:34:34Z",
+    5,
+    234.4
+   ],
+   [
+    "2026-12-31T17:31:24Z",
+    5,
+    237.4
+   ],
+   [
+    "2026-12-31T22:01:19Z",
+    5,
+    226.1
+   ],
+   [
+    "2026-12-31T22:51:47Z",
+    5,
+    225.8
+   ]
+  ],
+  "hours_at_level": {
+   "3": 1,
+   "4": 2,
+   "5": 4
+  },
+  "highest": 3,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 77,
+  "by_severity": {
+   "medium": 44,
+   "high": 19,
+   "low": 12,
+   "critical": 2
+  },
+  "by_type": {
+   "ransomware": 31,
+   "news": 39,
+   "advisory": 2,
+   "breach": 4,
+   "kev": 1
+  }
+ },
+ "situations": [
+  {
+   "name": "Apache",
+   "severity": "critical",
+   "outlets": 5,
+   "reports": 8,
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "lead": {
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T15:18:58Z"
+   }
+  },
+  {
+   "name": "PaperCut",
+   "severity": "critical",
+   "outlets": 4,
+   "reports": 5,
+   "cves": [
+    "CVE-2026-160616",
+    "CVE-2026-94182"
+   ],
+   "lead": {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T20:36:45Z"
+   }
+  },
+  {
+   "name": "Halo2Shell",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 4,
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "lead": {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T10:25:43Z"
+   }
+  },
+  {
+   "name": "ByteDance",
+   "severity": "critical",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "lead": {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T19:17:32Z"
+   }
+  },
+  {
+   "name": "VMware vCenter",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "lead": {
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "source": "SecurityWeek",
+    "published": "2026-12-31T10:30:44Z"
+   }
+  },
+  {
+   "name": "GLPI",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "lead": {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T05:18:45Z"
+   }
+  },
+  {
+   "name": "Nu.Validator",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "lead": {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T05:18:45Z"
+   }
+  },
+  {
+   "name": "Ansible Galaxy",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "source": "SecurityWeek",
+    "published": "2026-12-29T13:00:19Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "published": "2026-12-31T15:17:26Z",
+   "first_seen": "2026-12-31T17:31:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+   "published": "2026-12-31T21:00:07Z",
+   "first_seen": "2026-12-31T22:01:19Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2026-12-31T16:14:11Z",
+   "first_seen": "2026-12-31T17:31:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "published": "2026-12-31T15:49:47Z",
+   "first_seen": "2026-12-31T17:31:24Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "published": "2026-12-31T14:45:30Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "source": "The Record",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+   "published": "2026-12-31T14:30:07Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "source": "The Record",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "published": "2026-12-31T13:15:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "published": "2026-12-31T11:54:01Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "published": "2026-12-31T10:30:44Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": [
+    "CVE-2026-149566"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "published": "2026-12-31T10:11:07Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published": "2026-12-31T08:51:31Z",
+   "first_seen": "2026-12-31T09:26:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published": "2026-12-31T08:48:35Z",
+   "first_seen": "2026-12-31T09:26:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published": "2026-12-31T08:15:23Z",
+   "first_seen": "2026-12-31T09:26:01Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "The identity security blind spots attackers are counting on",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "published": "2026-12-31T05:30:46Z",
+   "first_seen": "2026-12-31T07:00:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T01:18:44Z",
+   "first_seen": "2026-12-31T07:00:08Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity incident disrupts Duke University websites in North Carolina",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/duke-university-cybersecurity-incident/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Wyoming takes state websites offline after cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/wyoming-state-government-cyberattack/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "WellSky takes home care platforms offline over cybersecurity concern",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "due": "2027-01-03",
+   "ransomware": false
+  }
+ ],
+ "breaches": [
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Cybersecurity incident disrupts Duke University websites in North Carolina",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/duke-university-cybersecurity-incident/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "medium",
+   "type": "breach",
+   "title": "FreshBooks restores accounting and payroll after cyber threat",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/freshbooks-cyber-threat-payroll-outage/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "Wyoming takes state websites offline after cyberattack",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/wyoming-state-government-cyberattack/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "breach",
+   "title": "WellSky takes home care platforms offline over cybersecurity concern",
+   "source": "ransomware.live disclosures",
+   "url": "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/",
+   "published": "2026-12-31T00:00:00Z",
+   "first_seen": "2026-12-31T15:34:34Z",
+   "cves": []
+  }
+ ],
+ "ransomware_claims": {
+  "count": 34,
+  "groups": [
+   [
+    "bluewhale",
+    17
+   ],
+   [
+    "whitearmor",
+    3
+   ],
+   [
+    "blackledger",
+    2
+   ],
+   [
+    "everest",
+    2
+   ],
+   [
+    "payload",
+    2
+   ],
+   [
+    "iah647",
+    1
+   ],
+   [
+    "iah6477",
+    1
+   ],
+   [
+    "kodot",
+    1
+   ],
+   [
+    "spirals",
+    1
+   ],
+   [
+    "m3rx",
+    1
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2026-12-31",
+  "exploited": 4.0,
+  "ransomware": 8.5,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 1,
+  "claims": 34,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "CVE-2026-160777: Halo Service Solutions HaloPSA",
+  "top_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+ },
+ "sitreps": []
+}

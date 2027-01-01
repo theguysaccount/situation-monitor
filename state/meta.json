@@ -412,6 +412,8 @@
   "grid",
   "gs1900",
   "guardrails",
+  "halo",
+  "halopsa",
   "hat",
   "healthcare",
   "helpdesk",
@@ -2767,6 +2769,7 @@
   "CVE-2026-160616",
   "CVE-2026-160618",
   "CVE-2026-160619",
+  "CVE-2026-160777",
   "CVE-2026-161211",
   "CVE-2026-16232",
   "CVE-2026-16812",
@@ -2953,11 +2956,11 @@
   "CVE-2026-97229"
  ],
  "level": {
-  "value": 3,
-  "since": "2026-12-30T21:41:05Z",
-  "pending": 4
+  "value": 5,
+  "since": "2026-12-31T15:34:34Z",
+  "pending": null
  },
- "last_sweep_at": "2026-12-31T01:58:55Z",
+ "last_sweep_at": "2027-01-01T02:59:39Z",
  "clock": {
   "skew_seconds": 0,
   "source": "server Date headers"
