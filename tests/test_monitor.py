@@ -345,6 +345,25 @@ class Rendering(unittest.TestCase):
         self.assertIn('data-vital-event="operator_applied"', lead)
         self.assertNotIn("buy.stripe.com", lead)
         self.assertNotIn("/pricing", lead)
+        self.assertFalse(hasattr(m, "_sticky_dismiss_script"))
+        for removed in ('id="sticky-bar"', 'id="sticky-close"', "sm_lead_bar_closed", "padding-bottom:72px", ".sticky{"):
+            self.assertNotIn(removed, lead)
+        lead_footer = re.search(r"<footer\b.*?</footer>", lead, re.S)
+        self.assertIsNotNone(lead_footer)
+        self.assertEqual(lead_footer.group(0).count('href="/lead"'), 1)
+        self.assertIn(
+            '<a class="foot-btn" href="/lead" data-vital-event="operator_applied" data-vital-path="/lead">Lead with Purpose</a>',
+            lead_footer.group(0),
+        )
+        app_html = (ROOT / "site" / "app.html").read_text(encoding="utf-8")
+        self.assertNotIn('id="sticky-bar"', app_html)
+        app_footer = re.search(r"<footer\b.*?</footer>", app_html, re.S)
+        self.assertIsNotNone(app_footer)
+        self.assertEqual(app_footer.group(0).count('href="/lead"'), 1)
+        self.assertIn(
+            '<a class="foot-cta" href="/lead" data-vital-event="operator_applied" data-vital-path="/lead">Lead with Purpose</a>',
+            app_footer.group(0),
+        )
 
     def test_master_prompt_template_has_its_parts(self):
         parts = m.load_prompt_parts()

@@ -379,8 +379,20 @@ pre.snippet { margin: 0; padding: 10px 12px; background: var(--panel-2); font: 1
 .dot.bad { background: var(--alert); }
 .credits { font-size: 13.5px; color: var(--ink-2); max-width: 80ch; margin: 12px 0 0; }
 
-footer { padding-block: 34px 26px; color: var(--muted); font-size: 13px; }
+footer { padding-block: 26px; margin-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 footer p { margin: 0 0 6px; max-width: 90ch; }
+.foot-row { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; }
+.foot-copy { min-width: 0; }
+.foot-copy p:last-child { margin-bottom: 0; }
+.foot-cta {
+  display: inline-flex; align-items: center; height: 34px; padding: 0 13px; flex: none;
+  background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+  font: 700 13.5px/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
+  white-space: nowrap; transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.foot-cta:hover { background: var(--panel-2); border-color: var(--brand); color: var(--brand); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .foot-cta:hover { border-color: var(--focus); color: var(--brand-ink); } }
+:root[data-theme="dark"] .foot-cta:hover { border-color: var(--focus); color: var(--brand-ink); }
 
 /* Crawl */
 .crawl { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--brand); color: var(--brand-ink); border-top: 2px solid var(--alert);
@@ -701,8 +713,13 @@ footer p { margin: 0 0 6px; max-width: 90ch; }
 </main>
 
 <footer class="wrap">
-  <p>The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or the original source before you act. · <a href="/lead">Lead a mission</a></p>
-  <p id="foot-meta"></p>
+  <div class="foot-row">
+    <div class="foot-copy">
+      <p>The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or the original source before you act.</p>
+      <p id="foot-meta"></p>
+    </div>
+    <a class="foot-cta" href="/lead" data-vital-event="operator_applied" data-vital-path="/lead">Lead with Purpose</a>
+  </div>
 </footer>
 
 <div class="crawl" id="crawl" role="region" aria-label="Headline crawl">
