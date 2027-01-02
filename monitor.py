@@ -2141,15 +2141,6 @@ def breadcrumb_ld(items: list[tuple[str, str]]) -> dict:
     }
 
 
-def _sticky_dismiss_script(key: str) -> str:
-    return (
-        f'<script>(function(){{var k={json.dumps(key)},b=document.getElementById("sticky-bar"),'
-        'x=document.getElementById("sticky-close");if(!b||!x)return;'
-        'try{if(sessionStorage.getItem(k)==="1"){b.hidden=true;return;}}catch(e){}'
-        'x.addEventListener("click",function(){b.hidden=true;try{sessionStorage.setItem(k,"1");}catch(e){}});})();</script>'
-    )
-
-
 def lead_page(data: dict, cfg: dict) -> str:
     """Engine B Steward & Operator Recruitment page at /lead."""
     base = (data.get("site_url") or "https://thesituationmonitor.org/").rstrip("/")
@@ -2230,7 +2221,7 @@ def lead_page(data: dict, cfg: dict) -> str:
         '<script defer src="https://rsio.org/vital.js" data-site="thesituationmonitor.org"></script>'
         '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=thesituationmonitor.org"></script>'
         '<style>'
-        '*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e6edf3;font:15px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;padding-bottom:72px}'
+        '*{box-sizing:border-box}body{margin:0;background:#0b1018;color:#e6edf3;font:15px/1.6 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}'
         '.wrap{max-width:1040px;margin:0 auto;padding:0 20px}'
         'header{border-bottom:1px solid #1e293b;background:#0f172a}'
         '.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}'
@@ -2258,11 +2249,12 @@ def lead_page(data: dict, cfg: dict) -> str:
         'details{background:#111827;border:1px solid #1f2937;border-radius:10px;padding:14px 16px;margin-bottom:10px}'
         'summary{cursor:pointer;font-weight:600;color:#f8fafc}details p{margin:10px 0 0;color:#94a3b8;font-size:14px}'
         'footer{border-top:1px solid #1e293b;padding:24px 0 36px;color:#94a3b8;font-size:13px}'
+        'footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap}'
         'footer a{color:#38bdf8;text-decoration:none}'
-        '.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0f172a;border-top:2px solid #0284c7;padding:10px 16px;color:#f8fafc}'
-        '.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}'
-        '.sticky-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}'
-        '.sticky-close{background:transparent;color:#94a3b8;border:0;font-size:18px;cursor:pointer;padding:4px 8px}'
+        'footer a:hover{text-decoration:underline}'
+        'footer a.foot-btn{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:8px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;flex:none;transition:background-color .15s ease,border-color .15s ease,color .15s ease}'
+        'footer a.foot-btn:hover{background:#1e293b;border-color:#38bdf8;color:#f8fafc;text-decoration:none}'
+        'footer a.foot-btn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}'
         '</style></head><body>'
         '<header><div class="wrap nav"><a class="brand" href="/">The Situation Monitor</a>'
         '<nav class="links" aria-label="Primary"><a href="/">Live Board</a><a href="/#cves">CVEs</a><a href="/#alerts">Alerts</a><a href="/#sources">Sources</a><a class="active" href="/lead">Lead a mission</a></nav></div></header>'
@@ -2276,16 +2268,8 @@ def lead_page(data: dict, cfg: dict) -> str:
         '</div></section>'
         f'<section class="grid" aria-label="Steward Tracks">{cards}</section>'
         f'<section class="faq" id="faq"><h2>Steward &amp; Operator FAQ</h2>{faq_html}</section></main>'
-        '<footer><div class="wrap">The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></div></footer>'
-        '<aside class="sticky" id="sticky-bar" aria-label="Steward application bar"><div class="wrap">'
-        '<span><strong>Steward The Situation Monitor</strong> · Open security parsers &amp; co-founder tracks</span>'
-        '<div class="sticky-actions">'
-        '<a class="btn primary" href="https://rsio.org/vision#join" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="sticky-vision">Join RSIO Vision</a>'
-        '<a class="btn" href="https://persist.org/apply-to-cofoundathon" target="_blank" rel="noopener noreferrer" data-vital-event="operator_applied" data-track="sticky-cofoundathon">Apply Cofoundathon</a>'
-        '<button type="button" class="sticky-close" id="sticky-close" aria-label="Dismiss steward bar">×</button>'
-        '</div></div></aside>'
-        + _sticky_dismiss_script("sm_lead_bar_closed")
-        + '</body></html>\n'
+        '<footer><div class="wrap"><span>The Situation Monitor aggregates public reporting and can be late or wrong. Confirm with the vendor or original source before acting. · <a href="/">Live Board</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap.xml</a></span><a class="foot-btn" href="/lead" data-vital-event="operator_applied" data-vital-path="/lead">Lead with Purpose</a></div></footer>'
+        '</body></html>\n'
     )
 
 
