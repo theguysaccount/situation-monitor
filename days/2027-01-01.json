@@ -1,0 +1,228 @@
+{
+ "schema": 1,
+ "date": "2027-01-01",
+ "source": "sweep",
+ "sitcon": {
+  "readings": [
+   [
+    "2027-01-01T02:59:39Z",
+    5,
+    193.6
+   ],
+   [
+    "2027-01-01T03:48:45Z",
+    5,
+    193.6
+   ],
+   [
+    "2027-01-01T11:37:09Z",
+    5,
+    177.0
+   ],
+   [
+    "2027-01-01T12:49:17Z",
+    5,
+    174.2
+   ],
+   [
+    "2027-01-01T20:13:42Z",
+    5,
+    140.0
+   ],
+   [
+    "2027-01-01T20:52:25Z",
+    5,
+    139.7
+   ]
+  ],
+  "hours_at_level": {
+   "5": 6
+  },
+  "highest": 5,
+  "lowest": 5
+ },
+ "first_seen": {
+  "count": 48,
+  "by_severity": {
+   "medium": 40,
+   "high": 5,
+   "low": 2,
+   "critical": 1
+  },
+  "by_type": {
+   "ransomware": 38,
+   "news": 10
+  }
+ },
+ "situations": [
+  {
+   "name": "HaloPSA",
+   "severity": "critical",
+   "outlets": 2,
+   "reports": 3,
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "lead": {
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T05:47:13Z"
+   }
+  },
+  {
+   "name": "Zoho confirms data breach after hackers compromise employee accounts",
+   "severity": "high",
+   "outlets": 3,
+   "reports": 3,
+   "cves": [],
+   "lead": {
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "source": "BleepingComputer",
+    "published": "2026-12-31T14:45:30Z"
+   }
+  },
+  {
+   "name": "VMware vCenter",
+   "severity": "high",
+   "outlets": 2,
+   "reports": 2,
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "lead": {
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "source": "SecurityWeek",
+    "published": "2026-12-31T10:30:44Z"
+   }
+  }
+ ],
+ "top_reports": [
+  {
+   "severity": "critical",
+   "type": "news",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "published": "2027-01-01T05:47:13Z",
+   "first_seen": "2027-01-01T11:37:09Z",
+   "cves": [
+    "CVE-2026-160777"
+   ]
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/",
+   "published": "2027-01-01T13:41:40Z",
+   "first_seen": "2027-01-01T20:13:42Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "published": "2027-01-01T13:31:39Z",
+   "first_seen": "2027-01-01T20:13:42Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "published": "2027-01-01T11:20:28Z",
+   "first_seen": "2027-01-01T11:37:09Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "published": "2027-01-01T07:02:29Z",
+   "first_seen": "2027-01-01T11:37:09Z",
+   "cves": []
+  },
+  {
+   "severity": "high",
+   "type": "news",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "published": "2027-01-01T06:54:38Z",
+   "first_seen": "2027-01-01T11:37:09Z",
+   "cves": []
+  }
+ ],
+ "kev_added": [],
+ "breaches": [],
+ "ransomware_claims": {
+  "count": 43,
+  "groups": [
+   [
+    "redpipe",
+    13
+   ],
+   [
+    "wasp",
+    4
+   ],
+   [
+    "lockbit5",
+    4
+   ],
+   [
+    "payload",
+    3
+   ],
+   [
+    "handsome boy hacking club",
+    3
+   ],
+   [
+    "blackledger",
+    3
+   ],
+   [
+    "kodot",
+    2
+   ],
+   [
+    "eclipse",
+    2
+   ],
+   [
+    "Paradox",
+    2
+   ],
+   [
+    "osiris2026",
+    2
+   ]
+  ]
+ },
+ "archive_counts": {
+  "date": "2027-01-01",
+  "exploited": 0.0,
+  "ransomware": 10.0,
+  "breaches": 0.0,
+  "community": 0.0,
+  "kev": 0,
+  "claims": 43,
+  "breach_count": 0,
+  "accounts": 0,
+  "stories": 0,
+  "top": "",
+  "top_url": ""
+ },
+ "sitreps": []
+}
